@@ -90,6 +90,17 @@ def buscar():
     results, total = search(query, limit=limit)
     for r in results:
         r["snippet_html"] = _highlight(r["snippet"], query, r.get("palabras"))
+        # Para saber por que salio cada fragmento: si la palabra
+        # que coincidio no es la que se busco, se muestra cual fue
+        # y con que puntuacion.
+        detalle = []
+        palabras = r.get("palabras", [])
+        puntos = r.get("puntos", [])
+        toks = normalize(query).split()
+        for i in range(len(toks)):
+            if palabras[i] and palabras[i] != toks[i]:
+                detalle.append(palabras[i] + " (" + str(puntos[i]) + "%)")
+        r["detalle"] = detalle
     message = None if results else (
         "Sin coincidencias. Prueba con menos palabras, sin acentos "
         "o con otra forma de escribir el término.")

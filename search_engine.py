@@ -60,6 +60,7 @@ def search(query, limit=MAX_RESULTS):
             continue
         scores, matched = [], 0
         palabras = []
+        puntos = []
         for qt in q_tokens:
             best_word = ""
             best = 0.0
@@ -79,6 +80,7 @@ def search(query, limit=MAX_RESULTS):
                     best = 0.0
             scores.append(best)
             palabras.append(best_word)
+            puntos.append(round(best, 1))
             if best >= SIMILARITY_THRESHOLD:
                 matched += 1
         score = sum(scores) / len(scores)
@@ -96,6 +98,7 @@ def search(query, limit=MAX_RESULTS):
             "score": round(score, 1),
             "matched_words": matched,
             "palabras": palabras,
+            "puntos": puntos,
             "document_id": doc_id,
         })
     results.sort(key=_orden)

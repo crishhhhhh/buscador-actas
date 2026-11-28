@@ -74,6 +74,9 @@
           </div>
           <p class="card-text text-muted small mb-1">Página {{ r.page }} del PDF</p>
           <p class="card-text">{{ r.snippet_html | safe }}</p>
+          {% if r.detalle %}
+          <p class="card-text text-muted small mb-1">Coincidió por: {{ r.detalle | join(", ") }}</p>
+          {% endif %}
           <a class="btn btn-sm btn-outline-primary" href="{{ r.url }}" target="_blank" rel="noopener">Abrir PDF original ↗</a>
         </div>
       </article>

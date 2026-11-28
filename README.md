@@ -104,7 +104,7 @@ sobrescribir el primero.
 
 Uso la distancia de Levenshtein, con la librería
 `python-Levenshtein`. Si no está instalada, el programa usa una
-versión propia en Python puro que hace lo mismo.
+versión propia en Python puro, por si no está la librería.
 
 Lo que hago es:
 
@@ -130,9 +130,12 @@ Lo que hago es:
 Por eso "sesion" encuentra "sesión" y "aprobacion" encuentra
 "aprobación". Cada resultado muestra el nombre original del acta,
 el fragmento con contexto, el enlace al PDF original y la
-puntuación. Si no hay coincidencias o la consulta está vacía, la
-página lo dice. Las búsquedas solo usan el índice guardado, no
-vuelven a hacer scraping.
+puntuación. Cuando el fragmento salió por una palabra parecida
+y no por la exacta, abajo del fragmento dice por cuál fue, por
+ejemplo "Coincidió por: cesion (83.3%)", para saber por qué
+salió ese resultado. Si no hay coincidencias o la consulta está
+vacía, la página lo dice. Las búsquedas solo usan el índice
+guardado, no vuelven a hacer scraping.
 
 El límite de resultados se cambia en la página, en el menú que
 está junto al botón de buscar (20, 50, 100, 200, 500 o Todos).
@@ -223,10 +226,13 @@ Después el indexador marcó 455 indexados y 0 errores, con 54
 sin texto extraíble (la mayoría actas escaneadas de 2023 a 2026),
 y la segunda vez que lo corrí salió 0 indexados y 455 ya
 indexados, o sea que no duplica. En la página probé "sesión
-ordinaria", "sesion ordinaria" y "aprobacion" sin acento (20
-resultados al 100% en las dos primeras), una búsqueda que no
-existe y una vacía, y cerré y volví a abrir la aplicación y
-los resultados siguieron ahí.
+ordinaria" y "sesion ordinaria" (20 resultados al 100% en esas
+dos, con el límite de 20 que había entonces), "aprobacion" sin
+acento, una búsqueda que no existe y una vacía, y cerré y volví
+a abrir la aplicación y los resultados siguieron ahí. La palabra
+"aprobacion" es muy común, sale en el orden del día de casi
+todas las actas, por eso con el límite en "Todos" son miles de
+fragmentos.
 
 Si ya se descargaron PDFs que no son actas, hay que limpiar
 antes de volver a correr el programa corregido: borrar todos
