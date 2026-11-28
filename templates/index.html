@@ -57,10 +57,11 @@
       <div class="card shadow-sm mt-4">
         <div class="card-body">
           <h2 class="h6">Recopilación e indexación</h2>
-          <form action="/recopilar" method="post" class="mb-3">
+          <form action="/recopilar" method="post" class="mb-3" onsubmit="this.querySelector('button').disabled=true; this.querySelector('button').textContent='Recopilando...';">
             <button class="btn btn-primary" type="submit">Recopilar e indexar</button>
             <span class="form-text ms-2">Descarga solo los PDFs nuevos; los existentes no se duplican.</span>
           </form>
+          <p class="form-text">Esto tarda varios minutos. El avance se ve en la terminal de PowerShell, espera a que termine antes de buscar.</p>
           <h3 class="h6">Agregar una nueva URL para escanear</h3>
           <form action="/agregar-url" method="post" class="input-group mb-3">
             <input name="url" type="url" class="form-control" placeholder="https://…" required>

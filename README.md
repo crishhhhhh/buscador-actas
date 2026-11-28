@@ -72,6 +72,13 @@ a agregar con el formulario de arriba.
 - Actualizar: volver a recopilar, solo baja lo que no se tenía.
 - Buscar: escribir en el campo de búsqueda de la página web.
 
+Al presionar "Recopilar e indexar" la página no muestra porcentaje,
+el avance se ve en la terminal de PowerShell (cada página visitada
+y cada PDF descargado). Hay que esperar a que termine antes de
+buscar, porque si no los resultados salen incompletos. El botón
+se desactiva mientras recopila, para no iniciar la recopilación
+varias veces si se le da varios clics.
+
 ## Dónde se guarda todo
 
 - `urls.json`: las URLs que se van a escanear.
