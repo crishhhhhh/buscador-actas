@@ -1,0 +1,4097 @@
+{
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_751.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_751.pdf",
+    "link_text": "ACTA 75",
+    "local_path": "pdfs\\Acta_751.pdf",
+    "filename": "Acta_751.pdf",
+    "sha256": "cc28afd01ea297d350dc214111af60a253be455bfdf78b5ea8adce3fa5681f04",
+    "size_bytes": 8550,
+    "downloaded_at": "2026-11-27 23:01:47"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_691.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_691.pdf",
+    "link_text": "ACTA 69",
+    "local_path": "pdfs\\Acta_691.pdf",
+    "filename": "Acta_691.pdf",
+    "sha256": "dda8b1f1e26bd924f5de22d00d1a23b16f3fef36e578f362f679e7da4062a7fd",
+    "size_bytes": 8495,
+    "downloaded_at": "2026-11-27 23:01:48"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_641.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_641.pdf",
+    "link_text": "ACTA 64",
+    "local_path": "pdfs\\ACTA_641.pdf",
+    "filename": "ACTA_641.pdf",
+    "sha256": "7043f0bd3864faa4e28269b5d1f213652db0b49abc77ffc5046c98755db03917",
+    "size_bytes": 6840,
+    "downloaded_at": "2026-11-27 23:01:49"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_741.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_741.pdf",
+    "link_text": "ACTA 74",
+    "local_path": "pdfs\\Acta_741.pdf",
+    "filename": "Acta_741.pdf",
+    "sha256": "861febe3c23f0dfc029eef1019dfbeade86de6e80044d9e28e7e8eece79ee81f",
+    "size_bytes": 6169,
+    "downloaded_at": "2026-11-27 23:01:50"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_681.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_681.pdf",
+    "link_text": "ACTA 68",
+    "local_path": "pdfs\\Acta_681.pdf",
+    "filename": "Acta_681.pdf",
+    "sha256": "efb48fa39a8e286dbe55cc9d32f125478bc9c0df8974a2b4eb92de20314a45d9",
+    "size_bytes": 9370,
+    "downloaded_at": "2026-11-27 23:01:51"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_631.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_631.pdf",
+    "link_text": "ACTA 63",
+    "local_path": "pdfs\\ACTA_631.pdf",
+    "filename": "ACTA_631.pdf",
+    "sha256": "4be7ab96732ef8ac5ffa2cf9245a9c29d95d5d3785f2245cdd62a07b0a107cf7",
+    "size_bytes": 5365,
+    "downloaded_at": "2026-11-27 23:01:52"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_731.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_731.pdf",
+    "link_text": "ACTA73",
+    "local_path": "pdfs\\Acta_731.pdf",
+    "filename": "Acta_731.pdf",
+    "sha256": "f65a6bfee92d292fb5f1cda1d7902906af45141f78215c036c515712b0d16577",
+    "size_bytes": 10064,
+    "downloaded_at": "2026-11-27 23:01:53"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_671.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_671.pdf",
+    "link_text": "ACTA 67",
+    "local_path": "pdfs\\Acta_671.pdf",
+    "filename": "Acta_671.pdf",
+    "sha256": "097688b9e76516407d0452f84b1d54a2e5d665df310b4d9b45e085b3ba76fdac",
+    "size_bytes": 12478,
+    "downloaded_at": "2026-11-27 23:01:54"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_621.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_621.pdf",
+    "link_text": "ACTA 62",
+    "local_path": "pdfs\\ACTA_621.pdf",
+    "filename": "ACTA_621.pdf",
+    "sha256": "21f1ef0ae434f3687bcc69313e901efe1462f2d0e9159a0d297030bffd3c691b",
+    "size_bytes": 5488,
+    "downloaded_at": "2026-11-27 23:01:55"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_721.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_721.pdf",
+    "link_text": "ACTA 72",
+    "local_path": "pdfs\\Acta_721.pdf",
+    "filename": "Acta_721.pdf",
+    "sha256": "a35ead304ca96b1b0113e83d438f8c874011a4be12e7e17fe713830f611cf42a",
+    "size_bytes": 5530,
+    "downloaded_at": "2026-11-27 23:01:56"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_661.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_661.pdf",
+    "link_text": "ACTA 66",
+    "local_path": "pdfs\\Acta_661.pdf",
+    "filename": "Acta_661.pdf",
+    "sha256": "1e7a918d0a689067d3b5dff4248fe0c7933d8263d94757fc9c1085a5aaf86260",
+    "size_bytes": 7931,
+    "downloaded_at": "2026-11-27 23:01:57"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_612.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_612.pdf",
+    "link_text": "ACTA 61",
+    "local_path": "pdfs\\ACTA_612.pdf",
+    "filename": "ACTA_612.pdf",
+    "sha256": "8180ed3a14927140dc58bdb0eb45959dbb66cf967fa0778f7124366cf9176abf",
+    "size_bytes": 9484,
+    "downloaded_at": "2026-11-27 23:01:58"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_711.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_711.pdf",
+    "link_text": "ACTA 71",
+    "local_path": "pdfs\\Acta_711.pdf",
+    "filename": "Acta_711.pdf",
+    "sha256": "45d9a3c263b5a2404b300ea5f3f51f988adfdce038d1decb0f73bfa5f824b271",
+    "size_bytes": 7949,
+    "downloaded_at": "2026-11-27 23:01:59"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_651.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_651.pdf",
+    "link_text": "ACTA 65",
+    "local_path": "pdfs\\Acta_651.pdf",
+    "filename": "Acta_651.pdf",
+    "sha256": "e0f8bfc7d5f159195bf34bef3fc077cb54c5f4b6e0d17014131e753afbf427be",
+    "size_bytes": 8645,
+    "downloaded_at": "2026-11-27 23:02:00"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_60.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_60.pdf",
+    "link_text": "ACTA 60",
+    "local_path": "pdfs\\ACTA_60.pdf",
+    "filename": "ACTA_60.pdf",
+    "sha256": "b6c745e74f81ea5e6dd2c12dc289d4cb6f399e0474877d791859a002dc69e738",
+    "size_bytes": 7238,
+    "downloaded_at": "2026-11-27 23:02:01"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_85.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_85.pdf",
+    "link_text": "ACTA 85",
+    "local_path": "pdfs\\ACTA_85.pdf",
+    "filename": "ACTA_85.pdf",
+    "sha256": "e9adb188913ed0b580f4f2ec750f95084002f6afa8461918ea00a948f12c9c56",
+    "size_bytes": 6919,
+    "downloaded_at": "2026-11-27 23:02:04"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_80.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_80.pdf",
+    "link_text": "ACTA 80",
+    "local_path": "pdfs\\ACTA_80.pdf",
+    "filename": "ACTA_80.pdf",
+    "sha256": "70d9c49354b03544f5b1559d51cf62fd2e2b92df28c2f08869de8546d30b783e",
+    "size_bytes": 22649,
+    "downloaded_at": "2026-11-27 23:02:05"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_84.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_84.pdf",
+    "link_text": "ACTA 84",
+    "local_path": "pdfs\\ACTA_84.pdf",
+    "filename": "ACTA_84.pdf",
+    "sha256": "15cf7bd12096730b49e44914304d031329e2a850c64d49971f824d1e647a2ce2",
+    "size_bytes": 18501,
+    "downloaded_at": "2026-11-27 23:02:06"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_79.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_79.pdf",
+    "link_text": "ACTA 79",
+    "local_path": "pdfs\\ACTA_79.pdf",
+    "filename": "ACTA_79.pdf",
+    "sha256": "571491f6c5e5f02b068e6829a03ae9ec1bb308d989c0976c6177fde09efce8ad",
+    "size_bytes": 9008,
+    "downloaded_at": "2026-11-27 23:02:07"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_83.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_83.pdf",
+    "link_text": "ACTA 83",
+    "local_path": "pdfs\\ACTA_83.pdf",
+    "filename": "ACTA_83.pdf",
+    "sha256": "28a493ba9036de57ed061cb13c8e066e5914bde79c26a4813572fb1e08759219",
+    "size_bytes": 6222,
+    "downloaded_at": "2026-11-27 23:02:08"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_78.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_78.pdf",
+    "link_text": "ACTA 78",
+    "local_path": "pdfs\\Acta_78.pdf",
+    "filename": "Acta_78.pdf",
+    "sha256": "4281e0bf06c5b2462f6578956213e2b3c100882b071d68646d39d40b712c7505",
+    "size_bytes": 7286,
+    "downloaded_at": "2026-11-27 23:02:09"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_82.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_82.pdf",
+    "link_text": "ACTA82",
+    "local_path": "pdfs\\ACTA_82.pdf",
+    "filename": "ACTA_82.pdf",
+    "sha256": "e83f4c7afe0ea3dd424cd2d42f4c79a69cb84d689fb978d66e39bef93e9edd91",
+    "size_bytes": 7118,
+    "downloaded_at": "2026-11-27 23:02:10"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_77.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_77.pdf",
+    "link_text": "ACTA 77",
+    "local_path": "pdfs\\ACTA_77.pdf",
+    "filename": "ACTA_77.pdf",
+    "sha256": "fc9013cf1e05d73d849e77f9d00c01ffc05b7caf57cbc8a26d4f5aa67d1c8c41",
+    "size_bytes": 5288,
+    "downloaded_at": "2026-11-27 23:02:11"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_81.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_81.pdf",
+    "link_text": "ACTA 81",
+    "local_path": "pdfs\\ACTA_81.pdf",
+    "filename": "ACTA_81.pdf",
+    "sha256": "b54894b8836c883d17eb4f49605bf6e2a9e9100965f54d24db8d37d1502304a7",
+    "size_bytes": 13468,
+    "downloaded_at": "2026-11-27 23:02:12"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_76.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta_76.pdf",
+    "link_text": "ACTA 76",
+    "local_path": "pdfs\\Acta_76.pdf",
+    "filename": "Acta_76.pdf",
+    "sha256": "b2a8bd1af93064cda586e936a84c6bab157477c203c00d0588b3d4c6033b6165",
+    "size_bytes": 9358,
+    "downloaded_at": "2026-11-27 23:02:13"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_98.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_98.pdf",
+    "link_text": "ACTA 98",
+    "local_path": "pdfs\\ACTA_98.pdf",
+    "filename": "ACTA_98.pdf",
+    "sha256": "c9e27c496636ff116ea44487849d50e2f8d3521286195cfef72a290a497d58dd",
+    "size_bytes": 17143,
+    "downloaded_at": "2026-11-27 23:02:16"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_93.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_93.pdf",
+    "link_text": "ACTA 93",
+    "local_path": "pdfs\\ACTA_93.pdf",
+    "filename": "ACTA_93.pdf",
+    "sha256": "70d679ea98c8810c4ae376fef51a85299ca4b71e2ff54049c8e58071e9049822",
+    "size_bytes": 8230,
+    "downloaded_at": "2026-11-27 23:02:18"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_97.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_97.pdf",
+    "link_text": "ACTA 97",
+    "local_path": "pdfs\\ACTA_97.pdf",
+    "filename": "ACTA_97.pdf",
+    "sha256": "2cd8c58059be0207ce7317b85b374363ef8221e8ccf8bbce1a4c359aab7ef46c",
+    "size_bytes": 8271,
+    "downloaded_at": "2026-11-27 23:02:19"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_92.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_92.pdf",
+    "link_text": "ACTA 92",
+    "local_path": "pdfs\\ACTA_92.pdf",
+    "filename": "ACTA_92.pdf",
+    "sha256": "ff94ce69527ee8464400b0a28f6d28978425939b5a8196fa1362fd1000d15d2d",
+    "size_bytes": 21622,
+    "downloaded_at": "2026-11-27 23:02:20"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_96.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_96.pdf",
+    "link_text": "ACTA 96",
+    "local_path": "pdfs\\ACTA_96.pdf",
+    "filename": "ACTA_96.pdf",
+    "sha256": "a3c302d133640763f587efaac5907485536c92670740e13d763564ab84d6e5da",
+    "size_bytes": 7818,
+    "downloaded_at": "2026-11-27 23:02:21"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_91.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_91.pdf",
+    "link_text": "ACTA 91",
+    "local_path": "pdfs\\ACTA_91.pdf",
+    "filename": "ACTA_91.pdf",
+    "sha256": "ebb695e52c97f3f82bb7a068af4c2ffc8e93deab6a19354b77d9f90a81eb56c1",
+    "size_bytes": 9602,
+    "downloaded_at": "2026-11-27 23:02:22"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_95.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_95.pdf",
+    "link_text": "ACTA 95",
+    "local_path": "pdfs\\ACTA_95.pdf",
+    "filename": "ACTA_95.pdf",
+    "sha256": "601a2755e08f92e214b637a214c0613bee967303f1a251d342a9499dc1a1d09f",
+    "size_bytes": 23245,
+    "downloaded_at": "2026-11-27 23:02:23"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_90.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_90.pdf",
+    "link_text": "ACTA 90",
+    "local_path": "pdfs\\ACTA_90.pdf",
+    "filename": "ACTA_90.pdf",
+    "sha256": "12098532b1104a30836383a28d96f226b9369eb53d22976edab46194f446a702",
+    "size_bytes": 13357,
+    "downloaded_at": "2026-11-27 23:02:24"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_94.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_94.pdf",
+    "link_text": "ACTA 94",
+    "local_path": "pdfs\\ACTA_94.pdf",
+    "filename": "ACTA_94.pdf",
+    "sha256": "58155e4c411382aec77fdb55aa2b2e20048024a75bcfe8eec0914fb6886d5416",
+    "size_bytes": 11586,
+    "downloaded_at": "2026-11-27 23:02:25"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_89.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_89.pdf",
+    "link_text": "ACTA 89",
+    "local_path": "pdfs\\ACTA_89.pdf",
+    "filename": "ACTA_89.pdf",
+    "sha256": "f0ecf35d39c5630ab84e57d429c2927c0a3f39e19d0a0b036c4bfb66b01390bf",
+    "size_bytes": 11931,
+    "downloaded_at": "2026-11-27 23:02:26"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_111.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_111.pdf",
+    "link_text": "ACTA 111",
+    "local_path": "pdfs\\ACTA_111.pdf",
+    "filename": "ACTA_111.pdf",
+    "sha256": "d0bfbf14cff9731c838946fc9e772167c5c3e71b3d81999d04add6c8ee1e21a0",
+    "size_bytes": 11902,
+    "downloaded_at": "2026-11-27 23:02:29"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_106.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_106.pdf",
+    "link_text": "ACTA 106",
+    "local_path": "pdfs\\ACTA_106.pdf",
+    "filename": "ACTA_106.pdf",
+    "sha256": "c498ecfca51631a2a487a8bc3121c94eaabfb09c08a3edcb4465deab8ec7c7c3",
+    "size_bytes": 18633,
+    "downloaded_at": "2026-11-27 23:02:30"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_101.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_101.pdf",
+    "link_text": "ACTA 101",
+    "local_path": "pdfs\\ACTA_101.pdf",
+    "filename": "ACTA_101.pdf",
+    "sha256": "0e89c584ce384daf302f5f2bf5b76f0bbbd4711eb2545bfbed9e3922514856ed",
+    "size_bytes": 10182,
+    "downloaded_at": "2026-11-27 23:02:31"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_110.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_110.pdf",
+    "link_text": "ACTA 110",
+    "local_path": "pdfs\\ACTA_110.pdf",
+    "filename": "ACTA_110.pdf",
+    "sha256": "01cfe8304f663987ed28f56bd1b83a70e884c203dd36a2d7b481bb2262019484",
+    "size_bytes": 16825,
+    "downloaded_at": "2026-11-27 23:02:32"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_105.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_105.pdf",
+    "link_text": "ACTA 105",
+    "local_path": "pdfs\\ACTA_105.pdf",
+    "filename": "ACTA_105.pdf",
+    "sha256": "8b6c5a4a94632fbf42967cf0825c3df74a5c53a654dca0f7864b18d80d0a8b83",
+    "size_bytes": 11253,
+    "downloaded_at": "2026-11-27 23:02:33"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_100-1.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_100-1.pdf",
+    "link_text": "ACTA 100-1",
+    "local_path": "pdfs\\ACTA_100-1.pdf",
+    "filename": "ACTA_100-1.pdf",
+    "sha256": "bf99415da3969b8f01659cc09511e7dd5a057d855292aecacf2f319c2909dc83",
+    "size_bytes": 8079,
+    "downloaded_at": "2026-11-27 23:02:34"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_109.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_109.pdf",
+    "link_text": "ACTA 109",
+    "local_path": "pdfs\\ACTA_109.pdf",
+    "filename": "ACTA_109.pdf",
+    "sha256": "f447de32b0a6606176ad001b5389b628b4bb2dfac4e691d55fb70f3f31e4cde3",
+    "size_bytes": 10830,
+    "downloaded_at": "2026-11-27 23:02:35"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_104.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_104.pdf",
+    "link_text": "ACTA 104",
+    "local_path": "pdfs\\ACTA_104.pdf",
+    "filename": "ACTA_104.pdf",
+    "sha256": "e3bdb84e79a25294cdf49f7b0f49e69f0391fe28c3e30ab3eb7fd5697dfb0e73",
+    "size_bytes": 10280,
+    "downloaded_at": "2026-11-27 23:02:36"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_100.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_100.pdf",
+    "link_text": "ACTA 100",
+    "local_path": "pdfs\\ACTA_100.pdf",
+    "filename": "ACTA_100.pdf",
+    "sha256": "74712c01d6de1f91ecea79656fa0a54f42e1ecf1c325192be7368b45731b3b03",
+    "size_bytes": 7240,
+    "downloaded_at": "2026-11-27 23:02:37"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_108.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_108.pdf",
+    "link_text": "ACTA 108",
+    "local_path": "pdfs\\ACTA_108.pdf",
+    "filename": "ACTA_108.pdf",
+    "sha256": "e2c38cd9204ba476f320315d0d951d608cf97e08d89e92e034bab6882892d68c",
+    "size_bytes": 12477,
+    "downloaded_at": "2026-11-27 23:02:38"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_103.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_103.pdf",
+    "link_text": "ACTA 103",
+    "local_path": "pdfs\\ACTA_103.pdf",
+    "filename": "ACTA_103.pdf",
+    "sha256": "322a247fc1f03fc47f23489907ce9ce64104d596af738313abacd2dc5ad1f40b",
+    "size_bytes": 13250,
+    "downloaded_at": "2026-11-27 23:02:39"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_99.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_99.pdf",
+    "link_text": "ACTA 99",
+    "local_path": "pdfs\\ACTA_99.pdf",
+    "filename": "ACTA_99.pdf",
+    "sha256": "832d6038ef8c087bd49e489bfe87122baecf096ae9dce60da150fe0bb2cef98e",
+    "size_bytes": 17168,
+    "downloaded_at": "2026-11-27 23:02:40"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_107.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_107.pdf",
+    "link_text": "ACTA 107",
+    "local_path": "pdfs\\ACTA_107.pdf",
+    "filename": "ACTA_107.pdf",
+    "sha256": "49f1ca24c5b15f474a138dadcf7fe9935c3031020c661ca78a28d7ad959abc1e",
+    "size_bytes": 13635,
+    "downloaded_at": "2026-11-27 23:02:41"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_102.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_102.pdf",
+    "link_text": "ACTA 102",
+    "local_path": "pdfs\\ACTA_102.pdf",
+    "filename": "ACTA_102.pdf",
+    "sha256": "9bac42f2149ca4bff969704ed98843683379ea1f35b6bcf05458450574aa17af",
+    "size_bytes": 12114,
+    "downloaded_at": "2026-11-27 23:02:42"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACUERDOS_PLANES_IIS-IC.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACUERDOS_PLANES_IIS-IC.pdf",
+    "link_text": "ACUERDOS PLANES IIS-IC",
+    "local_path": "pdfs\\ACUERDOS_PLANES_IIS-IC.pdf",
+    "filename": "ACUERDOS_PLANES_IIS-IC.pdf",
+    "sha256": "76c287692216b46666007e5964aee43ea8b74709b48ecf1fc0d86944f6f59345",
+    "size_bytes": 4574,
+    "downloaded_at": "2026-11-27 23:02:45"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_118.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_118.pdf",
+    "link_text": "ACTA 118",
+    "local_path": "pdfs\\ACTA_118.pdf",
+    "filename": "ACTA_118.pdf",
+    "sha256": "2ee088aec89ff771b0fe8b0f35bf7baebf0cd991d84680f6cf45e03e4cd9ea8c",
+    "size_bytes": 42759,
+    "downloaded_at": "2026-11-27 23:02:46"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_113.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_113.pdf",
+    "link_text": "ACTA 113",
+    "local_path": "pdfs\\ACTA_113.pdf",
+    "filename": "ACTA_113.pdf",
+    "sha256": "937152cd0a2ae946b3381c6d46db7bcf5ea0e1e6d8d9d159d1a4d6c926a497cb",
+    "size_bytes": 18729,
+    "downloaded_at": "2026-11-27 23:02:47"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_121.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_121.pdf",
+    "link_text": "ACTA 121",
+    "local_path": "pdfs\\ACTA_121.pdf",
+    "filename": "ACTA_121.pdf",
+    "sha256": "12ba179bd3e9d4c3ed2846b1aae3c458316a3abf0cbffeb67a817765785c20dc",
+    "size_bytes": 35476,
+    "downloaded_at": "2026-11-27 23:02:48"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_117.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_117.pdf",
+    "link_text": "ACTA 117",
+    "local_path": "pdfs\\ACTA_117.pdf",
+    "filename": "ACTA_117.pdf",
+    "sha256": "0805a29a5989dcdf29369ba21174b6902a7dde1c9ced5bc58091ad7b80272525",
+    "size_bytes": 37493,
+    "downloaded_at": "2026-11-27 23:02:49"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_112.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_112.pdf",
+    "link_text": "ACTA 112",
+    "local_path": "pdfs\\ACTA_112.pdf",
+    "filename": "ACTA_112.pdf",
+    "sha256": "0a202a15454a05be0efdbe1b0d1a6e3ed993a74c52110dd71036819bc3d04480",
+    "size_bytes": 14920,
+    "downloaded_at": "2026-11-27 23:02:50"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_120.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_120.pdf",
+    "link_text": "ACTA 120",
+    "local_path": "pdfs\\ACTA_120.pdf",
+    "filename": "ACTA_120.pdf",
+    "sha256": "e98d2c9655e187de2cd1fa46db803a9ccce37a9c79ece92023a38ba8eb41fcea",
+    "size_bytes": 12007,
+    "downloaded_at": "2026-11-27 23:02:51"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_116.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_116.pdf",
+    "link_text": "ACTA 116",
+    "local_path": "pdfs\\ACTA_116.pdf",
+    "filename": "ACTA_116.pdf",
+    "sha256": "e4731a07e6b36d9ebdd671755e8a17d1c0476cfaf5264ded3e56dae9fb95a97c",
+    "size_bytes": 29575,
+    "downloaded_at": "2026-11-27 23:02:52"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_119-2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_119-2.pdf",
+    "link_text": "ACTA 119-2",
+    "local_path": "pdfs\\ACTA_119-2.pdf",
+    "filename": "ACTA_119-2.pdf",
+    "sha256": "e2d759a194c8e273e24d0311c865e5cbb0e8ff5bb7221c0f325914cfa6e90d85",
+    "size_bytes": 21994,
+    "downloaded_at": "2026-11-27 23:02:53"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_115.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_115.pdf",
+    "link_text": "ACTA 115",
+    "local_path": "pdfs\\ACTA_115.pdf",
+    "filename": "ACTA_115.pdf",
+    "sha256": "784f57657407242f88c8467f4e70d267aa3ae062c7ae109d0f971abc3554c703",
+    "size_bytes": 16570,
+    "downloaded_at": "2026-11-27 23:02:54"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_119.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_119.pdf",
+    "link_text": "ACTA 119",
+    "local_path": "pdfs\\ACTA_119.pdf",
+    "filename": "ACTA_119.pdf",
+    "sha256": "36ad7ab5b75a61e2e5f01c3196beb88c8d6b0163a80e927e2975ce2adb09fd54",
+    "size_bytes": 20374,
+    "downloaded_at": "2026-11-27 23:02:55"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_114.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_114.pdf",
+    "link_text": "ACTA 114",
+    "local_path": "pdfs\\ACTA_114.pdf",
+    "filename": "ACTA_114.pdf",
+    "sha256": "1a9c9b0dd80e5b44faad7eebfdc4f10fac3da6d81feacb7467bbc8d81cf011e8",
+    "size_bytes": 10691,
+    "downloaded_at": "2026-11-27 23:02:56"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_135.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_135.pdf",
+    "link_text": "ACTA 135",
+    "local_path": "pdfs\\ACTA_135.pdf",
+    "filename": "ACTA_135.pdf",
+    "sha256": "b9186dc9c5bd5d8c1022c5802d4eb98ef77eb107a7a07a6a846ab45b966ab1f8",
+    "size_bytes": 20981,
+    "downloaded_at": "2026-11-27 23:02:59"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_130.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_130.pdf",
+    "link_text": "ACTA 130",
+    "local_path": "pdfs\\ACTA_130.pdf",
+    "filename": "ACTA_130.pdf",
+    "sha256": "d3edabd9ade0ca380b0e86797c90747377e0b197fe9126d17054fd863b630425",
+    "size_bytes": 14176,
+    "downloaded_at": "2026-11-27 23:03:00"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_125.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_125.pdf",
+    "link_text": "ACTA 125",
+    "local_path": "pdfs\\ACTA_125.pdf",
+    "filename": "ACTA_125.pdf",
+    "sha256": "7640b8e48a722b040664d87023e45cd917222ea64d72ac10cb04cd96b06db8ba",
+    "size_bytes": 39178,
+    "downloaded_at": "2026-11-27 23:03:01"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_134.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_134.pdf",
+    "link_text": "ACTA 134",
+    "local_path": "pdfs\\ACTA_134.pdf",
+    "filename": "ACTA_134.pdf",
+    "sha256": "3cd50311c4bc832f6a6921d42816cbb3fdc8e4134184a7a7f95ac5a03c4e14ff",
+    "size_bytes": 39815,
+    "downloaded_at": "2026-11-27 23:03:02"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_129.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_129.pdf",
+    "link_text": "ACTA 129",
+    "local_path": "pdfs\\ACTA_129.pdf",
+    "filename": "ACTA_129.pdf",
+    "sha256": "32817a8163b5e086dca88847f24869eeddd23ae4994c4faa8608d0d0f95d4429",
+    "size_bytes": 30679,
+    "downloaded_at": "2026-11-27 23:03:03"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_124.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_124.pdf",
+    "link_text": "ACTA 124",
+    "local_path": "pdfs\\ACTA_124.pdf",
+    "filename": "ACTA_124.pdf",
+    "sha256": "55f0757cfa973f2bffb579a8464f7056bfb933d12a5a3080016f09e6892af862",
+    "size_bytes": 12298,
+    "downloaded_at": "2026-11-27 23:03:04"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_133.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_133.pdf",
+    "link_text": "ACTA 133",
+    "local_path": "pdfs\\ACTA_133.pdf",
+    "filename": "ACTA_133.pdf",
+    "sha256": "6d4438d20f405789bb2c27b7bb09c9442dc54fcd14b9a214cda1cb9112791445",
+    "size_bytes": 28401,
+    "downloaded_at": "2026-11-27 23:03:05"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_128.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_128.pdf",
+    "link_text": "ACTA 128",
+    "local_path": "pdfs\\ACTA_128.pdf",
+    "filename": "ACTA_128.pdf",
+    "sha256": "9bbd34a3ba63f4aae294dcb597a2fcd035b4256e7589fd1f38e8fdd66e2c7389",
+    "size_bytes": 22538,
+    "downloaded_at": "2026-11-27 23:03:06"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_123.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_123.pdf",
+    "link_text": "ACTA 123",
+    "local_path": "pdfs\\ACTA_123.pdf",
+    "filename": "ACTA_123.pdf",
+    "sha256": "b50f57cc160d7d21da44135727c9f3c5506dacbc5674f62dca6467605bb75b0e",
+    "size_bytes": 10728,
+    "downloaded_at": "2026-11-27 23:03:07"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_132.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_132.pdf",
+    "link_text": "ACTA 132",
+    "local_path": "pdfs\\ACTA_132.pdf",
+    "filename": "ACTA_132.pdf",
+    "sha256": "b69f667004ee77a6a5676dda4683b883b8fe66050824fe990967d5f6cb866910",
+    "size_bytes": 14863,
+    "downloaded_at": "2026-11-27 23:03:08"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_127.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_127.pdf",
+    "link_text": "ACTA 127",
+    "local_path": "pdfs\\ACTA_127.pdf",
+    "filename": "ACTA_127.pdf",
+    "sha256": "46c40f9a4a71cb450189b9b09ae4a33edbd19e2bc9ef6681923136571273974f",
+    "size_bytes": 33290,
+    "downloaded_at": "2026-11-27 23:03:09"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_122.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_122.pdf",
+    "link_text": "ACTA 122",
+    "local_path": "pdfs\\ACTA_122.pdf",
+    "filename": "ACTA_122.pdf",
+    "sha256": "ee3802778bc111c8244a0d2419f00d2cb9b519e48fe7c8a11107f2518de34466",
+    "size_bytes": 37857,
+    "downloaded_at": "2026-11-27 23:03:10"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_131.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_131.pdf",
+    "link_text": "ACTA 131",
+    "local_path": "pdfs\\ACTA_131.pdf",
+    "filename": "ACTA_131.pdf",
+    "sha256": "7350dd42123fbbdddd6ba4566448c3aac47b42e81e050cf97c7c9f70f0e94be0",
+    "size_bytes": 16900,
+    "downloaded_at": "2026-11-27 23:03:11"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_126.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_126.pdf",
+    "link_text": "ACTA 126",
+    "local_path": "pdfs\\ACTA_126.pdf",
+    "filename": "ACTA_126.pdf",
+    "sha256": "61a30ea0a2a1fcc1aa763d8b618cfa032bc45daabbc2ae777d9ea0a3de00b5e0",
+    "size_bytes": 22301,
+    "downloaded_at": "2026-11-27 23:03:12"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-144-24-NOV-2006.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-144-24-NOV-2006.pdf",
+    "link_text": "ACTA 144",
+    "local_path": "pdfs\\ACTA-144-24-NOV-2006.pdf",
+    "filename": "ACTA-144-24-NOV-2006.pdf",
+    "sha256": "48a7a86606d00225b7cd7562e499d47e2ea2cb7dd06ebaa76e59672100d57ab5",
+    "size_bytes": 191070,
+    "downloaded_at": "2026-11-27 23:03:15"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-139-23-de-Mayo-2006EX.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-139-23-de-Mayo-2006EX.pdf",
+    "link_text": "ACTA 139",
+    "local_path": "pdfs\\ACTA-139-23-de-Mayo-2006EX.pdf",
+    "filename": "ACTA-139-23-de-Mayo-2006EX.pdf",
+    "sha256": "c9cf075bb85a5f102153f9d18bb92452269937a831f244222f2001e015db2bc1",
+    "size_bytes": 129355,
+    "downloaded_at": "2026-11-27 23:03:16"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-143-23-NOV-2006.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-143-23-NOV-2006.pdf",
+    "link_text": "ACTA 143",
+    "local_path": "pdfs\\ACTA-143-23-NOV-2006.pdf",
+    "filename": "ACTA-143-23-NOV-2006.pdf",
+    "sha256": "b310d2fc5785bf7890484d62cae897a4b638bed96bf5d5440761c1a8f4e1f907",
+    "size_bytes": 466929,
+    "downloaded_at": "2026-11-27 23:03:17"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-138-16-de-Mayo-2006.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-138-16-de-Mayo-2006.pdf",
+    "link_text": "ACTA 138",
+    "local_path": "pdfs\\ACTA-138-16-de-Mayo-2006.pdf",
+    "filename": "ACTA-138-16-de-Mayo-2006.pdf",
+    "sha256": "495b420465ef37bfd03f688dde55f968357b042e31eb1712bcae6cee2c8268c7",
+    "size_bytes": 181571,
+    "downloaded_at": "2026-11-27 23:03:18"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-142-01-Nov-2006.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-142-01-Nov-2006.pdf",
+    "link_text": "ACTA 142",
+    "local_path": "pdfs\\ACTA-142-01-Nov-2006.pdf",
+    "filename": "ACTA-142-01-Nov-2006.pdf",
+    "sha256": "bf990bed886a4e4433d6f8c1c537485405eb5eb241cd3de20c9f139172b3b26e",
+    "size_bytes": 262438,
+    "downloaded_at": "2026-11-27 23:03:19"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-137-MAYO-DEL-2006.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-137-MAYO-DEL-2006.pdf",
+    "link_text": "ACTA 137",
+    "local_path": "pdfs\\ACTA-137-MAYO-DEL-2006.pdf",
+    "filename": "ACTA-137-MAYO-DEL-2006.pdf",
+    "sha256": "0f3bc17bb06aac338b955af308c87b8ff6f40c18a3c8d088f8ea7d0d7efc95b1",
+    "size_bytes": 169757,
+    "downloaded_at": "2026-11-27 23:03:20"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-141.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-141.pdf",
+    "link_text": "ACTA 141",
+    "local_path": "pdfs\\ACTA-141.pdf",
+    "filename": "ACTA-141.pdf",
+    "sha256": "0adccf2011ee79da82b34e54b1b7c226c1721afe070257fc8f6fe8e3c2c7ef4d",
+    "size_bytes": 293111,
+    "downloaded_at": "2026-11-27 23:03:21"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-13608-Feb.2006-OK.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-13608-Feb.2006-OK.pdf",
+    "link_text": "ACTA 136",
+    "local_path": "pdfs\\ACTA-13608-Feb.2006-OK.pdf",
+    "filename": "ACTA-13608-Feb.2006-OK.pdf",
+    "sha256": "0c5a03b5394f0ca123e78248684568fcc1b3a9da86e8731be54b3a7dc63a30ed",
+    "size_bytes": 227381,
+    "downloaded_at": "2026-11-27 23:03:22"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta-140-de-H.C.D.I..pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta-140-de-H.C.D.I..pdf",
+    "link_text": "ACTA 140",
+    "local_path": "pdfs\\Acta-140-de-H.C.D.I..pdf",
+    "filename": "Acta-140-de-H.C.D.I..pdf",
+    "sha256": "77aeff86dfb1a7b42307e76b93fb6541b04f6f2a6a57e9fd78fbc655a4bcd15c",
+    "size_bytes": 253616,
+    "downloaded_at": "2026-11-27 23:03:23"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-158.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-158.pdf",
+    "link_text": "ACTA 158",
+    "local_path": "pdfs\\ACTA-158.pdf",
+    "filename": "ACTA-158.pdf",
+    "sha256": "c260ab69b7f9a688eacae117ea6dc431774b0446a5e2008c8cc8bf748851f5ff",
+    "size_bytes": 212632,
+    "downloaded_at": "2026-11-27 23:03:27"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-153.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-153.pdf",
+    "link_text": "ACTA 153",
+    "local_path": "pdfs\\ACTA-153.pdf",
+    "filename": "ACTA-153.pdf",
+    "sha256": "eaa32b9e781838b6bdce1bb2edc0d46bdbd365329cbcdb750a4b80bd569ece72",
+    "size_bytes": 285876,
+    "downloaded_at": "2026-11-27 23:03:28"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-148.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-148.pdf",
+    "link_text": "ACTA 148",
+    "local_path": "pdfs\\ACTA-148.pdf",
+    "filename": "ACTA-148.pdf",
+    "sha256": "9d0b986dfa6b9cdbdcbf2f50b020722cc302284a62c7fb921b14a067e180f5f3",
+    "size_bytes": 215493,
+    "downloaded_at": "2026-11-27 23:03:29"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-157.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-157.pdf",
+    "link_text": "ACTA 157",
+    "local_path": "pdfs\\ACTA-157.pdf",
+    "filename": "ACTA-157.pdf",
+    "sha256": "8ce50e2c7c544a0828434fa057d8d70985f4d32c33fb4f60fe64143216250ca4",
+    "size_bytes": 380988,
+    "downloaded_at": "2026-11-27 23:03:30"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-152.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-152.pdf",
+    "link_text": "ACTA 152",
+    "local_path": "pdfs\\ACTA-152.pdf",
+    "filename": "ACTA-152.pdf",
+    "sha256": "210dcb7f496782b2174f8767fd004aa2f91f2b85f268d940fe6b99fbda33bc63",
+    "size_bytes": 159523,
+    "downloaded_at": "2026-11-27 23:03:31"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-147.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-147.pdf",
+    "link_text": "ACTA 147",
+    "local_path": "pdfs\\ACTA-147.pdf",
+    "filename": "ACTA-147.pdf",
+    "sha256": "ec02b8b9d272155977eb3d10ac194cc13b344579651c261b55851f8a75f4fb4b",
+    "size_bytes": 173306,
+    "downloaded_at": "2026-11-27 23:03:32"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-156.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-156.pdf",
+    "link_text": "ACTA 156",
+    "local_path": "pdfs\\ACTA-156.pdf",
+    "filename": "ACTA-156.pdf",
+    "sha256": "a6a400c98a1d78dec907e56a2da9dac2e97a3cdbbf908de0650b3f3a1c379bfe",
+    "size_bytes": 121615,
+    "downloaded_at": "2026-11-27 23:03:33"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-151.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-151.pdf",
+    "link_text": "ACTA 151",
+    "local_path": "pdfs\\ACTA-151.pdf",
+    "filename": "ACTA-151.pdf",
+    "sha256": "d6f8b120302f2aefa9fa3f14d4923c0d4cd6328c37f043b31731e31808d816e2",
+    "size_bytes": 311534,
+    "downloaded_at": "2026-11-27 23:03:34"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-146.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-146.pdf",
+    "link_text": "ACTA 146",
+    "local_path": "pdfs\\ACTA-146.pdf",
+    "filename": "ACTA-146.pdf",
+    "sha256": "0f50a511cc0f50187a41fcd69fb562169c6e13533272592e2bfb283b498da712",
+    "size_bytes": 219277,
+    "downloaded_at": "2026-11-27 23:03:35"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-155.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-155.pdf",
+    "link_text": "ACTA 155",
+    "local_path": "pdfs\\ACTA-155.pdf",
+    "filename": "ACTA-155.pdf",
+    "sha256": "74ca4815be34f870ef534ad157964972a47af5178b0397dc9314066975f3e571",
+    "size_bytes": 184157,
+    "downloaded_at": "2026-11-27 23:03:36"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-150.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-150.pdf",
+    "link_text": "ACTA 150",
+    "local_path": "pdfs\\ACTA-150.pdf",
+    "filename": "ACTA-150.pdf",
+    "sha256": "216abf4173d8f0e8c41d0ee0a96ed312892d4ac4145c5d4fa7f8df0018bfb7bc",
+    "size_bytes": 78816,
+    "downloaded_at": "2026-11-27 23:03:37"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-145.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-145.pdf",
+    "link_text": "ACTA 145",
+    "local_path": "pdfs\\ACTA-145.pdf",
+    "filename": "ACTA-145.pdf",
+    "sha256": "c95eba63601e89280401ca0ad281e667e0a61e2d1161ede801dd445d2e557325",
+    "size_bytes": 299739,
+    "downloaded_at": "2026-11-27 23:03:38"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-154.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-154.pdf",
+    "link_text": "ACTA 154",
+    "local_path": "pdfs\\ACTA-154.pdf",
+    "filename": "ACTA-154.pdf",
+    "sha256": "45e624c168313d3131eadc20ddae6cf34b8a3f40eb4e913b94ea47d6b80ae8f8",
+    "size_bytes": 407534,
+    "downloaded_at": "2026-11-27 23:03:39"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-149.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-149.pdf",
+    "link_text": "ACTA 149",
+    "local_path": "pdfs\\ACTA-149.pdf",
+    "filename": "ACTA-149.pdf",
+    "sha256": "43c71e02a4e1808b948d761cbd16f56d1cf63a63253c013ffcdbe8a1825da2df",
+    "size_bytes": 171491,
+    "downloaded_at": "2026-11-27 23:03:40"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-172.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-172.pdf",
+    "link_text": "ACTA 172",
+    "local_path": "pdfs\\ACTA-172.pdf",
+    "filename": "ACTA-172.pdf",
+    "sha256": "3b5c990c4512acde68860defc2d470094af486ee2c78012edf5328338952f91e",
+    "size_bytes": 578843,
+    "downloaded_at": "2026-11-27 23:03:43"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta-168.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta-168.pdf",
+    "link_text": "ACTA 168",
+    "local_path": "pdfs\\Acta-168.pdf",
+    "filename": "Acta-168.pdf",
+    "sha256": "fc4c65512056ea1267b6c190a031d71a65a3fbef72d0ab7444517e24c9416865",
+    "size_bytes": 189142,
+    "downloaded_at": "2026-11-27 23:03:44"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-163.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-163.pdf",
+    "link_text": "ACTA 163",
+    "local_path": "pdfs\\ACTA-163.pdf",
+    "filename": "ACTA-163.pdf",
+    "sha256": "3322993e5e7305787817714a6f9365d75f6bee25b4907fd330581032599240e5",
+    "size_bytes": 393667,
+    "downloaded_at": "2026-11-27 23:03:45"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-171.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-171.pdf",
+    "link_text": "ACTA 171",
+    "local_path": "pdfs\\ACTA-171.pdf",
+    "filename": "ACTA-171.pdf",
+    "sha256": "27512e371d53e6de548ce026bbed5ee8bf0b3c3433dc2716940c4b7dabf74673",
+    "size_bytes": 191109,
+    "downloaded_at": "2026-11-27 23:03:46"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-167.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-167.pdf",
+    "link_text": "ACTA 167",
+    "local_path": "pdfs\\ACTA-167.pdf",
+    "filename": "ACTA-167.pdf",
+    "sha256": "378de3e901a55c382c61dcdd5373fee9ae21bbadca928c6c8b17ef749d6db94d",
+    "size_bytes": 181228,
+    "downloaded_at": "2026-11-27 23:03:47"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta-162.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta-162.pdf",
+    "link_text": "ACTA 162",
+    "local_path": "pdfs\\Acta-162.pdf",
+    "filename": "Acta-162.pdf",
+    "sha256": "e18ef78d34e4bf32deeaf0a197f742e61ecf532e96ca27c62737c76ff9ce7970",
+    "size_bytes": 226984,
+    "downloaded_at": "2026-11-27 23:03:48"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-170.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-170.pdf",
+    "link_text": "ACTA 170",
+    "local_path": "pdfs\\ACTA-170.pdf",
+    "filename": "ACTA-170.pdf",
+    "sha256": "0266f97a88df1841062eed93929110d43b647ecc19c01e423327bc763239e609",
+    "size_bytes": 334100,
+    "downloaded_at": "2026-11-27 23:03:49"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-166.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-166.pdf",
+    "link_text": "ACTA 166",
+    "local_path": "pdfs\\ACTA-166.pdf",
+    "filename": "ACTA-166.pdf",
+    "sha256": "04ab0fe9cf5bcc85d18e27d30e9cba77ed5c411e0d025fc9c230c48d51867feb",
+    "size_bytes": 370597,
+    "downloaded_at": "2026-11-27 23:03:50"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-161.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-161.pdf",
+    "link_text": "ACTA 161",
+    "local_path": "pdfs\\ACTA-161.pdf",
+    "filename": "ACTA-161.pdf",
+    "sha256": "374b636f2ef9152eab885999790fb01b9a85e060ed611551377f0f36e32ca4e2",
+    "size_bytes": 301545,
+    "downloaded_at": "2026-11-27 23:03:51"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-169-1.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-169-1.pdf",
+    "link_text": "ACTA 169-1",
+    "local_path": "pdfs\\ACTA-169-1.pdf",
+    "filename": "ACTA-169-1.pdf",
+    "sha256": "7ee4fcc1e9b4d29d788e5f95cd020b3ced4ef737f06672de8d4acd7e1f512ea5",
+    "size_bytes": 473448,
+    "downloaded_at": "2026-11-27 23:03:52"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-165.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-165.pdf",
+    "link_text": "ACTA 165",
+    "local_path": "pdfs\\ACTA-165.pdf",
+    "filename": "ACTA-165.pdf",
+    "sha256": "c0e702d6d16254e99c5dca2854cf00d403c3f919c5e46aa46d91a9f33207ec03",
+    "size_bytes": 207780,
+    "downloaded_at": "2026-11-27 23:03:53"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-160.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-160.pdf",
+    "link_text": "ACTA 160",
+    "local_path": "pdfs\\ACTA-160.pdf",
+    "filename": "ACTA-160.pdf",
+    "sha256": "535c1379ef830432901fc612b5dae770881290e35b609fdaca6e2a8b3c0845fa",
+    "size_bytes": 271703,
+    "downloaded_at": "2026-11-27 23:03:54"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-169.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-169.pdf",
+    "link_text": "ACTA 169",
+    "local_path": "pdfs\\ACTA-169.pdf",
+    "filename": "ACTA-169.pdf",
+    "sha256": "40611e40fbe43a279b4f18d78da20b7ab3ee794de7e7b38e7dcfaecbd1d19560",
+    "size_bytes": 473448,
+    "downloaded_at": "2026-11-27 23:03:56"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-164.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-164.pdf",
+    "link_text": "ACTA 164",
+    "local_path": "pdfs\\ACTA-164.pdf",
+    "filename": "ACTA-164.pdf",
+    "sha256": "10825ea0794856893db80390c2e0c734caa24e7f896646f6fdb353795acb2d4a",
+    "size_bytes": 228584,
+    "downloaded_at": "2026-11-27 23:03:57"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-184.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-184.pdf",
+    "link_text": "ACTA 184",
+    "local_path": "pdfs\\ACTA-184.pdf",
+    "filename": "ACTA-184.pdf",
+    "sha256": "6ecb924fec4315a90323c2d4635356fab5a2d5c520d1d5545686c00b41b80eea",
+    "size_bytes": 485601,
+    "downloaded_at": "2026-11-27 23:04:00"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-179.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-179.pdf",
+    "link_text": "ACTA 179",
+    "local_path": "pdfs\\ACTA-179.pdf",
+    "filename": "ACTA-179.pdf",
+    "sha256": "10dfa8bb55ce299e7fa8d47f0b7dca0bb0a5b01df33e34d780a1158a8a8032dd",
+    "size_bytes": 465641,
+    "downloaded_at": "2026-11-27 23:04:01"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-174.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-174.pdf",
+    "link_text": "ACTA 174",
+    "local_path": "pdfs\\ACTA-174.pdf",
+    "filename": "ACTA-174.pdf",
+    "sha256": "595e3c1ca8553d9a432195d54a65a1c6e3c74fbbe774e89ff2de9c87e06222c2",
+    "size_bytes": 280484,
+    "downloaded_at": "2026-11-27 23:04:02"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-183.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-183.pdf",
+    "link_text": "ACTA 183",
+    "local_path": "pdfs\\ACTA-183.pdf",
+    "filename": "ACTA-183.pdf",
+    "sha256": "5887422f5dbbe0f43be666fbb26765ba103699716adb6f11294e1fd650d0e28d",
+    "size_bytes": 318946,
+    "downloaded_at": "2026-11-27 23:04:03"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-178.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-178.pdf",
+    "link_text": "ACTA 178",
+    "local_path": "pdfs\\ACTA-178.pdf",
+    "filename": "ACTA-178.pdf",
+    "sha256": "2292081a736065a95fba997e642b830e16f3f121138eb28dcd0da8e81b70a845",
+    "size_bytes": 267288,
+    "downloaded_at": "2026-11-27 23:04:04"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-182.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-182.pdf",
+    "link_text": "ACTA 182",
+    "local_path": "pdfs\\ACTA-182.pdf",
+    "filename": "ACTA-182.pdf",
+    "sha256": "2d1460d2e7c369192194b54e93644e8e462125b376fd9c22cb51060fcb23d265",
+    "size_bytes": 181963,
+    "downloaded_at": "2026-11-27 23:04:05"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-17723-junio-2009revisada.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-17723-junio-2009revisada.pdf",
+    "link_text": "ACTA 177",
+    "local_path": "pdfs\\ACTA-17723-junio-2009revisada.pdf",
+    "filename": "ACTA-17723-junio-2009revisada.pdf",
+    "sha256": "2fd5b0a934c6233fbe92d4694a2351dab008a7a62572c4abfbb28bce6e40e7e2",
+    "size_bytes": 292825,
+    "downloaded_at": "2026-11-27 23:04:06"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-181.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-181.pdf",
+    "link_text": "ACTA 181",
+    "local_path": "pdfs\\ACTA-181.pdf",
+    "filename": "ACTA-181.pdf",
+    "sha256": "6bee9b55fa4e1386bcfac990623f4b3823fdd2c451b5a1b53cc9322845e91ffa",
+    "size_bytes": 191425,
+    "downloaded_at": "2026-11-27 23:04:07"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta-176.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/Acta-176.pdf",
+    "link_text": "ACTA 176",
+    "local_path": "pdfs\\Acta-176.pdf",
+    "filename": "Acta-176.pdf",
+    "sha256": "f7a545701807684eef3ec02d2c128f6c894bdd2038373345ad3a197011c607a3",
+    "size_bytes": 285765,
+    "downloaded_at": "2026-11-27 23:04:08"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-180.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-180.pdf",
+    "link_text": "ACTA 180",
+    "local_path": "pdfs\\ACTA-180.pdf",
+    "filename": "ACTA-180.pdf",
+    "sha256": "69c3dbfe644ee87a062a5e352a00e278f419b0b134fad25e72478b92fc5df2e2",
+    "size_bytes": 174414,
+    "downloaded_at": "2026-11-27 23:04:09"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-175.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-175.pdf",
+    "link_text": "ACTA 175",
+    "local_path": "pdfs\\ACTA-175.pdf",
+    "filename": "ACTA-175.pdf",
+    "sha256": "66dcd63760712bc20c1930ae5349edd443b7c01f64996417460d9ba9cbad8abc",
+    "size_bytes": 401998,
+    "downloaded_at": "2026-11-27 23:04:10"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_199.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA_199.pdf",
+    "link_text": "ACTA 199",
+    "local_path": "pdfs\\ACTA_199.pdf",
+    "filename": "ACTA_199.pdf",
+    "sha256": "13924eed727c4ea444dba4f71bd67ffe4bd5147beabea7772dc2c5fb4677259c",
+    "size_bytes": 1017980,
+    "downloaded_at": "2026-11-27 23:04:13"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-198.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-198.pdf",
+    "link_text": "ACTA 198",
+    "local_path": "pdfs\\ACTA-No-198.pdf",
+    "filename": "ACTA-No-198.pdf",
+    "sha256": "06237ae31686930a575608cf1fc76861507f444b1148d0469937f110e3df3f8b",
+    "size_bytes": 230358,
+    "downloaded_at": "2026-11-27 23:04:14"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-197.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-197.pdf",
+    "link_text": "ACTA 197",
+    "local_path": "pdfs\\ACTA-No-197.pdf",
+    "filename": "ACTA-No-197.pdf",
+    "sha256": "3e12d043280df326c7fd8abdba81a18c091aac5fcf6e440311a7cd7c50c32853",
+    "size_bytes": 266674,
+    "downloaded_at": "2026-11-27 23:04:15"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-196.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-196.pdf",
+    "link_text": "ACTA 196",
+    "local_path": "pdfs\\ACTA-No-196.pdf",
+    "filename": "ACTA-No-196.pdf",
+    "sha256": "ec42348ae18c9c3658f4495c41029b7246a0387679824c603541fcdfcfc64d93",
+    "size_bytes": 505858,
+    "downloaded_at": "2026-11-27 23:04:16"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-195.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-195.pdf",
+    "link_text": "ACTA 195",
+    "local_path": "pdfs\\ACTA-No-195.pdf",
+    "filename": "ACTA-No-195.pdf",
+    "sha256": "7c8dde9979544efb5541e9dea49be06b22d45eb3c71fc037300eac4c56f70cc3",
+    "size_bytes": 549068,
+    "downloaded_at": "2026-11-27 23:04:17"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-194.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-194.pdf",
+    "link_text": "ACTA 194",
+    "local_path": "pdfs\\ACTA-No-194.pdf",
+    "filename": "ACTA-No-194.pdf",
+    "sha256": "7b6a68c352c9d19f2f110b234a65681719e9cb71021c16751f96bb6d1a8a2738",
+    "size_bytes": 569578,
+    "downloaded_at": "2026-11-27 23:04:18"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-193.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-193.pdf",
+    "link_text": "ACTA 193",
+    "local_path": "pdfs\\ACTA-No-193.pdf",
+    "filename": "ACTA-No-193.pdf",
+    "sha256": "ece2aaa9143220a765f90d165bff7e6ba010fec4fe4bd537f2c4b5ba8de2e0bb",
+    "size_bytes": 333354,
+    "downloaded_at": "2026-11-27 23:04:20"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-192.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-192.pdf",
+    "link_text": "ACTA 192",
+    "local_path": "pdfs\\ACTA-No-192.pdf",
+    "filename": "ACTA-No-192.pdf",
+    "sha256": "ef7234ca76a185123b01d4d209ab3db79798ddee72ac7bc011a173a41fb20344",
+    "size_bytes": 509005,
+    "downloaded_at": "2026-11-27 23:04:21"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-191.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-191.pdf",
+    "link_text": "ACTA 191",
+    "local_path": "pdfs\\ACTA-No-191.pdf",
+    "filename": "ACTA-No-191.pdf",
+    "sha256": "5ea204916de08299833bc57aad3aef37ae093390edeefa0ecdd0dad1c8c4a3a6",
+    "size_bytes": 736128,
+    "downloaded_at": "2026-11-27 23:04:22"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-190.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-190.pdf",
+    "link_text": "ACTA 190",
+    "local_path": "pdfs\\ACTA-No-190.pdf",
+    "filename": "ACTA-No-190.pdf",
+    "sha256": "0c17b002a5c998affe5b7be3dfadc45b4fd4929bb689f58523a21cae7cf40869",
+    "size_bytes": 256940,
+    "downloaded_at": "2026-11-27 23:04:23"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-188revisada1.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-188revisada1.pdf",
+    "link_text": "ACTA 188",
+    "local_path": "pdfs\\ACTA-No-188revisada1.pdf",
+    "filename": "ACTA-No-188revisada1.pdf",
+    "sha256": "0b296b4e188654e8ebb6c49d40a31c3d8be9c1dbaa274e181063a8f083358300",
+    "size_bytes": 416162,
+    "downloaded_at": "2026-11-27 23:04:24"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-187.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-No-187.pdf",
+    "link_text": "ACTA 187",
+    "local_path": "pdfs\\ACTA-No-187.pdf",
+    "filename": "ACTA-No-187.pdf",
+    "sha256": "8ef57b85803d11f62b3dd371ab919a3eb92e3842f24256e18313c94f42c2653d",
+    "size_bytes": 176793,
+    "downloaded_at": "2026-11-27 23:04:25"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-186.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-186.pdf",
+    "link_text": "ACTA 186",
+    "local_path": "pdfs\\ACTA-186.pdf",
+    "filename": "ACTA-186.pdf",
+    "sha256": "643d865ec359f4ce089f61bceb19fe8c5d0fb7e8aef92f2877cbd2653a16437f",
+    "size_bytes": 364805,
+    "downloaded_at": "2026-11-27 23:04:26"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-185.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2010/08/ACTA-185.pdf",
+    "link_text": "ACTA 185",
+    "local_path": "pdfs\\ACTA-185.pdf",
+    "filename": "ACTA-185.pdf",
+    "sha256": "a6ae71d585ae69814e0df86f026b2a0e8f83f2b7e8378ba9753150c327ab6929",
+    "size_bytes": 198412,
+    "downloaded_at": "2026-11-27 23:04:27"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-200.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-200.pdf",
+    "link_text": "ACTA 200",
+    "local_path": "pdfs\\ACTA-No-200.pdf",
+    "filename": "ACTA-No-200.pdf",
+    "sha256": "8215559eeca678fbdf1628b61c8b62038f3ed208df884c8648104ba2404550c3",
+    "size_bytes": 225260,
+    "downloaded_at": "2026-11-27 23:04:30"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-204.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-204.pdf",
+    "link_text": "ACTA 204",
+    "local_path": "pdfs\\ACTA-No-204.pdf",
+    "filename": "ACTA-No-204.pdf",
+    "sha256": "f0d819b19f1c2cb0a05a6f7109f748b7b64ba3e505c941902b7ba568c0c0861a",
+    "size_bytes": 2223940,
+    "downloaded_at": "2026-11-27 23:04:31"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-208.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-208.pdf",
+    "link_text": "ACTA 208",
+    "local_path": "pdfs\\ACTA-No-208.pdf",
+    "filename": "ACTA-No-208.pdf",
+    "sha256": "8b1c3f8cbf779be48fd60112691ab521593a890a92faf56f0663655f6ed76e08",
+    "size_bytes": 853538,
+    "downloaded_at": "2026-11-27 23:04:32"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-201.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-201.pdf",
+    "link_text": "ACTA 201",
+    "local_path": "pdfs\\ACTA-No-201.pdf",
+    "filename": "ACTA-No-201.pdf",
+    "sha256": "9fc0922b9b5fd402e92699d260cd16f1d8665d1f11b424b14c0c658aa7aeebfb",
+    "size_bytes": 872859,
+    "downloaded_at": "2026-11-27 23:04:33"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-205.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-205.pdf",
+    "link_text": "ACTA 205",
+    "local_path": "pdfs\\ACTA-No-205.pdf",
+    "filename": "ACTA-No-205.pdf",
+    "sha256": "4beadd8feff113728330d29984308bafe64c4481a60964cf22178a29cc49d4dc",
+    "size_bytes": 580290,
+    "downloaded_at": "2026-11-27 23:04:34"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-209.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-209.pdf",
+    "link_text": "ACTA 209",
+    "local_path": "pdfs\\ACTA-No-209.pdf",
+    "filename": "ACTA-No-209.pdf",
+    "sha256": "9bf14a729a53fef6bf9f81db9b288ef78712bcb073955ee15eec9d9196b441d4",
+    "size_bytes": 557394,
+    "downloaded_at": "2026-11-27 23:04:35"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-202.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-202.pdf",
+    "link_text": "ACTA 202",
+    "local_path": "pdfs\\ACTA-No-202.pdf",
+    "filename": "ACTA-No-202.pdf",
+    "sha256": "5756d57474a15546fb78b362a32eb0093abbee85cfe602220cdffc4e57737992",
+    "size_bytes": 383028,
+    "downloaded_at": "2026-11-27 23:04:36"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-206.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-206.pdf",
+    "link_text": "ACTA 206",
+    "local_path": "pdfs\\ACTA-No-206.pdf",
+    "filename": "ACTA-No-206.pdf",
+    "sha256": "2a6b6da1f617d470891b9a971c081c356b67fc1b5ad4d2bf9111e16b4c9f0abc",
+    "size_bytes": 276034,
+    "downloaded_at": "2026-11-27 23:04:38"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-210.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-210.pdf",
+    "link_text": "ACTA 210",
+    "local_path": "pdfs\\ACTA-No-210.pdf",
+    "filename": "ACTA-No-210.pdf",
+    "sha256": "356b17e497bb0ae32ae117656b686bf518fbbef158ed68c53fd23aa705a74687",
+    "size_bytes": 2306610,
+    "downloaded_at": "2026-11-27 23:04:39"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-203.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-203.pdf",
+    "link_text": "ACTA 203",
+    "local_path": "pdfs\\ACTA-No-203.pdf",
+    "filename": "ACTA-No-203.pdf",
+    "sha256": "e40a6773ae383d189358018cf16ab9a350f5b31967a81ce4113713e66629e72f",
+    "size_bytes": 743369,
+    "downloaded_at": "2026-11-27 23:04:40"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-207.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-207.pdf",
+    "link_text": "ACTA 207",
+    "local_path": "pdfs\\ACTA-No-207.pdf",
+    "filename": "ACTA-No-207.pdf",
+    "sha256": "317889c5cb05be20e72428e596720e538482f3269207126eb93bbd0884ecf2ce",
+    "size_bytes": 923001,
+    "downloaded_at": "2026-11-27 23:04:41"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-211.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2011/06/ACTA-No-211.pdf",
+    "link_text": "ACTA 211",
+    "local_path": "pdfs\\ACTA-No-211.pdf",
+    "filename": "ACTA-No-211.pdf",
+    "sha256": "bc75bcd389bbde8cea117dff9f79a4e4da8a6a4d464ab3b8fd070e8579184588",
+    "size_bytes": 896191,
+    "downloaded_at": "2026-11-27 23:04:42"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2121.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2121.pdf",
+    "link_text": "ACTA 212",
+    "local_path": "pdfs\\ACTANo2121.pdf",
+    "filename": "ACTANo2121.pdf",
+    "sha256": "d2e4bf21aefc7fc2027b2543d71eb422953e1b8e793f38bb503048d772be9877",
+    "size_bytes": 582495,
+    "downloaded_at": "2026-11-27 23:04:45"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2181.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2181.pdf",
+    "link_text": "ACTA 218",
+    "local_path": "pdfs\\ACTANo2181.pdf",
+    "filename": "ACTANo2181.pdf",
+    "sha256": "753340c53011ab0a758c76854c1fad256c0f35e9cd922d3f06cac2e6c4f146ea",
+    "size_bytes": 787416,
+    "downloaded_at": "2026-11-27 23:04:46"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo223_AP.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo223_AP.pdf",
+    "link_text": "ACTA 223",
+    "local_path": "pdfs\\ACTANo223_AP.pdf",
+    "filename": "ACTANo223_AP.pdf",
+    "sha256": "5dec8cfa77716415b7f7cbeac665dc42ce28a6333bcf19f92f4345502d418290",
+    "size_bytes": 2072370,
+    "downloaded_at": "2026-11-27 23:04:47"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2131.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2131.pdf",
+    "link_text": "ACTA 213",
+    "local_path": "pdfs\\ACTANo2131.pdf",
+    "filename": "ACTANo2131.pdf",
+    "sha256": "e526c402e8d5e49dc1158c21288d470aa507f5b6535bec8494c63954546738e1",
+    "size_bytes": 387608,
+    "downloaded_at": "2026-11-27 23:04:49"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2191.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2191.pdf",
+    "link_text": "ACTA 219",
+    "local_path": "pdfs\\ACTANo2191.pdf",
+    "filename": "ACTANo2191.pdf",
+    "sha256": "0d0aee66b7ab37b3f0b532d4533c78f0a31acbe17be4386517a221099ced6d1b",
+    "size_bytes": 533877,
+    "downloaded_at": "2026-11-27 23:04:50"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo224.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo224.pdf",
+    "link_text": "ACTA 224",
+    "local_path": "pdfs\\ACTANo224.pdf",
+    "filename": "ACTANo224.pdf",
+    "sha256": "3056ffe368c0a00eaea2f9ed482add7aedd6a16d1764af2c16df829a92864311",
+    "size_bytes": 832537,
+    "downloaded_at": "2026-11-27 23:04:51"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2141.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2141.pdf",
+    "link_text": "ACTA 214",
+    "local_path": "pdfs\\ACTANo2141.pdf",
+    "filename": "ACTANo2141.pdf",
+    "sha256": "a00150ca8b29d71aa9aa5466475c42e37ac6291ba67bb3fedf278eef3702b83f",
+    "size_bytes": 724492,
+    "downloaded_at": "2026-11-27 23:04:52"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTA-No-220-5.SEP_.12.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTA-No-220-5.SEP_.12.pdf",
+    "link_text": "ACTA 220",
+    "local_path": "pdfs\\ACTA-No-220-5.SEP_.12.pdf",
+    "filename": "ACTA-No-220-5.SEP_.12.pdf",
+    "sha256": "86d0faa2fa3cd22462ea0a81f31ca31c628fd07dbe1de064e02925e6f16b88fd",
+    "size_bytes": 717002,
+    "downloaded_at": "2026-11-27 23:04:53"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTA_225.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTA_225.pdf",
+    "link_text": "ACTA 225",
+    "local_path": "pdfs\\ACTA_225.pdf",
+    "filename": "ACTA_225.pdf",
+    "sha256": "884b253e0af3f19e9cfa104ca6af1855564983ed6db4790c9d5497b0b9aedcde",
+    "size_bytes": 1149681,
+    "downloaded_at": "2026-11-27 23:04:54"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2153.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2153.pdf",
+    "link_text": "ACTA 215",
+    "local_path": "pdfs\\ACTANo2153.pdf",
+    "filename": "ACTANo2153.pdf",
+    "sha256": "c0e95dc2cdfede4136ec4cbe51e797819357e76b06ef072f429383dcedfe6d09",
+    "size_bytes": 1414984,
+    "downloaded_at": "2026-11-27 23:04:55"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2212.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2212.pdf",
+    "link_text": "ACTA 221",
+    "local_path": "pdfs\\ACTANo2212.pdf",
+    "filename": "ACTANo2212.pdf",
+    "sha256": "05ac79a1bf0934646f99a98ba259614d469da1b716db10864a4a1eb05cc543b3",
+    "size_bytes": 268684,
+    "downloaded_at": "2026-11-27 23:04:56"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTA_226.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTA_226.pdf",
+    "link_text": "ACTA 226",
+    "local_path": "pdfs\\ACTA_226.pdf",
+    "filename": "ACTA_226.pdf",
+    "sha256": "1d1bfb9022cd03c51f6e7f23102c96cb43949b7f5439196a60a317958d62cd13",
+    "size_bytes": 3758868,
+    "downloaded_at": "2026-11-27 23:04:58"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2163.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2163.pdf",
+    "link_text": "ACTA 216",
+    "local_path": "pdfs\\ACTANo2163.pdf",
+    "filename": "ACTANo2163.pdf",
+    "sha256": "3442cb6977d4524497fb4918ffc7554120fe15d6e16c7b18774a34045c7f3211",
+    "size_bytes": 2768780,
+    "downloaded_at": "2026-11-27 23:04:59"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo222.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo222.pdf",
+    "link_text": "ACTA 222",
+    "local_path": "pdfs\\ACTANo222.pdf",
+    "filename": "ACTANo222.pdf",
+    "sha256": "11a866217f9687a971e682c011a4740a98edccc234181277e88927eafa36cdff",
+    "size_bytes": 2114566,
+    "downloaded_at": "2026-11-27 23:05:00"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTA_227.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTA_227.pdf",
+    "link_text": "ACTA 227",
+    "local_path": "pdfs\\ACTA_227.pdf",
+    "filename": "ACTA_227.pdf",
+    "sha256": "48b86ce15e9aa3210c2ae31f7e07fc83dc8d04ff5f533cbadf833fe16fe2dcff",
+    "size_bytes": 2150046,
+    "downloaded_at": "2026-11-27 23:05:01"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2173.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2012/01/ACTANo2173.pdf",
+    "link_text": "ACTA 217",
+    "local_path": "pdfs\\ACTANo2173.pdf",
+    "filename": "ACTANo2173.pdf",
+    "sha256": "fde55d7153e5202d2f9f46ed1f036a32ba47806b191433e1b8639a3ccfd22c17",
+    "size_bytes": 1439866,
+    "downloaded_at": "2026-11-27 23:05:03"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo228.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo228.pdf",
+    "link_text": "ACTA 228",
+    "local_path": "pdfs\\ACTANo228.pdf",
+    "filename": "ACTANo228.pdf",
+    "sha256": "5a3341916dc7b625fe7cf8461d8ffb2d727064d6dad6872357bace4c5a5b29f8",
+    "size_bytes": 1825581,
+    "downloaded_at": "2026-11-27 23:05:06"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo234.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo234.pdf",
+    "link_text": "ACTA 234",
+    "local_path": "pdfs\\ACTANo234.pdf",
+    "filename": "ACTANo234.pdf",
+    "sha256": "a4084dbbf13e918b4b21ad8448a81d907f9931e504471433d4a95348bf569702",
+    "size_bytes": 860694,
+    "downloaded_at": "2026-11-27 23:05:07"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-No-240.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-No-240.pdf",
+    "link_text": "ACTA 240",
+    "local_path": "pdfs\\ACTA-No-240.pdf",
+    "filename": "ACTA-No-240.pdf",
+    "sha256": "5c11dd462689acaaf63de5f9794d04160140500ef018bd5ded317bdb62bf3d66",
+    "size_bytes": 1261474,
+    "downloaded_at": "2026-11-27 23:05:08"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo229.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo229.pdf",
+    "link_text": "ACTA 229",
+    "local_path": "pdfs\\ACTANo229.pdf",
+    "filename": "ACTANo229.pdf",
+    "sha256": "0afbcdb4ae0be825ccae0fb675bbbfb40ca5b6591fe0dada819c368ba5f53e39",
+    "size_bytes": 1078147,
+    "downloaded_at": "2026-11-27 23:05:09"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo235.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo235.pdf",
+    "link_text": "ACTA 235",
+    "local_path": "pdfs\\ACTANo235.pdf",
+    "filename": "ACTANo235.pdf",
+    "sha256": "a77dd99bd6545d698544ca25bb728343aa7aede9878f65fbc658c25a8eaae7a3",
+    "size_bytes": 1138871,
+    "downloaded_at": "2026-11-27 23:05:10"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-241.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-241.pdf",
+    "link_text": "ACTA 241",
+    "local_path": "pdfs\\ACTA-241.pdf",
+    "filename": "ACTA-241.pdf",
+    "sha256": "482e65441d3b03f9da94013b337595dca06a3fc1f2208b5293ca723b8fba28a1",
+    "size_bytes": 1209850,
+    "downloaded_at": "2026-11-27 23:05:11"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo230.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo230.pdf",
+    "link_text": "ACTA 230",
+    "local_path": "pdfs\\ACTANo230.pdf",
+    "filename": "ACTANo230.pdf",
+    "sha256": "713d213da4eac0848e6db89813ff50c79afca751244f91991d43cd37ceff8568",
+    "size_bytes": 994188,
+    "downloaded_at": "2026-11-27 23:05:12"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo236.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo236.pdf",
+    "link_text": "ACTA 236",
+    "local_path": "pdfs\\ACTANo236.pdf",
+    "filename": "ACTANo236.pdf",
+    "sha256": "1c0bfffe0ecdb087ab080d26932ebd1cc340f4b746afad58fdf2f23d0298c9c8",
+    "size_bytes": 901754,
+    "downloaded_at": "2026-11-27 23:05:14"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-242-extraordinaria.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-242-extraordinaria.pdf",
+    "link_text": "ACTA 242",
+    "local_path": "pdfs\\ACTA-242-extraordinaria.pdf",
+    "filename": "ACTA-242-extraordinaria.pdf",
+    "sha256": "984035b027b4b35e230af7f7cf3223f902a7d40ca1da4dc259fc9b646cd0badf",
+    "size_bytes": 288067,
+    "downloaded_at": "2026-11-27 23:05:15"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo2311.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo2311.pdf",
+    "link_text": "ACTA 231",
+    "local_path": "pdfs\\ACTANo2311.pdf",
+    "filename": "ACTANo2311.pdf",
+    "sha256": "4fa7988059f4fa3b07c0d5b386065d6c5b042009766bf1d8d26141cc09b5734f",
+    "size_bytes": 1093054,
+    "downloaded_at": "2026-11-27 23:05:16"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo237.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo237.pdf",
+    "link_text": "ACTA 237",
+    "local_path": "pdfs\\ACTANo237.pdf",
+    "filename": "ACTANo237.pdf",
+    "sha256": "ea9ccbf81457d8049238388a17bc334eea52b46b404a0c62af59db44ddf21f52",
+    "size_bytes": 805000,
+    "downloaded_at": "2026-11-27 23:05:17"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-243-13.NOV_.13.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-243-13.NOV_.13.pdf",
+    "link_text": "ACTA 243",
+    "local_path": "pdfs\\ACTA-243-13.NOV_.13.pdf",
+    "filename": "ACTA-243-13.NOV_.13.pdf",
+    "sha256": "35e5b56a6be53005c99443da5ae11331fa651dc79fef8669d8836209d921bb77",
+    "size_bytes": 517914,
+    "downloaded_at": "2026-11-27 23:05:18"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo232.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo232.pdf",
+    "link_text": "ACTA 232",
+    "local_path": "pdfs\\ACTANo232.pdf",
+    "filename": "ACTANo232.pdf",
+    "sha256": "e2b4c4321d96ceaef3f4a33bc3ce61ab423c37bc3d28909e0a770e2a45eb42fc",
+    "size_bytes": 1059732,
+    "downloaded_at": "2026-11-27 23:05:19"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo238.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo238.pdf",
+    "link_text": "ACTA 238",
+    "local_path": "pdfs\\ACTANo238.pdf",
+    "filename": "ACTANo238.pdf",
+    "sha256": "74d763f2518a4e76c5507899c04fbafd295e29baf3a622d0bf8e1945c7d90202",
+    "size_bytes": 1344633,
+    "downloaded_at": "2026-11-27 23:05:20"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-244.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-244.pdf",
+    "link_text": "ACTA 244",
+    "local_path": "pdfs\\ACTA-244.pdf",
+    "filename": "ACTA-244.pdf",
+    "sha256": "05a6bfc4c794b0051e555a9329c9c8024fe6b9b00f79728220e3dfa965549b05",
+    "size_bytes": 1038427,
+    "downloaded_at": "2026-11-27 23:05:21"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo233.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTANo233.pdf",
+    "link_text": "ACTA 333",
+    "local_path": "pdfs\\ACTANo233.pdf",
+    "filename": "ACTANo233.pdf",
+    "sha256": "f64e1d57918a4866edc93bb6fe9e88a45e29d8a61bc4ff1869ac13c3aad5b581",
+    "size_bytes": 1999167,
+    "downloaded_at": "2026-11-27 23:05:23"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-239.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-239.pdf",
+    "link_text": "ACTA 239",
+    "local_path": "pdfs\\ACTA-239.pdf",
+    "filename": "ACTA-239.pdf",
+    "sha256": "42bf63de00819a4f7d8109e471a28a7e83033fea6ecf477cde5fa66657fae94a",
+    "size_bytes": 1978252,
+    "downloaded_at": "2026-11-27 23:05:24"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-245.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2013/02/ACTA-245.pdf",
+    "link_text": "ACTA 245",
+    "local_path": "pdfs\\ACTA-245.pdf",
+    "filename": "ACTA-245.pdf",
+    "sha256": "24c6753f763d93400d498047a7299debc1dce51d9082e1573bc4f53dd1556c82",
+    "size_bytes": 1015910,
+    "downloaded_at": "2026-11-27 23:05:25"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-246-9DIC14.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-246-9DIC14.pdf",
+    "link_text": "ACTA 246",
+    "local_path": "pdfs\\ACTA-246-9DIC14.pdf",
+    "filename": "ACTA-246-9DIC14.pdf",
+    "sha256": "bad2cc1dc88516c0eb15874ff2be20f866568b78f36bbdc5710894b78782b259",
+    "size_bytes": 586610,
+    "downloaded_at": "2026-11-27 23:05:28"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-251.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-251.pdf",
+    "link_text": "ACTA 251",
+    "local_path": "pdfs\\ACTA-251.pdf",
+    "filename": "ACTA-251.pdf",
+    "sha256": "8ad065dfd1ed469404812c317ac54a02e63a1a2d49be2453240e85446fe32f55",
+    "size_bytes": 492904,
+    "downloaded_at": "2026-11-27 23:05:29"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-256.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-256.pdf",
+    "link_text": "ACTA 256",
+    "local_path": "pdfs\\ACTA-256.pdf",
+    "filename": "ACTA-256.pdf",
+    "sha256": "36c0c1aa6b210de8d67a91a8d1d3b0e312bd3e7b98434515f059d005c19ec6ad",
+    "size_bytes": 667235,
+    "downloaded_at": "2026-11-27 23:05:30"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-261.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-261.pdf",
+    "link_text": "ACTA 261",
+    "local_path": "pdfs\\ACTA-261.pdf",
+    "filename": "ACTA-261.pdf",
+    "sha256": "a12dba54ad22fa1ebd22b5033e60e0aef690feb3816b7038e096c418cb08ecea",
+    "size_bytes": 492079,
+    "downloaded_at": "2026-11-27 23:05:31"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-266-10-de-diciembre-14.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-266-10-de-diciembre-14.pdf",
+    "link_text": "ACTA 266",
+    "local_path": "pdfs\\ACTA-266-10-de-diciembre-14.pdf",
+    "filename": "ACTA-266-10-de-diciembre-14.pdf",
+    "sha256": "b84fcca54378da585d42862bcb9a45a7066251e4e5ca7462b894dc985a865a92",
+    "size_bytes": 229424,
+    "downloaded_at": "2026-11-27 23:05:32"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-247.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-247.pdf",
+    "link_text": "ACTA 247",
+    "local_path": "pdfs\\ACTA-247.pdf",
+    "filename": "ACTA-247.pdf",
+    "sha256": "8bc582ebb14d451e3e0fcbaaf16ac77bd03d59cfb6ddbb2960e1b3edc39a0d78",
+    "size_bytes": 733588,
+    "downloaded_at": "2026-11-27 23:05:33"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-252.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-252.pdf",
+    "link_text": "ACTA 252",
+    "local_path": "pdfs\\ACTA-252.pdf",
+    "filename": "ACTA-252.pdf",
+    "sha256": "e6593bf7fe1b223adfa342d34c9a3607ad76836b97b6487ffe0377ac6aa89355",
+    "size_bytes": 493051,
+    "downloaded_at": "2026-11-27 23:05:34"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-257.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-257.pdf",
+    "link_text": "ACTA 257",
+    "local_path": "pdfs\\ACTA-257.pdf",
+    "filename": "ACTA-257.pdf",
+    "sha256": "aa0c37ae1adb97e5a9021000ee421df1d19bcf911aecb8cb5353aa79491aeaca",
+    "size_bytes": 392882,
+    "downloaded_at": "2026-11-27 23:05:35"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-262.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-262.pdf",
+    "link_text": "ACTA 262",
+    "local_path": "pdfs\\ACTA-262.pdf",
+    "filename": "ACTA-262.pdf",
+    "sha256": "94d405ae4e5cf087a10941e2de552e4d7280d25d99d293324d44976d525ebbab",
+    "size_bytes": 993602,
+    "downloaded_at": "2026-11-27 23:05:37"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-248.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-248.pdf",
+    "link_text": "ACTA 248",
+    "local_path": "pdfs\\ACTA-248.pdf",
+    "filename": "ACTA-248.pdf",
+    "sha256": "0a734d5454d41ff065196f4723b5b04252b23c939a97c1d78546c58f9664f731",
+    "size_bytes": 471494,
+    "downloaded_at": "2026-11-27 23:05:38"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-253.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-253.pdf",
+    "link_text": "ACTA 253",
+    "local_path": "pdfs\\ACTA-253.pdf",
+    "filename": "ACTA-253.pdf",
+    "sha256": "1aea8d58652a80ffb1b59f189366aa1c4b0293fce30475b2947f813274983977",
+    "size_bytes": 481214,
+    "downloaded_at": "2026-11-27 23:05:39"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-258.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-258.pdf",
+    "link_text": "ACTA 258",
+    "local_path": "pdfs\\ACTA-258.pdf",
+    "filename": "ACTA-258.pdf",
+    "sha256": "87b086f16c4e90533ab2e0565c32ea08d6bddbe07cbddafebf0106c4663c059f",
+    "size_bytes": 717922,
+    "downloaded_at": "2026-11-27 23:05:40"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-263.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-263.pdf",
+    "link_text": "ACTA 263",
+    "local_path": "pdfs\\ACTA-263.pdf",
+    "filename": "ACTA-263.pdf",
+    "sha256": "b358588627f0a488ef345961df631032b37180babd3d21e9034f64241f808c9e",
+    "size_bytes": 434675,
+    "downloaded_at": "2026-11-27 23:05:41"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-249.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-249.pdf",
+    "link_text": "ACTA 249",
+    "local_path": "pdfs\\ACTA-249.pdf",
+    "filename": "ACTA-249.pdf",
+    "sha256": "e6398d4710747d3a83ea0a5c421d6e133829d165dcf15de1434ec4359c5ffa28",
+    "size_bytes": 639005,
+    "downloaded_at": "2026-11-27 23:05:42"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-254.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-254.pdf",
+    "link_text": "ACTA 254",
+    "local_path": "pdfs\\ACTA-254.pdf",
+    "filename": "ACTA-254.pdf",
+    "sha256": "cef96c04801a81bd5f452dc6a58ee3fb31bee7ccf09d83b48e5e38abebaf664e",
+    "size_bytes": 731713,
+    "downloaded_at": "2026-11-27 23:05:43"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-259.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-259.pdf",
+    "link_text": "ACTA 259",
+    "local_path": "pdfs\\ACTA-259.pdf",
+    "filename": "ACTA-259.pdf",
+    "sha256": "01b893babefca6f4f4f800ab2b8a192611a75de8403b01491cd8822a31b047c3",
+    "size_bytes": 1318452,
+    "downloaded_at": "2026-11-27 23:05:44"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-264.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-264.pdf",
+    "link_text": "ACTA 264",
+    "local_path": "pdfs\\ACTA-264.pdf",
+    "filename": "ACTA-264.pdf",
+    "sha256": "968a7f4878093e618e153d3804fc2604c38a2ba449c257727dc9ef5a5e3f6a39",
+    "size_bytes": 547988,
+    "downloaded_at": "2026-11-27 23:05:45"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-250.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-250.pdf",
+    "link_text": "ACTA 250",
+    "local_path": "pdfs\\ACTA-250.pdf",
+    "filename": "ACTA-250.pdf",
+    "sha256": "b8578e0ff777d333fd55c61a70592808d8051eb74751c22143f9431ad965fb88",
+    "size_bytes": 468712,
+    "downloaded_at": "2026-11-27 23:05:46"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-255.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-255.pdf",
+    "link_text": "ACTA 255",
+    "local_path": "pdfs\\ACTA-255.pdf",
+    "filename": "ACTA-255.pdf",
+    "sha256": "a833b75eb3484364a256e3747d3c201e48442e1e5d3a2adb57b8bd1b388d4e31",
+    "size_bytes": 698544,
+    "downloaded_at": "2026-11-27 23:05:47"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-260-10-de-sept.14.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-260-10-de-sept.14.pdf",
+    "link_text": "ACTA 260",
+    "local_path": "pdfs\\ACTA-260-10-de-sept.14.pdf",
+    "filename": "ACTA-260-10-de-sept.14.pdf",
+    "sha256": "47e07c069a42c1eb386a48ec5729ea714611ad22864678dac02e3dbba9267ae2",
+    "size_bytes": 613412,
+    "downloaded_at": "2026-11-27 23:05:48"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-265.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2014/09/ACTA-265.pdf",
+    "link_text": "ACTA 265",
+    "local_path": "pdfs\\ACTA-265.pdf",
+    "filename": "ACTA-265.pdf",
+    "sha256": "df514421b8dc004230f497b58d3c1a9416b63a9242cc929410107e324e070919",
+    "size_bytes": 683707,
+    "downloaded_at": "2026-11-27 23:05:49"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-267-15-de-enero-20151.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-267-15-de-enero-20151.pdf",
+    "link_text": "ACTA 267",
+    "local_path": "pdfs\\ACTA-267-15-de-enero-20151.pdf",
+    "filename": "ACTA-267-15-de-enero-20151.pdf",
+    "sha256": "2c7fbbef5bdb6746bdbccfa6194a6ca1ba7cc0f2a06b144a6ebc0ea44ed7b799",
+    "size_bytes": 609738,
+    "downloaded_at": "2026-11-27 23:05:53"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-273-15-ABRIL-2015.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-273-15-ABRIL-2015.pdf",
+    "link_text": "ACTA 273",
+    "local_path": "pdfs\\ACTA-273-15-ABRIL-2015.pdf",
+    "filename": "ACTA-273-15-ABRIL-2015.pdf",
+    "sha256": "ce7330cc1c304ccdf1587e7d2c174cb05983ffcfcddd8baf1102a4df9e105efe",
+    "size_bytes": 444143,
+    "downloaded_at": "2026-11-27 23:05:54"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA_279.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA_279.pdf",
+    "link_text": "ACTA 279",
+    "local_path": "pdfs\\ACTA_279.pdf",
+    "filename": "ACTA_279.pdf",
+    "sha256": "aa5dec1a8df224acefbcfafef3c7ca05b3a53ecdd96b8a6ed6c942ab6fe7b3f5",
+    "size_bytes": 723211,
+    "downloaded_at": "2026-11-27 23:05:55"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-268-29-de-enero-2015.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-268-29-de-enero-2015.pdf",
+    "link_text": "ACTA 268",
+    "local_path": "pdfs\\ACTA-268-29-de-enero-2015.pdf",
+    "filename": "ACTA-268-29-de-enero-2015.pdf",
+    "sha256": "82b7192204a1ad5cfb0e1605bd7cc2bc50bb3a36c00c6a83f85e0e15571a51ab",
+    "size_bytes": 472762,
+    "downloaded_at": "2026-11-27 23:05:56"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-274.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-274.pdf",
+    "link_text": "ACTA 274",
+    "local_path": "pdfs\\ACTA-274.pdf",
+    "filename": "ACTA-274.pdf",
+    "sha256": "abc510fcdee259b810830c9ff611b97b3a54fd1f53123cba58060ab286b2fbd0",
+    "size_bytes": 735303,
+    "downloaded_at": "2026-11-27 23:05:57"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/06/ACTA_280v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/06/ACTA_280v2.pdf",
+    "link_text": "ACTA 280",
+    "local_path": "pdfs\\ACTA_280v2.pdf",
+    "filename": "ACTA_280v2.pdf",
+    "sha256": "bc06c1623b4ad24c07fe29f64b70adf13d9e0c50559a3000a50bdf77c955397c",
+    "size_bytes": 950353,
+    "downloaded_at": "2026-11-27 23:05:58"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-269-11-feb.-2015.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-269-11-feb.-2015.pdf",
+    "link_text": "ACTA 269",
+    "local_path": "pdfs\\ACTA-269-11-feb.-2015.pdf",
+    "filename": "ACTA-269-11-feb.-2015.pdf",
+    "sha256": "2f7dcae6a13c019f15527129f82afaaf08b36e708d818a1a6f708b6afeb117cf",
+    "size_bytes": 630760,
+    "downloaded_at": "2026-11-27 23:05:59"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-275.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-275.pdf",
+    "link_text": "ACTA 275",
+    "local_path": "pdfs\\ACTA-275.pdf",
+    "filename": "ACTA-275.pdf",
+    "sha256": "d59424df87e8071cb6cff6bb3d910fc61cc7767c49299593594ad9cfb4263232",
+    "size_bytes": 679293,
+    "downloaded_at": "2026-11-27 23:06:00"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA281.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA281.pdf",
+    "link_text": "ACTA 281",
+    "local_path": "pdfs\\ACTA281.pdf",
+    "filename": "ACTA281.pdf",
+    "sha256": "1b7ae88cd56df52b6a074a4a338916a87affa6432f1ba197add3f5f0db6db8a8",
+    "size_bytes": 888709,
+    "downloaded_at": "2026-11-27 23:06:01"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA270acuerdos.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA270acuerdos.pdf",
+    "link_text": "ACTA 270",
+    "local_path": "pdfs\\ACTA270acuerdos.pdf",
+    "filename": "ACTA270acuerdos.pdf",
+    "sha256": "7bcc352061401020100f50010a43a5dea222e1d492798dfba69a2d147c1884a1",
+    "size_bytes": 407849,
+    "downloaded_at": "2026-11-27 23:06:02"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-276-11.JUN_.-2015.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-276-11.JUN_.-2015.pdf",
+    "link_text": "ACTA 276",
+    "local_path": "pdfs\\ACTA-276-11.JUN_.-2015.pdf",
+    "filename": "ACTA-276-11.JUN_.-2015.pdf",
+    "sha256": "ce24eb6ec92c529734301b9a50e9ae59c7a4aa1139661b72770fd1e7148052a1",
+    "size_bytes": 627363,
+    "downloaded_at": "2026-11-27 23:06:03"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA282.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA282.pdf",
+    "link_text": "ACTA 282",
+    "local_path": "pdfs\\ACTA282.pdf",
+    "filename": "ACTA282.pdf",
+    "sha256": "b0a1a93cbc04ceaee93c7ccddf0767dda2b0490053a4a8793f70112ffe43f790",
+    "size_bytes": 553627,
+    "downloaded_at": "2026-11-27 23:06:04"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/06/ACTA_271v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/06/ACTA_271v2.pdf",
+    "link_text": "ACTA 271",
+    "local_path": "pdfs\\ACTA_271v2.pdf",
+    "filename": "ACTA_271v2.pdf",
+    "sha256": "358363e718615dab03be6fb0cf227adb5d0e225e678d9d299426b1acfebb9ca4",
+    "size_bytes": 599340,
+    "downloaded_at": "2026-11-27 23:06:05"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA_277.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA_277.pdf",
+    "link_text": "ACTA 277",
+    "local_path": "pdfs\\ACTA_277.pdf",
+    "filename": "ACTA_277.pdf",
+    "sha256": "0da6facf44478fd6389a40af0307972904bb1cc8e46e9366912c361a0253bfef",
+    "size_bytes": 791776,
+    "downloaded_at": "2026-11-27 23:06:07"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-272-20-DE-MARZO.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA-272-20-DE-MARZO.pdf",
+    "link_text": "ACTA 272",
+    "local_path": "pdfs\\ACTA-272-20-DE-MARZO.pdf",
+    "filename": "ACTA-272-20-DE-MARZO.pdf",
+    "sha256": "e4e20b1487b6d139913c501713ab4db2a4f1e7e4d62ec1f82e7c632f96b59204",
+    "size_bytes": 420926,
+    "downloaded_at": "2026-11-27 23:06:08"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA278A.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2015/08/ACTA278A.pdf",
+    "link_text": "ACTA 278",
+    "local_path": "pdfs\\ACTA278A.pdf",
+    "filename": "ACTA278A.pdf",
+    "sha256": "c408875881bf46430f8584bb5c4c56c29ff39f8396950fec7285f9bc76b99a6e",
+    "size_bytes": 508963,
+    "downloaded_at": "2026-11-27 23:06:09"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA283.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA283.pdf",
+    "link_text": "ACTA 283",
+    "local_path": "pdfs\\ACTA283.pdf",
+    "filename": "ACTA283.pdf",
+    "sha256": "309261b0621b49b6445c488db3ef254eb7797f11230ae5a1021f9cfb0f10d0a5",
+    "size_bytes": 590294,
+    "downloaded_at": "2026-11-27 23:06:12"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA289.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA289.pdf",
+    "link_text": "ACTA 289",
+    "local_path": "pdfs\\ACTA289.pdf",
+    "filename": "ACTA289.pdf",
+    "sha256": "c4f3fb85c8d0299e63f3112fc3c0714815f9d103f54951f2ab75340e5366b58a",
+    "size_bytes": 795330,
+    "downloaded_at": "2026-11-27 23:06:13"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA-295-5-DE-OCT.-2016-XTRAORDI.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA-295-5-DE-OCT.-2016-XTRAORDI.pdf",
+    "link_text": "ACTA 295",
+    "local_path": "pdfs\\ACTA-295-5-DE-OCT.-2016-XTRAORDI.pdf",
+    "filename": "ACTA-295-5-DE-OCT.-2016-XTRAORDI.pdf",
+    "sha256": "bfd4e19c3575cea2e4a94ad4a1de06418b08b95267a6b71ebfba3901885db065",
+    "size_bytes": 527385,
+    "downloaded_at": "2026-11-27 23:06:14"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA2841.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA2841.pdf",
+    "link_text": "ACTA 284",
+    "local_path": "pdfs\\ACTA2841.pdf",
+    "filename": "ACTA2841.pdf",
+    "sha256": "7ca3d8a849cdd7680dd1e158b5e037c0e8e2842be07e7ab603ca6330c5601de1",
+    "size_bytes": 872740,
+    "downloaded_at": "2026-11-27 23:06:15"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA290.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA290.pdf",
+    "link_text": "ACTA 290",
+    "local_path": "pdfs\\ACTA290.pdf",
+    "filename": "ACTA290.pdf",
+    "sha256": "f8d2232681f8314b3d88b681859dbd844243f46048a28f9d53a25fe228a6e306",
+    "size_bytes": 673399,
+    "downloaded_at": "2026-11-27 23:06:16"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA-296-19-oct.-2016.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA-296-19-oct.-2016.pdf",
+    "link_text": "ACTA 296",
+    "local_path": "pdfs\\ACTA-296-19-oct.-2016.pdf",
+    "filename": "ACTA-296-19-oct.-2016.pdf",
+    "sha256": "e0adcda798d8a452496b286b0986c80a28ab9fc49904b72b62a49f24d030884b",
+    "size_bytes": 798342,
+    "downloaded_at": "2026-11-27 23:06:17"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA2851.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA2851.pdf",
+    "link_text": "ACTA 285",
+    "local_path": "pdfs\\ACTA2851.pdf",
+    "filename": "ACTA2851.pdf",
+    "sha256": "dac59efbd9862fa45ac7a199652080ba3b1d33e17fafe36da8ad7afa5e9dc2be",
+    "size_bytes": 1186384,
+    "downloaded_at": "2026-11-27 23:06:18"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA-291-29-de-junio-2016.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA-291-29-de-junio-2016.pdf",
+    "link_text": "ACTA 291",
+    "local_path": "pdfs\\ACTA-291-29-de-junio-2016.pdf",
+    "filename": "ACTA-291-29-de-junio-2016.pdf",
+    "sha256": "02278298776596b6a90c1c0c749432a2398a74f200b66112121a0df97c8469e6",
+    "size_bytes": 968680,
+    "downloaded_at": "2026-11-27 23:06:19"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/06/ACTA_297v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/06/ACTA_297v2.pdf",
+    "link_text": "ACTA 297",
+    "local_path": "pdfs\\ACTA_297v2.pdf",
+    "filename": "ACTA_297v2.pdf",
+    "sha256": "a30c9814687b9ce9f8d0d58395fd9c098ed3d9422762766d111894f5e2d8fd22",
+    "size_bytes": 635731,
+    "downloaded_at": "2026-11-27 23:06:20"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA286.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA286.pdf",
+    "link_text": "ACTA 286",
+    "local_path": "pdfs\\ACTA286.pdf",
+    "filename": "ACTA286.pdf",
+    "sha256": "1de1f51b7204d487adf066d22aa1b6b601d1bb7098d4b77c3f8b9b9cfcbec207",
+    "size_bytes": 607432,
+    "downloaded_at": "2026-11-27 23:06:22"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA-292-17-DE-AGOSTO-2016.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA-292-17-DE-AGOSTO-2016.pdf",
+    "link_text": "ACTA 292",
+    "local_path": "pdfs\\ACTA-292-17-DE-AGOSTO-2016.pdf",
+    "filename": "ACTA-292-17-DE-AGOSTO-2016.pdf",
+    "sha256": "4f6da74e5a3b94b4063a7c75e353c3818f4d050923a47606aa0e4bdd45d68728",
+    "size_bytes": 840262,
+    "downloaded_at": "2026-11-27 23:06:23"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA-298-30-de-noviembre-2016.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA-298-30-de-noviembre-2016.pdf",
+    "link_text": "ACTA 298",
+    "local_path": "pdfs\\ACTA-298-30-de-noviembre-2016.pdf",
+    "filename": "ACTA-298-30-de-noviembre-2016.pdf",
+    "sha256": "c4ea156ef15541721fc4aa8917b2495b6fc9fdd28a1a65b244e76821ffdea32c",
+    "size_bytes": 357999,
+    "downloaded_at": "2026-11-27 23:06:24"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA2871.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA2871.pdf",
+    "link_text": "ACTA 287",
+    "local_path": "pdfs\\ACTA2871.pdf",
+    "filename": "ACTA2871.pdf",
+    "sha256": "98109fb258cdb40bb567ea4426da5747acc93aaf75ef751b9bcf15c9302e248d",
+    "size_bytes": 538701,
+    "downloaded_at": "2026-11-27 23:06:25"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA293.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA293.pdf",
+    "link_text": "ACTA 293",
+    "local_path": "pdfs\\ACTA293.pdf",
+    "filename": "ACTA293.pdf",
+    "sha256": "d5b9b988fcf9e6440a8ff6f02aa93869a14011d9ff6adcf2f627d9bd4288c60a",
+    "size_bytes": 301432,
+    "downloaded_at": "2026-11-27 23:06:26"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/Acuerdos-ACTA-299-5-de-diciembre-2016-Corregida-MEAP-13-06-2018.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/Acuerdos-ACTA-299-5-de-diciembre-2016-Corregida-MEAP-13-06-2018.pdf",
+    "link_text": "ACTA 299",
+    "local_path": "pdfs\\Acuerdos-ACTA-299-5-de-diciembre-2016-Corregida-MEAP-13-06-2018.pdf",
+    "filename": "Acuerdos-ACTA-299-5-de-diciembre-2016-Corregida-MEAP-13-06-2018.pdf",
+    "sha256": "dd7aa773c77ed12e62432cec570a1c4bc52d6cc0004b4305d596b28887d95390",
+    "size_bytes": 763560,
+    "downloaded_at": "2026-11-27 23:06:27"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA2881.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/ACTA2881.pdf",
+    "link_text": "ACTA 288",
+    "local_path": "pdfs\\ACTA2881.pdf",
+    "filename": "ACTA2881.pdf",
+    "sha256": "07560821242d1030893b6b7d92adfe211a50dc74a0063efd0f24373d4cb02188",
+    "size_bytes": 497561,
+    "downloaded_at": "2026-11-27 23:06:28"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2016/04/acta294.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2016/04/acta294.pdf",
+    "link_text": "ACTA 294",
+    "local_path": "pdfs\\acta294.pdf",
+    "filename": "acta294.pdf",
+    "sha256": "86dc3547472e7f11ba1797cca60addf4b91586a84be0af982ec3a7a02b4f2502",
+    "size_bytes": 539629,
+    "downloaded_at": "2026-11-27 23:06:29"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-300-18-de-enero-2017.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-300-18-de-enero-2017.pdf",
+    "link_text": "ACTA 300",
+    "local_path": "pdfs\\ACTA-300-18-de-enero-2017.pdf",
+    "filename": "ACTA-300-18-de-enero-2017.pdf",
+    "sha256": "6571718ba877d7378818f7666e83e9410f713b6151eaee91fc14c654248c2202",
+    "size_bytes": 931688,
+    "downloaded_at": "2026-11-27 23:06:32"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-306-4-de-mayo-2017.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-306-4-de-mayo-2017.pdf",
+    "link_text": "ACTA 306",
+    "local_path": "pdfs\\ACTA-306-4-de-mayo-2017.pdf",
+    "filename": "ACTA-306-4-de-mayo-2017.pdf",
+    "sha256": "a043468c8ba5d4ef1e95fc048f239db4bb224710d31ca81555bd6233e0aace8f",
+    "size_bytes": 769093,
+    "downloaded_at": "2026-11-27 23:06:33"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-312-18-de-oct-20171.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-312-18-de-oct-20171.pdf",
+    "link_text": "ACTA 312",
+    "local_path": "pdfs\\ACTA-312-18-de-oct-20171.pdf",
+    "filename": "ACTA-312-18-de-oct-20171.pdf",
+    "sha256": "8962d59690dfb4b86942a99cdce37cc905d2d2f3939236a569face0256b3d824",
+    "size_bytes": 680646,
+    "downloaded_at": "2026-11-27 23:06:34"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-301-8-de-febrero-20172.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-301-8-de-febrero-20172.pdf",
+    "link_text": "ACTA 301",
+    "local_path": "pdfs\\ACTA-301-8-de-febrero-20172.pdf",
+    "filename": "ACTA-301-8-de-febrero-20172.pdf",
+    "sha256": "f44ba15b689ea792cdb7fa1953fef8a64b019a83cb26afe7f6b18b0a09fe5ed6",
+    "size_bytes": 724832,
+    "downloaded_at": "2026-11-27 23:06:35"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-307-6-DE-JUNIO-2017.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-307-6-DE-JUNIO-2017.pdf",
+    "link_text": "ACTA 307",
+    "local_path": "pdfs\\ACTA-307-6-DE-JUNIO-2017.pdf",
+    "filename": "ACTA-307-6-DE-JUNIO-2017.pdf",
+    "sha256": "9fbedb998fbfcc16594131737b713a93934475471e57ccd9d407a54d48ee5f20",
+    "size_bytes": 623290,
+    "downloaded_at": "2026-11-27 23:06:36"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-313-31-de-oct-2017Acuerdos-C.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-313-31-de-oct-2017Acuerdos-C.pdf",
+    "link_text": "ACTA 313",
+    "local_path": "pdfs\\ACTA-313-31-de-oct-2017Acuerdos-C.pdf",
+    "filename": "ACTA-313-31-de-oct-2017Acuerdos-C.pdf",
+    "sha256": "43925ed78fffca3e17e3455bd49b9217ca57f0643d69a1d05d73f8ca5b05fe5c",
+    "size_bytes": 628726,
+    "downloaded_at": "2026-11-27 23:06:37"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-302-2-de-marzo-2017.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-302-2-de-marzo-2017.pdf",
+    "link_text": "ACTA 302",
+    "local_path": "pdfs\\ACTA-302-2-de-marzo-2017.pdf",
+    "filename": "ACTA-302-2-de-marzo-2017.pdf",
+    "sha256": "8b60cc153e5b61c7ce72b24708147705ffdf13e3c354a306d600218ce490ce83",
+    "size_bytes": 669585,
+    "downloaded_at": "2026-11-27 23:06:39"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/09/ACTA_308.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/09/ACTA_308.pdf",
+    "link_text": "ACTA 308",
+    "local_path": "pdfs\\ACTA_308.pdf",
+    "filename": "ACTA_308.pdf",
+    "sha256": "b22eb2118413ef6bf0fb8a2c256156991929f37a70d7a430d4a793db35292fc6",
+    "size_bytes": 1087658,
+    "downloaded_at": "2026-11-27 23:06:40"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-314-EXTRAORDINARIA-6-de-noviembre-2017Acuerdos.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-314-EXTRAORDINARIA-6-de-noviembre-2017Acuerdos.pdf",
+    "link_text": "ACTA 314",
+    "local_path": "pdfs\\ACTA-314-EXTRAORDINARIA-6-de-noviembre-2017Acuerdos.pdf",
+    "filename": "ACTA-314-EXTRAORDINARIA-6-de-noviembre-2017Acuerdos.pdf",
+    "sha256": "86ad0077d5cc57cfad53e3d6522d135609846162826ebd2846e8d7b7bcca940a",
+    "size_bytes": 500180,
+    "downloaded_at": "2026-11-27 23:06:41"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-303-16-de-marzo-20171.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-303-16-de-marzo-20171.pdf",
+    "link_text": "ACTA 303",
+    "local_path": "pdfs\\ACTA-303-16-de-marzo-20171.pdf",
+    "filename": "ACTA-303-16-de-marzo-20171.pdf",
+    "sha256": "c03e51473c1be5b22d2adcb8beb3fec413d6c6c804dd50bc68cb9c9c724c777a",
+    "size_bytes": 625807,
+    "downloaded_at": "2026-11-27 23:06:42"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-309-30-DE-AGOSTO-2017.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-309-30-DE-AGOSTO-2017.pdf",
+    "link_text": "ACTA 309",
+    "local_path": "pdfs\\ACTA-309-30-DE-AGOSTO-2017.pdf",
+    "filename": "ACTA-309-30-DE-AGOSTO-2017.pdf",
+    "sha256": "025ca84cd79f47e9f06a30e47214e03c59b3e4ac4bcdb11d5c0efad8e48eaf1b",
+    "size_bytes": 664504,
+    "downloaded_at": "2026-11-27 23:06:43"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-315-22-de-nov-2017Acuerdos-ajustes-2-05-2018.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-315-22-de-nov-2017Acuerdos-ajustes-2-05-2018.pdf",
+    "link_text": "ACTA 315",
+    "local_path": "pdfs\\ACTA-315-22-de-nov-2017Acuerdos-ajustes-2-05-2018.pdf",
+    "filename": "ACTA-315-22-de-nov-2017Acuerdos-ajustes-2-05-2018.pdf",
+    "sha256": "f7acf8782e97962116ca2e97640865d7998d9fe8e62d5efed5f08d75d5594e48",
+    "size_bytes": 357252,
+    "downloaded_at": "2026-11-27 23:06:44"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-304-5-de-ABRIL-20171.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-304-5-de-ABRIL-20171.pdf",
+    "link_text": "ACTA 304",
+    "local_path": "pdfs\\ACTA-304-5-de-ABRIL-20171.pdf",
+    "filename": "ACTA-304-5-de-ABRIL-20171.pdf",
+    "sha256": "68772d18b6ff189f20ac000c698dbcd43370aeb7cb543b027e7a4cce6306a2cf",
+    "size_bytes": 857606,
+    "downloaded_at": "2026-11-27 23:06:45"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-310-EXTRAORDINARIA-21-DE-SEPT-2017para-publicar.doc.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-310-EXTRAORDINARIA-21-DE-SEPT-2017para-publicar.doc.pdf",
+    "link_text": "ACTA 310",
+    "local_path": "pdfs\\ACTA-310-EXTRAORDINARIA-21-DE-SEPT-2017para-publicar.doc.pdf",
+    "filename": "ACTA-310-EXTRAORDINARIA-21-DE-SEPT-2017para-publicar.doc.pdf",
+    "sha256": "f508cb4f1fec672ea7a00194037448797239ca4e89d773435e43a67a556eeb89",
+    "size_bytes": 533272,
+    "downloaded_at": "2026-11-27 23:06:46"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-316-06-de-dic-2017-Acuerdos-aprobados-mod-18may18.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-316-06-de-dic-2017-Acuerdos-aprobados-mod-18may18.pdf",
+    "link_text": "ACTA 316",
+    "local_path": "pdfs\\ACTA-316-06-de-dic-2017-Acuerdos-aprobados-mod-18may18.pdf",
+    "filename": "ACTA-316-06-de-dic-2017-Acuerdos-aprobados-mod-18may18.pdf",
+    "sha256": "6d6349a592c9a06941ca1df9f45a1b7a571b6c1c5b34983193ac16bbcaec15c0",
+    "size_bytes": 613972,
+    "downloaded_at": "2026-11-27 23:06:47"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-305-EXTRAORDINARIA-20-de-abril-2017.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2017/03/ACTA-305-EXTRAORDINARIA-20-de-abril-2017.pdf",
+    "link_text": "ACTA 305",
+    "local_path": "pdfs\\ACTA-305-EXTRAORDINARIA-20-de-abril-2017.pdf",
+    "filename": "ACTA-305-EXTRAORDINARIA-20-de-abril-2017.pdf",
+    "sha256": "aaa75942ef56b91c63e3ff3832caa77e9892f1dba468218d2352552882db1a8c",
+    "size_bytes": 600858,
+    "downloaded_at": "2026-11-27 23:06:48"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/08/ACTA_311v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/08/ACTA_311v2.pdf",
+    "link_text": "ACTA 311",
+    "local_path": "pdfs\\ACTA_311v2.pdf",
+    "filename": "ACTA_311v2.pdf",
+    "sha256": "e33596d136ff3a22521916f7703c9fa8698485db0e5a1cce723a3b79f3667fba",
+    "size_bytes": 1497974,
+    "downloaded_at": "2026-11-27 23:06:49"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_317.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_317.pdf",
+    "link_text": "ACTA 317",
+    "local_path": "pdfs\\ACTA_317.pdf",
+    "filename": "ACTA_317.pdf",
+    "sha256": "e66a4cab7dbc32ef01de27f211ded2c5f2f69e5acbdd49fd3cb5ab73319c969f",
+    "size_bytes": 852502,
+    "downloaded_at": "2026-11-27 23:06:51"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_343v3.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_343v3.pdf",
+    "link_text": "ACTA 343",
+    "local_path": "pdfs\\ACTA_343v3.pdf",
+    "filename": "ACTA_343v3.pdf",
+    "sha256": "3806ca569c509fcc05125cd00f779fbb79dee2ccf11c9ba9b69424af25b393b9",
+    "size_bytes": 1319895,
+    "downloaded_at": "2026-11-27 23:06:54"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/11/ACTA_349v3.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/11/ACTA_349v3.pdf",
+    "link_text": "ACTA 349",
+    "local_path": "pdfs\\ACTA_349v3.pdf",
+    "filename": "ACTA_349v3.pdf",
+    "sha256": "93d04ae6de91c9a00d2a9fc8e2b34823723f5df8435d35de5c4a4b5365e56e9c",
+    "size_bytes": 838812,
+    "downloaded_at": "2026-11-27 23:06:55"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-355.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-355.pdf",
+    "link_text": "ACTA 355",
+    "local_path": "pdfs\\ACTA-355.pdf",
+    "filename": "ACTA-355.pdf",
+    "sha256": "c431ef4a6222885020d341a519fd66d154fac27a0df50ca2c1667a10e16405b5",
+    "size_bytes": 653514,
+    "downloaded_at": "2026-11-27 23:06:56"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/09/ACTA_361.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/09/ACTA_361.pdf",
+    "link_text": "ACTA 361",
+    "local_path": "pdfs\\ACTA_361.pdf",
+    "filename": "ACTA_361.pdf",
+    "sha256": "4b534a35b6ba6f155580e2f8a4a8349f30e1e64ca77b30a1f710f20557a86e58",
+    "size_bytes": 941021,
+    "downloaded_at": "2026-11-27 23:06:57"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/12/ACTA_367.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/12/ACTA_367.pdf",
+    "link_text": "ACTA 367",
+    "local_path": "pdfs\\ACTA_367.pdf",
+    "filename": "ACTA_367.pdf",
+    "sha256": "b3d25851349bacc739934847540b5271e5dadb8a71df273f6df5ff090b3cbee7",
+    "size_bytes": 655900,
+    "downloaded_at": "2026-11-27 23:06:58"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_344v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_344v2.pdf",
+    "link_text": "ACTA 344",
+    "local_path": "pdfs\\ACTA_344v2.pdf",
+    "filename": "ACTA_344v2.pdf",
+    "sha256": "fe0b8fe84656f737ed0d77199781c7e06b6ef33fe03905cc811c0575ac5e0c40",
+    "size_bytes": 185956,
+    "downloaded_at": "2026-11-27 23:06:59"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-350.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-350.pdf",
+    "link_text": "ACTA 350",
+    "local_path": "pdfs\\ACTA-350.pdf",
+    "filename": "ACTA-350.pdf",
+    "sha256": "0b17e27a98f2a9cead6ddf6e4354391af3081afb7006a5edfdd32064cc4eecf6",
+    "size_bytes": 598667,
+    "downloaded_at": "2026-11-27 23:07:00"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-356.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-356.pdf",
+    "link_text": "ACTA 356",
+    "local_path": "pdfs\\ACTA-356.pdf",
+    "filename": "ACTA-356.pdf",
+    "sha256": "c3d0a8ae8e8d6e47111f1722b7560cb3b6bb3ee8c7af5a2c621db4d60d27265d",
+    "size_bytes": 774968,
+    "downloaded_at": "2026-11-27 23:07:01"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/11/ACTA_362v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/11/ACTA_362v2.pdf",
+    "link_text": "ACTA 362",
+    "local_path": "pdfs\\ACTA_362v2.pdf",
+    "filename": "ACTA_362v2.pdf",
+    "sha256": "5677192f7077bfaad9c96b1a584a75bc3500df2c7c6a8d11506f68a3db12683d",
+    "size_bytes": 360773,
+    "downloaded_at": "2026-11-27 23:07:02"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/06/ACTA_368.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/06/ACTA_368.pdf",
+    "link_text": "ACTA 368",
+    "local_path": "pdfs\\ACTA_368.pdf",
+    "filename": "ACTA_368.pdf",
+    "sha256": "a8348d453a9b13ca1e5a60fe0300e6b0fe04463d938ef43d7d193dd02b5541ad",
+    "size_bytes": 383466,
+    "downloaded_at": "2026-11-27 23:07:03"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_345v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_345v2.pdf",
+    "link_text": "ACTA 345",
+    "local_path": "pdfs\\ACTA_345v2.pdf",
+    "filename": "ACTA_345v2.pdf",
+    "sha256": "6f78486283774c285f6e76fa16de2af80b13bbef31b77e19f0096a45e2934688",
+    "size_bytes": 1074513,
+    "downloaded_at": "2026-11-27 23:07:05"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-351.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-351.pdf",
+    "link_text": "ACTA 351",
+    "local_path": "pdfs\\ACTA-351.pdf",
+    "filename": "ACTA-351.pdf",
+    "sha256": "129de277a83a90decf12babe83e959b87ccda97153bf60921e481946a62ab69d",
+    "size_bytes": 756750,
+    "downloaded_at": "2026-11-27 23:07:06"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_357.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_357.pdf",
+    "link_text": "ACTA 357",
+    "local_path": "pdfs\\ACTA_357.pdf",
+    "filename": "ACTA_357.pdf",
+    "sha256": "eacacdc5e8c189458475d24afe7ae7728a34d62dabb4a447a3192a527811d3e0",
+    "size_bytes": 946803,
+    "downloaded_at": "2026-11-27 23:07:07"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/11/ACTA_363.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/11/ACTA_363.pdf",
+    "link_text": "ACTA_363",
+    "local_path": "pdfs\\ACTA_363.pdf",
+    "filename": "ACTA_363.pdf",
+    "sha256": "5fc1ae8d8a6128c60a258fbd04ea193b452487c475e8546041201c5f79b5a43e",
+    "size_bytes": 695755,
+    "downloaded_at": "2026-11-27 23:07:08"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_346v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_346v2.pdf",
+    "link_text": "ACTA 346",
+    "local_path": "pdfs\\ACTA_346v2.pdf",
+    "filename": "ACTA_346v2.pdf",
+    "sha256": "ad3b634dceae3cd505bc304271af4b3781086df2745ff59e841c4bd7e47e5a48",
+    "size_bytes": 337302,
+    "downloaded_at": "2026-11-27 23:07:09"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-352.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-352.pdf",
+    "link_text": "ACTA 352",
+    "local_path": "pdfs\\ACTA-352.pdf",
+    "filename": "ACTA-352.pdf",
+    "sha256": "0ff7dd32982ea4657708abe23bf4b63ca8c8958d430210eb193368d4005ec581",
+    "size_bytes": 665392,
+    "downloaded_at": "2026-11-27 23:07:10"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA_358.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA_358.pdf",
+    "link_text": "ACTA 358",
+    "local_path": "pdfs\\ACTA_358.pdf",
+    "filename": "ACTA_358.pdf",
+    "sha256": "56d00de9f03d744d001acc5071465bc2b00261111bbd26587d9ffaecd6851f8e",
+    "size_bytes": 542071,
+    "downloaded_at": "2026-11-27 23:07:11"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/11/ACTA_364.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/11/ACTA_364.pdf",
+    "link_text": "ACTA 364",
+    "local_path": "pdfs\\ACTA_364.pdf",
+    "filename": "ACTA_364.pdf",
+    "sha256": "0071f3bf0ddbc28dd6efb0bace62538731757bb3e1bb8999b1f499d80aebb244",
+    "size_bytes": 830198,
+    "downloaded_at": "2026-11-27 23:07:12"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/11/ACTA_347v3.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/11/ACTA_347v3.pdf",
+    "link_text": "ACTA 347",
+    "local_path": "pdfs\\ACTA_347v3.pdf",
+    "filename": "ACTA_347v3.pdf",
+    "sha256": "c928da9e0701975670ad13657f609c01bbe00c3268c1449d01c827f8400e6854",
+    "size_bytes": 287809,
+    "downloaded_at": "2026-11-27 23:07:13"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-353.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-353.pdf",
+    "link_text": "ACTA 353",
+    "local_path": "pdfs\\ACTA-353.pdf",
+    "filename": "ACTA-353.pdf",
+    "sha256": "98f5744dbc6b4b8ac8dbc698cf0e25a462cdd62189555dbb3ffbb89d8a82dd70",
+    "size_bytes": 1291537,
+    "downloaded_at": "2026-11-27 23:07:14"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/08/ACTA_359.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/08/ACTA_359.pdf",
+    "link_text": "ACTA 359",
+    "local_path": "pdfs\\ACTA_359.pdf",
+    "filename": "ACTA_359.pdf",
+    "sha256": "b9fecb8d05a18844f6ae456685939e71cdd382a030bc65cc6ca25cd18d80d621",
+    "size_bytes": 384653,
+    "downloaded_at": "2026-11-27 23:07:16"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/06/ACTA_365v4.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/06/ACTA_365v4.pdf",
+    "link_text": "ACTA 365",
+    "local_path": "pdfs\\ACTA_365v4.pdf",
+    "filename": "ACTA_365v4.pdf",
+    "sha256": "0de4bcda3ee9d530ba4fd6574c920669ad7b1988ba79f35a94aea25fed7c8f45",
+    "size_bytes": 810151,
+    "downloaded_at": "2026-11-27 23:07:17"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-348.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/07/ACTA-348.pdf",
+    "link_text": "ACTA 348",
+    "local_path": "pdfs\\ACTA-348.pdf",
+    "filename": "ACTA-348.pdf",
+    "sha256": "eb42f9ec8177c1a4f5c8854bb2586d8c9ef24214b10b6c101860a88abb0045d9",
+    "size_bytes": 1087672,
+    "downloaded_at": "2026-11-27 23:07:18"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/12/ACTA_354v3.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/12/ACTA_354v3.pdf",
+    "link_text": "ACTA 354",
+    "local_path": "pdfs\\ACTA_354v3.pdf",
+    "filename": "ACTA_354v3.pdf",
+    "sha256": "35bd690e93c07dfb29485c5885a8b0e2177d7d23b0b2735b26bc56e3eabba70a",
+    "size_bytes": 315654,
+    "downloaded_at": "2026-11-27 23:07:19"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/05/ACTA_360A.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/05/ACTA_360A.pdf",
+    "link_text": "ACTA 360",
+    "local_path": "pdfs\\ACTA_360A.pdf",
+    "filename": "ACTA_360A.pdf",
+    "sha256": "effd726baf6c955f1479dcfb00ee7b84e502f33d85261e7b90b4138e9649fb17",
+    "size_bytes": 287435,
+    "downloaded_at": "2026-11-27 23:07:20"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/01/ACTA_366v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/01/ACTA_366v2.pdf",
+    "link_text": "ACTA 366",
+    "local_path": "pdfs\\ACTA_366v2.pdf",
+    "filename": "ACTA_366v2.pdf",
+    "sha256": "22d9d4523a01d230b75de4c73ad0ca1f545a3e1b5d91f4524174a8c4022dd79d",
+    "size_bytes": 843045,
+    "downloaded_at": "2026-11-27 23:07:21"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/01/ACTA_369.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/01/ACTA_369.pdf",
+    "link_text": "ACTA 369",
+    "local_path": "pdfs\\ACTA_369.pdf",
+    "filename": "ACTA_369.pdf",
+    "sha256": "ff19f63c083e1b916b252f97edbb75f5643cbd3705fac76911f2f2bd11862506",
+    "size_bytes": 987964,
+    "downloaded_at": "2026-11-27 23:07:24"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/06/ACTA_375.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/06/ACTA_375.pdf",
+    "link_text": "ACTA 375",
+    "local_path": "pdfs\\ACTA_375.pdf",
+    "filename": "ACTA_375.pdf",
+    "sha256": "61f30692998cf376e9419d8dbfcf5e047f836958749a790e2b9a8dbd2017ac5d",
+    "size_bytes": 567448,
+    "downloaded_at": "2026-11-27 23:07:25"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/03/ACTA_381v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/03/ACTA_381v2.pdf",
+    "link_text": "ACTA 381",
+    "local_path": "pdfs\\ACTA_381v2.pdf",
+    "filename": "ACTA_381v2.pdf",
+    "sha256": "30ba859f3ec65f4b34773cc6c8346044a7df3d8d8c206a365ce99105bd5db8df",
+    "size_bytes": 389748,
+    "downloaded_at": "2026-11-27 23:07:26"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/12/ACTA_387.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/12/ACTA_387.pdf",
+    "link_text": "ACTA 387",
+    "local_path": "pdfs\\ACTA_387.pdf",
+    "filename": "ACTA_387.pdf",
+    "sha256": "2dee96143a94fc071923bafa0c44b08b3247680b6d7d9eae6af9fc3feb27174c",
+    "size_bytes": 234091,
+    "downloaded_at": "2026-11-27 23:07:27"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/01/ACTA_370v4.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/01/ACTA_370v4.pdf",
+    "link_text": "ACTA 370",
+    "local_path": "pdfs\\ACTA_370v4.pdf",
+    "filename": "ACTA_370v4.pdf",
+    "sha256": "06941f51ed0a8d9d90fcbbb1b0c9e9a02da2aa3f61a7761e24c5e2dd7bd59742",
+    "size_bytes": 1020449,
+    "downloaded_at": "2026-11-27 23:07:28"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/06/ACTA_376_ACUERDOS.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/06/ACTA_376_ACUERDOS.pdf",
+    "link_text": "ACTA 376",
+    "local_path": "pdfs\\ACTA_376_ACUERDOS.pdf",
+    "filename": "ACTA_376_ACUERDOS.pdf",
+    "sha256": "f0e13e2dba6e4c09eefeaf40af55f0ea3c6c955dab326be1cce97c743ea938fc",
+    "size_bytes": 183162,
+    "downloaded_at": "2026-11-27 23:07:29"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/10/ACTA_382.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/10/ACTA_382.pdf",
+    "link_text": "ACTA 382",
+    "local_path": "pdfs\\ACTA_382.pdf",
+    "filename": "ACTA_382.pdf",
+    "sha256": "02bbba2d04f6cb35f4b3371f19d305eeb06171816fd6d973be621682d08442c5",
+    "size_bytes": 965639,
+    "downloaded_at": "2026-11-27 23:07:30"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/12/ACTA_388.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/12/ACTA_388.pdf",
+    "link_text": "ACTA 388",
+    "local_path": "pdfs\\ACTA_388.pdf",
+    "filename": "ACTA_388.pdf",
+    "sha256": "85531af5317d437aaf6d6825c8f8a9d107c85492a5221aa4f97207e202ee3170",
+    "size_bytes": 128681,
+    "downloaded_at": "2026-11-27 23:07:32"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/05/ACTA_371.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/05/ACTA_371.pdf",
+    "link_text": "ACTA 371",
+    "local_path": "pdfs\\ACTA_371.pdf",
+    "filename": "ACTA_371.pdf",
+    "sha256": "801c85b447c2d482c60ddfa8cc123fcc0123370fb34e3a15a1c4b27578a4f558",
+    "size_bytes": 1047802,
+    "downloaded_at": "2026-11-27 23:07:33"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/08/ACTA_377.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/08/ACTA_377.pdf",
+    "link_text": "ACTA 377",
+    "local_path": "pdfs\\ACTA_377.pdf",
+    "filename": "ACTA_377.pdf",
+    "sha256": "47a90e34eb3e2c69d1e2a28f006b64950e5ac849afcfd7e69842518368da97a8",
+    "size_bytes": 160086,
+    "downloaded_at": "2026-11-27 23:07:34"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/10/ACTA_383.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/10/ACTA_383.pdf",
+    "link_text": "ACTA 383",
+    "local_path": "pdfs\\ACTA_383.pdf",
+    "filename": "ACTA_383.pdf",
+    "sha256": "01fdded07223c30babb6f267d9976d9c8c17dd5a9b54ef927a53b2903ac932fa",
+    "size_bytes": 698154,
+    "downloaded_at": "2026-11-27 23:07:35"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/01/ACTA_389CA.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/01/ACTA_389CA.pdf",
+    "link_text": "ACTA 389",
+    "local_path": "pdfs\\ACTA_389CA.pdf",
+    "filename": "ACTA_389CA.pdf",
+    "sha256": "bc02fcc5daaeea0d5d73b1c55c3973602bc72055b1f8a4132d81df2a697fc4c0",
+    "size_bytes": 383170,
+    "downloaded_at": "2026-11-27 23:07:36"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/03/ACTA_372.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/03/ACTA_372.pdf",
+    "link_text": "ACTA 372",
+    "local_path": "pdfs\\ACTA_372.pdf",
+    "filename": "ACTA_372.pdf",
+    "sha256": "04a226d463080ee2e371e9942324c2d3c4b2c4299a86ef4c8dceae38c3618394",
+    "size_bytes": 655367,
+    "downloaded_at": "2026-11-27 23:07:37"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/08/ACTA_378.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/08/ACTA_378.pdf",
+    "link_text": "ACTA 378",
+    "local_path": "pdfs\\ACTA_378.pdf",
+    "filename": "ACTA_378.pdf",
+    "sha256": "96900ce7cfe6d3aebcaf6d2607ed68a818282cae880f1972719d8e0a3af0ff68",
+    "size_bytes": 216629,
+    "downloaded_at": "2026-11-27 23:07:38"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/11/ACTA_384.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/11/ACTA_384.pdf",
+    "link_text": "ACTA 384",
+    "local_path": "pdfs\\ACTA_384.pdf",
+    "filename": "ACTA_384.pdf",
+    "sha256": "1e0f134f7b9d554ea324b6391b25b30a47b9499e6d3a7351e20396597d01d066",
+    "size_bytes": 258662,
+    "downloaded_at": "2026-11-27 23:07:39"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/01/ACTA_390.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/01/ACTA_390.pdf",
+    "link_text": "ACTA 390",
+    "local_path": "pdfs\\ACTA_390.pdf",
+    "filename": "ACTA_390.pdf",
+    "sha256": "064888368ecd549fe3d6aed40dd0ea0f295d923da167bce558701e34d0cef774",
+    "size_bytes": 634540,
+    "downloaded_at": "2026-11-27 23:07:40"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/05/ACTA_373.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/05/ACTA_373.pdf",
+    "link_text": "ACTA 373",
+    "local_path": "pdfs\\ACTA_373.pdf",
+    "filename": "ACTA_373.pdf",
+    "sha256": "ecd5fd529f1972c07d415775e9e4d11e3e77a45cfc75e01ba62bfd11cd857020",
+    "size_bytes": 289512,
+    "downloaded_at": "2026-11-27 23:07:41"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/09/ACTA_379.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/09/ACTA_379.pdf",
+    "link_text": "ACTA 379",
+    "local_path": "pdfs\\ACTA_379.pdf",
+    "filename": "ACTA_379.pdf",
+    "sha256": "3d5a32aedd006092cf227e417e47b66122a523b7ee23f2dfbf3b5bace2d57854",
+    "size_bytes": 309766,
+    "downloaded_at": "2026-11-27 23:07:42"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/11/ACTA_385.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/11/ACTA_385.pdf",
+    "link_text": "ACTA 385",
+    "local_path": "pdfs\\ACTA_385.pdf",
+    "filename": "ACTA_385.pdf",
+    "sha256": "2c209fe27b2fa4338098721d04b479eeca7b02d92a75ed03d034651aaaa0d547",
+    "size_bytes": 133989,
+    "downloaded_at": "2026-11-27 23:07:43"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/01/ACTA_391.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/01/ACTA_391.pdf",
+    "link_text": "ACTA 391",
+    "local_path": "pdfs\\ACTA_391.pdf",
+    "filename": "ACTA_391.pdf",
+    "sha256": "00c41bbc8c5fbfd733fb24d2576753c1a9e835529d2e790ce708e510ceef9d71",
+    "size_bytes": 253362,
+    "downloaded_at": "2026-11-27 23:07:44"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/09/ACTA_374v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/09/ACTA_374v2.pdf",
+    "link_text": "ACTA 374",
+    "local_path": "pdfs\\ACTA_374v2.pdf",
+    "filename": "ACTA_374v2.pdf",
+    "sha256": "6324368d256c3b160b4b9916556e3a6b7d993474012fd29e0d71dabc4162e9ef",
+    "size_bytes": 797902,
+    "downloaded_at": "2026-11-27 23:07:45"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2020/09/ACTA_380.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2020/09/ACTA_380.pdf",
+    "link_text": "ACTA 380",
+    "local_path": "pdfs\\ACTA_380.pdf",
+    "filename": "ACTA_380.pdf",
+    "sha256": "25822303d5e554c7e162f19d2ae9ddbd31d57e3b7b2c969912d0c23a7ef7e75d",
+    "size_bytes": 153191,
+    "downloaded_at": "2026-11-27 23:07:46"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/03/ACTA_386v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/03/ACTA_386v2.pdf",
+    "link_text": "ACTA 386",
+    "local_path": "pdfs\\ACTA_386v2.pdf",
+    "filename": "ACTA_386v2.pdf",
+    "sha256": "151de12cd277c01bacdb582fd7051356a223e19fabdf0016f57ebdaa4574af50",
+    "size_bytes": 327237,
+    "downloaded_at": "2026-11-27 23:07:47"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/05/ACTA_392v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/05/ACTA_392v2.pdf",
+    "link_text": "ACTA 392",
+    "local_path": "pdfs\\ACTA_392v2.pdf",
+    "filename": "ACTA_392v2.pdf",
+    "sha256": "2e10694ba5c6dab53a6fe30bbae3183e1078947d64ea2eeef935601da5b9e84a",
+    "size_bytes": 365871,
+    "downloaded_at": "2026-11-27 23:07:50"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/04/ACTA_398.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/04/ACTA_398.pdf",
+    "link_text": "ACTA 398",
+    "local_path": "pdfs\\ACTA_398.pdf",
+    "filename": "ACTA_398.pdf",
+    "sha256": "6dcd32bbf42bae14b9a22f3aaca8fda671db71a86fdbd84dda9cc2ca35aeea95",
+    "size_bytes": 96761,
+    "downloaded_at": "2026-11-27 23:07:51"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/08/ACTA_404.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/08/ACTA_404.pdf",
+    "link_text": "ACTA 404",
+    "local_path": "pdfs\\ACTA_404.pdf",
+    "filename": "ACTA_404.pdf",
+    "sha256": "68f8fbd1fd8751c338894c745934b94184ec96c80f64de89cc8f5ed9a1c505c2",
+    "size_bytes": 278270,
+    "downloaded_at": "2026-11-27 23:07:52"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_410V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_410V2.pdf",
+    "link_text": "ACTA 410",
+    "local_path": "pdfs\\Acta_410V2.pdf",
+    "filename": "Acta_410V2.pdf",
+    "sha256": "9e6389fd8741c0372a62cb36aaad5863225b643605382feb98b933cf64109074",
+    "size_bytes": 938681,
+    "downloaded_at": "2026-11-27 23:07:54"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_416V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_416V2.pdf",
+    "link_text": "ACTA 416",
+    "local_path": "pdfs\\Acta_416V2.pdf",
+    "filename": "Acta_416V2.pdf",
+    "sha256": "da1524ed870fc6fd22ef67c2978333daadf9cf81f00f0fc61c51b5c012caaed2",
+    "size_bytes": 1188002,
+    "downloaded_at": "2026-11-27 23:07:55"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/03/ACTA_393.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/03/ACTA_393.pdf",
+    "link_text": "ACTA 393",
+    "local_path": "pdfs\\ACTA_393.pdf",
+    "filename": "ACTA_393.pdf",
+    "sha256": "5093499de519fb5fdbae80e86e018c02b0df0be50c198195ce2a75e250423bac",
+    "size_bytes": 404558,
+    "downloaded_at": "2026-11-27 23:07:56"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/05/ACTA_399.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/05/ACTA_399.pdf",
+    "link_text": "ACTA 399",
+    "local_path": "pdfs\\ACTA_399.pdf",
+    "filename": "ACTA_399.pdf",
+    "sha256": "62911d6e869038fffa6b0cecee8f07590b633bc00a76d896bf75fe8495cf5cf8",
+    "size_bytes": 395207,
+    "downloaded_at": "2026-11-27 23:07:57"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/12/Acta_405v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/12/Acta_405v2.pdf",
+    "link_text": "ACTA 405",
+    "local_path": "pdfs\\Acta_405v2.pdf",
+    "filename": "Acta_405v2.pdf",
+    "sha256": "c46bc2c6087c936b7ffed7301ebf7cee03478da9789e7fd805eb77a560e953ae",
+    "size_bytes": 778621,
+    "downloaded_at": "2026-11-27 23:07:58"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_411V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_411V2.pdf",
+    "link_text": "ACTA 411",
+    "local_path": "pdfs\\Acta_411V2.pdf",
+    "filename": "Acta_411V2.pdf",
+    "sha256": "55911c9ed4b90fab90482366b8f240d9b3d435083350d8345fb0ed65600b709c",
+    "size_bytes": 1158151,
+    "downloaded_at": "2026-11-27 23:07:59"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_417V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_417V2.pdf",
+    "link_text": "ACTA 417",
+    "local_path": "pdfs\\Acta_417V2.pdf",
+    "filename": "Acta_417V2.pdf",
+    "sha256": "dd41e6b116f916844970ba3f7d3bf085612f84e8993a09c553fe3a1983a06db9",
+    "size_bytes": 982333,
+    "downloaded_at": "2026-11-27 23:08:00"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/03/ACTA_394.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/03/ACTA_394.pdf",
+    "link_text": "ACTA 394",
+    "local_path": "pdfs\\ACTA_394.pdf",
+    "filename": "ACTA_394.pdf",
+    "sha256": "1724b506f36869efbb181d9cc1d3cbf5ecafa9983fce5c64c030a03949825f05",
+    "size_bytes": 394360,
+    "downloaded_at": "2026-11-27 23:08:01"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/05/ACTA_400.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/05/ACTA_400.pdf",
+    "link_text": "ACTA 400",
+    "local_path": "pdfs\\ACTA_400.pdf",
+    "filename": "ACTA_400.pdf",
+    "sha256": "e7b1885492a975f64e8bcbe382e1374c69468f7363087d59c03aff4cb2beb63b",
+    "size_bytes": 276910,
+    "downloaded_at": "2026-11-27 23:08:02"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/12/Acta_406v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/12/Acta_406v2.pdf",
+    "link_text": "ACTA 406",
+    "local_path": "pdfs\\Acta_406v2.pdf",
+    "filename": "Acta_406v2.pdf",
+    "sha256": "0b8d94e04cba7a73c310de02fb1a46f42d212ccc5cf1947ec7971a9b910058b3",
+    "size_bytes": 1007859,
+    "downloaded_at": "2026-11-27 23:08:03"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_412V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_412V2.pdf",
+    "link_text": "ACTA 412",
+    "local_path": "pdfs\\Acta_412V2.pdf",
+    "filename": "Acta_412V2.pdf",
+    "sha256": "446706acfc9a0ece91ceba92414a692226a15cc61112f57eb93442316218da44",
+    "size_bytes": 687231,
+    "downloaded_at": "2026-11-27 23:08:04"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/03/ACTA_395.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/03/ACTA_395.pdf",
+    "link_text": "ACTA 395",
+    "local_path": "pdfs\\ACTA_395.pdf",
+    "filename": "ACTA_395.pdf",
+    "sha256": "3777f53bcbaaf81a6083363ef7f8051b706c0e0f3c153511fe95d9097e330403",
+    "size_bytes": 588218,
+    "downloaded_at": "2026-11-27 23:08:05"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/05/ACTA_401.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/05/ACTA_401.pdf",
+    "link_text": "ACTA 401",
+    "local_path": "pdfs\\ACTA_401.pdf",
+    "filename": "ACTA_401.pdf",
+    "sha256": "9790585a682e2e32975dc98b8f154708b2f222e2448fb787ddc8fa6454be8412",
+    "size_bytes": 314741,
+    "downloaded_at": "2026-11-27 23:08:06"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/01/Acta_407CA.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/01/Acta_407CA.pdf",
+    "link_text": "ACTA 407",
+    "local_path": "pdfs\\Acta_407CA.pdf",
+    "filename": "Acta_407CA.pdf",
+    "sha256": "a3ef9565bcdbfeb1d9fc8379d579a7c94d16ae02e9f9c94e27d0c406b34b1b23",
+    "size_bytes": 959672,
+    "downloaded_at": "2026-11-27 23:08:08"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_413V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_413V2.pdf",
+    "link_text": "ACTA 413",
+    "local_path": "pdfs\\Acta_413V2.pdf",
+    "filename": "Acta_413V2.pdf",
+    "sha256": "43dd9fdd21a216e380a32bdba7b460ed888d29754a72be940adf150ba826f804",
+    "size_bytes": 658345,
+    "downloaded_at": "2026-11-27 23:08:09"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/04/ACTA_396.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/04/ACTA_396.pdf",
+    "link_text": "ACTA 396",
+    "local_path": "pdfs\\ACTA_396.pdf",
+    "filename": "ACTA_396.pdf",
+    "sha256": "ef7c3a31018aa857932fff1505ed65ae0366e647a831a9364d2c4164919b4d91",
+    "size_bytes": 693528,
+    "downloaded_at": "2026-11-27 23:08:10"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/05/ACTA_402v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/05/ACTA_402v2.pdf",
+    "link_text": "ACTA 402",
+    "local_path": "pdfs\\ACTA_402v2.pdf",
+    "filename": "ACTA_402v2.pdf",
+    "sha256": "c06e0392af3bc0c04921162f7c720a18ccebae880cf2d5e8f3fb402a79cf9be6",
+    "size_bytes": 696598,
+    "downloaded_at": "2026-11-27 23:08:11"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/03/Acta_408_CA.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/03/Acta_408_CA.pdf",
+    "link_text": "ACTA 408",
+    "local_path": "pdfs\\Acta_408_CA.pdf",
+    "filename": "Acta_408_CA.pdf",
+    "sha256": "b0498db44c6b3b48592da09fcc28fba830a465e41f145a4c83c357958b8cdb26",
+    "size_bytes": 382621,
+    "downloaded_at": "2026-11-27 23:08:12"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/03/Acta_414_CA.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/03/Acta_414_CA.pdf",
+    "link_text": "ACTA 414",
+    "local_path": "pdfs\\Acta_414_CA.pdf",
+    "filename": "Acta_414_CA.pdf",
+    "sha256": "4175f31c3bbd4ca25b56150d0288cdcf039f19111271101533de84eeef093c58",
+    "size_bytes": 121263,
+    "downloaded_at": "2026-11-27 23:08:13"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/04/ACTA_397.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/04/ACTA_397.pdf",
+    "link_text": "ACTA 397",
+    "local_path": "pdfs\\ACTA_397.pdf",
+    "filename": "ACTA_397.pdf",
+    "sha256": "00b5a3f0da583aa67d59347eb5d630870b4bfb62505d46097062aef1868e5f68",
+    "size_bytes": 318046,
+    "downloaded_at": "2026-11-27 23:08:14"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2021/06/ACTA_403.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2021/06/ACTA_403.pdf",
+    "link_text": "ACTA 403",
+    "local_path": "pdfs\\ACTA_403.pdf",
+    "filename": "ACTA_403.pdf",
+    "sha256": "48d645a25c3bb5f6ebbe246526a6144368258b72b06522bad6a906fad391fd33",
+    "size_bytes": 98911,
+    "downloaded_at": "2026-11-27 23:08:15"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_409V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_409V2.pdf",
+    "link_text": "ACTA 409",
+    "local_path": "pdfs\\Acta_409V2.pdf",
+    "filename": "Acta_409V2.pdf",
+    "sha256": "2db5b962defb836a7bf51584bfa1ddce30d059b80ec6799cb54359395e85dfa9",
+    "size_bytes": 681705,
+    "downloaded_at": "2026-11-27 23:08:16"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/03/Acta_415_CA.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/03/Acta_415_CA.pdf",
+    "link_text": "ACTA 415",
+    "local_path": "pdfs\\Acta_415_CA.pdf",
+    "filename": "Acta_415_CA.pdf",
+    "sha256": "8e09539b34de27e1d08d2610a1366d8627b9afdecf99b3d32547699e5726c3fe",
+    "size_bytes": 153086,
+    "downloaded_at": "2026-11-27 23:08:17"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_418V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_418V2.pdf",
+    "link_text": "ACTA 418",
+    "local_path": "pdfs\\Acta_418V2.pdf",
+    "filename": "Acta_418V2.pdf",
+    "sha256": "a60f85e697493e67e5929d4ec378fa0828233135b5404f9151a3ec898cb0ee0c",
+    "size_bytes": 1007820,
+    "downloaded_at": "2026-11-27 23:08:20"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_423v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_423v2.pdf",
+    "link_text": "ACTA 423",
+    "local_path": "pdfs\\Acta_423v2.pdf",
+    "filename": "Acta_423v2.pdf",
+    "sha256": "dad7dac62aa7c33829d30197dd3ea3aa159cb3c5125fb5503faf6e3fe14488db",
+    "size_bytes": 948171,
+    "downloaded_at": "2026-11-27 23:08:21"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_428V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_428V2.pdf",
+    "link_text": "ACTA 428",
+    "local_path": "pdfs\\Acta_428V2.pdf",
+    "filename": "Acta_428V2.pdf",
+    "sha256": "4c6f0e51879505cb58ac6a545efa3459dfd8cc1d328cfe4435b5354f580f9c1e",
+    "size_bytes": 729267,
+    "downloaded_at": "2026-11-27 23:08:22"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_433V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_433V2.pdf",
+    "link_text": "ACTA 433",
+    "local_path": "pdfs\\Acta_433V2.pdf",
+    "filename": "Acta_433V2.pdf",
+    "sha256": "9841ec01bc1e9eb816842d162cd9ef8223686b4570cb8e66c20caa838e926e68",
+    "size_bytes": 1309652,
+    "downloaded_at": "2026-11-27 23:08:23"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/11/ACTA_438.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/11/ACTA_438.pdf",
+    "link_text": "ACTA 438",
+    "local_path": "pdfs\\ACTA_438.pdf",
+    "filename": "ACTA_438.pdf",
+    "sha256": "bcf1effc34f090dc34968569a8781bbf6af8c9fcb24f60504edf24b2de693dc2",
+    "size_bytes": 811222,
+    "downloaded_at": "2026-11-27 23:08:25"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/04/ACTA_443V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/04/ACTA_443V2.pdf",
+    "link_text": "ACTA 443",
+    "local_path": "pdfs\\ACTA_443V2.pdf",
+    "filename": "ACTA_443V2.pdf",
+    "sha256": "3a52f9a250a70667e5009cf402ce5ecdefffa5f210bbeb73041556a512e4bbad",
+    "size_bytes": 613597,
+    "downloaded_at": "2026-11-27 23:08:26"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_419V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_419V2.pdf",
+    "link_text": "ACTA 419",
+    "local_path": "pdfs\\Acta_419V2.pdf",
+    "filename": "Acta_419V2.pdf",
+    "sha256": "6235bfc94260ce2050875f536469be7b05cf52a96d6e98c25ef350bc8e22ae56",
+    "size_bytes": 783400,
+    "downloaded_at": "2026-11-27 23:08:27"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_424v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_424v2.pdf",
+    "link_text": "ACTA 424",
+    "local_path": "pdfs\\Acta_424v2.pdf",
+    "filename": "Acta_424v2.pdf",
+    "sha256": "ab6d6d9ee56c8dd7c1a41ccb78582ec2bba00541fa60c8b2f5250959b5536b40",
+    "size_bytes": 816730,
+    "downloaded_at": "2026-11-27 23:08:28"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_429v3.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_429v3.pdf",
+    "link_text": "ACTA 429",
+    "local_path": "pdfs\\Acta_429v3.pdf",
+    "filename": "Acta_429v3.pdf",
+    "sha256": "dda804b084d55a012cf740721d2eaf997b4a5650b430487a3e7fec42f8375a5f",
+    "size_bytes": 597938,
+    "downloaded_at": "2026-11-27 23:08:29"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/08/Acta-434.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/08/Acta-434.pdf",
+    "link_text": "ACTA 434",
+    "local_path": "pdfs\\Acta-434.pdf",
+    "filename": "Acta-434.pdf",
+    "sha256": "ab777e7fdfd0eb0f26c6b3cc1ada7f09b0487bc88aa970ae45057fdd3f1592f8",
+    "size_bytes": 684342,
+    "downloaded_at": "2026-11-27 23:08:30"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/11/ACTA_439.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/11/ACTA_439.pdf",
+    "link_text": "ACTA 439",
+    "local_path": "pdfs\\ACTA_439.pdf",
+    "filename": "ACTA_439.pdf",
+    "sha256": "9d1b03f0882fd7169850eba468917ecf4b07238e4bf45ce8a6ee56649c53d53d",
+    "size_bytes": 186849,
+    "downloaded_at": "2026-11-27 23:08:31"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/12/ACTA_444.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/12/ACTA_444.pdf",
+    "link_text": "ACTA 444",
+    "local_path": "pdfs\\ACTA_444.pdf",
+    "filename": "ACTA_444.pdf",
+    "sha256": "55af0275e23eda9914760a3af1ddf18b013ef22cb0912805327ef92b30c48ce0",
+    "size_bytes": 94825,
+    "downloaded_at": "2026-11-27 23:08:32"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_420V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_420V2.pdf",
+    "link_text": "ACTA 420",
+    "local_path": "pdfs\\Acta_420V2.pdf",
+    "filename": "Acta_420V2.pdf",
+    "sha256": "0d8817d1e5804d2be943ad33cea7120be78048b5f1bb44c2263b680ee6957635",
+    "size_bytes": 1094450,
+    "downloaded_at": "2026-11-27 23:08:33"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_425V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_425V2.pdf",
+    "link_text": "ACTA 425",
+    "local_path": "pdfs\\Acta_425V2.pdf",
+    "filename": "Acta_425V2.pdf",
+    "sha256": "2f5ee2aea47c8a51a70a0d92a7b62f13cd1bf5fc987a216a79b67691fa29262f",
+    "size_bytes": 694817,
+    "downloaded_at": "2026-11-27 23:08:34"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_430V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_430V2.pdf",
+    "link_text": "ACTA 430",
+    "local_path": "pdfs\\Acta_430V2.pdf",
+    "filename": "Acta_430V2.pdf",
+    "sha256": "b30ffac9b144a6756c0c2822da43e966da6e4cca2c0806fd0962358be933671c",
+    "size_bytes": 788831,
+    "downloaded_at": "2026-11-27 23:08:35"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/01/Acta_435v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/01/Acta_435v2.pdf",
+    "link_text": "ACTA 435",
+    "local_path": "pdfs\\Acta_435v2.pdf",
+    "filename": "Acta_435v2.pdf",
+    "sha256": "358d1f48a42cdd576ffa31ce1a4199724556f437dd7ec18f5691ac9fbdcc0f44",
+    "size_bytes": 768780,
+    "downloaded_at": "2026-11-27 23:08:36"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/12/ACTA-440.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/12/ACTA-440.pdf",
+    "link_text": "ACTA 440",
+    "local_path": "pdfs\\ACTA-440.pdf",
+    "filename": "ACTA-440.pdf",
+    "sha256": "79c011d9d24b81f2d7a8b1b99d914278fedfcf3d5dd813be6bfdc73d52a2669b",
+    "size_bytes": 1202069,
+    "downloaded_at": "2026-11-27 23:08:38"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/01/ACTA_445.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/01/ACTA_445.pdf",
+    "link_text": "ACTA 445",
+    "local_path": "pdfs\\ACTA_445.pdf",
+    "filename": "ACTA_445.pdf",
+    "sha256": "177a1f0558d065e2c438b99a436254ea23c45bdc27db2bff7ff41c841c036f96",
+    "size_bytes": 1033028,
+    "downloaded_at": "2026-11-27 23:08:39"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_421V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_421V2.pdf",
+    "link_text": "ACTA 421",
+    "local_path": "pdfs\\Acta_421V2.pdf",
+    "filename": "Acta_421V2.pdf",
+    "sha256": "c16ebfaf3f7a22eac7a9e61b86ad6b61fbab2dbf9f8b40295322f7b919f4f53e",
+    "size_bytes": 899786,
+    "downloaded_at": "2026-11-27 23:08:40"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_426V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_426V2.pdf",
+    "link_text": "ACTA 426",
+    "local_path": "pdfs\\Acta_426V2.pdf",
+    "filename": "Acta_426V2.pdf",
+    "sha256": "68de51b182419de885d98fcbf239d869409c6fc7330f9e5d5b7e498e328d5cea",
+    "size_bytes": 710279,
+    "downloaded_at": "2026-11-27 23:08:41"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/06/Acta_431.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/06/Acta_431.pdf",
+    "link_text": "ACTA 431",
+    "local_path": "pdfs\\Acta_431.pdf",
+    "filename": "Acta_431.pdf",
+    "sha256": "636150d5d5fb1889c255dc1577c827c60c3e9682cebdd51d65ecd5dbec67e7a2",
+    "size_bytes": 611731,
+    "downloaded_at": "2026-11-27 23:08:42"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_436.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/10/Acta_436.pdf",
+    "link_text": "ACTA 436",
+    "local_path": "pdfs\\Acta_436.pdf",
+    "filename": "Acta_436.pdf",
+    "sha256": "1f69503db5980983d84e05e2122243a240521d5835f81aeeac256a5d416354bc",
+    "size_bytes": 870111,
+    "downloaded_at": "2026-11-27 23:08:43"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/04/ACTA_441V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/04/ACTA_441V2.pdf",
+    "link_text": "ACTA 441",
+    "local_path": "pdfs\\ACTA_441V2.pdf",
+    "filename": "ACTA_441V2.pdf",
+    "sha256": "ac99dd54afe7e23c8cbe06e0dfa95fe50e1fbd277e6fde92c024cd229a7d0845",
+    "size_bytes": 686102,
+    "downloaded_at": "2026-11-27 23:08:44"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_422V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_422V2.pdf",
+    "link_text": "ACTA 422",
+    "local_path": "pdfs\\Acta_422V2.pdf",
+    "filename": "Acta_422V2.pdf",
+    "sha256": "a5b669cf0c655cbeda2d2485680e027b67dc4a6a0f467961e8d8240c1309aeb9",
+    "size_bytes": 1224690,
+    "downloaded_at": "2026-11-27 23:08:45"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/06/Acta_427v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/06/Acta_427v2.pdf",
+    "link_text": "ACTA 427",
+    "local_path": "pdfs\\Acta_427v2.pdf",
+    "filename": "Acta_427v2.pdf",
+    "sha256": "a129257ff8030fcb5dc91b6e85e617c58b3d821364c76b5e8b9b161578890360",
+    "size_bytes": 397468,
+    "downloaded_at": "2026-11-27 23:08:46"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_432V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/09/Acta_432V2.pdf",
+    "link_text": "ACTA 432",
+    "local_path": "pdfs\\Acta_432V2.pdf",
+    "filename": "Acta_432V2.pdf",
+    "sha256": "26170bafdfbb00206da5bdb1da7cdacac3d91030b3ecb01077403dc4ef023c67",
+    "size_bytes": 985821,
+    "downloaded_at": "2026-11-27 23:08:47"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/02/ACTA_437V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/02/ACTA_437V2.pdf",
+    "link_text": "ACTA 437",
+    "local_path": "pdfs\\ACTA_437V2.pdf",
+    "filename": "ACTA_437V2.pdf",
+    "sha256": "ffb7616eda59bb3ef1822eb335c2cf4626678ce2c5990b0658ec5243ca2ac598",
+    "size_bytes": 918684,
+    "downloaded_at": "2026-11-27 23:08:49"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2022/12/ACTA_442.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2022/12/ACTA_442.pdf",
+    "link_text": "ACTA 442",
+    "local_path": "pdfs\\ACTA_442.pdf",
+    "filename": "ACTA_442.pdf",
+    "sha256": "832171efe98ee33ebbbf541d86db854b905282041239016deeabdd4adad6946d",
+    "size_bytes": 506972,
+    "downloaded_at": "2026-11-27 23:08:50"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/01/ACTA_446.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/01/ACTA_446.pdf",
+    "link_text": "ACTA 446",
+    "local_path": "pdfs\\ACTA_446.pdf",
+    "filename": "ACTA_446.pdf",
+    "sha256": "57413c80ff2d9cccb1efbff57af437fc2de655633e3379f6f5f0da280429fab4",
+    "size_bytes": 569937,
+    "downloaded_at": "2026-11-27 23:08:53"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_451V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_451V2.pdf",
+    "link_text": "ACTA 451",
+    "local_path": "pdfs\\ACTA_451V2.pdf",
+    "filename": "ACTA_451V2.pdf",
+    "sha256": "ac8e38b35558f2f6ca3c2cead447a43c059600db4fa8bcb7ca9918d945fd75d6",
+    "size_bytes": 659920,
+    "downloaded_at": "2026-11-27 23:08:54"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/04/ACTA_456.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/04/ACTA_456.pdf",
+    "link_text": "ACTA 456",
+    "local_path": "pdfs\\ACTA_456.pdf",
+    "filename": "ACTA_456.pdf",
+    "sha256": "802c818a059554e180f2a02520589e1e8fab0abc8202a6ce669f80bc8ba3bf49",
+    "size_bytes": 997199,
+    "downloaded_at": "2026-11-27 23:08:55"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/02/Acta_447v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/02/Acta_447v2.pdf",
+    "link_text": "ACTA 447",
+    "local_path": "pdfs\\Acta_447v2.pdf",
+    "filename": "Acta_447v2.pdf",
+    "sha256": "5f8f25ca32f5846403548c2fa2e2232ba1d263b22697dd81e7dae141203a6f77",
+    "size_bytes": 1151302,
+    "downloaded_at": "2026-11-27 23:08:56"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_452V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_452V2.pdf",
+    "link_text": "ACTA 452",
+    "local_path": "pdfs\\ACTA_452V2.pdf",
+    "filename": "ACTA_452V2.pdf",
+    "sha256": "890d20203ab6a4a3719e382174b509b098887e107598d4289c8f5a17d9583520",
+    "size_bytes": 529027,
+    "downloaded_at": "2026-11-27 23:08:57"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/04/ACTA_457.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/04/ACTA_457.pdf",
+    "link_text": "ACTA 457",
+    "local_path": "pdfs\\ACTA_457.pdf",
+    "filename": "ACTA_457.pdf",
+    "sha256": "eca967105c651ed28058c1f4d49bd005a968d8854ab14467a7a21be0774cfbd6",
+    "size_bytes": 976541,
+    "downloaded_at": "2026-11-27 23:08:58"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/02/Acta_448.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/02/Acta_448.pdf",
+    "link_text": "ACTA 448",
+    "local_path": "pdfs\\Acta_448.pdf",
+    "filename": "Acta_448.pdf",
+    "sha256": "962e936423fbc12419a24824eb78b1c3d050ed807bfe28dc6ab0aad513504c1a",
+    "size_bytes": 225299,
+    "downloaded_at": "2026-11-27 23:08:59"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_453V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_453V2.pdf",
+    "link_text": "ACTA 453",
+    "local_path": "pdfs\\ACTA_453V2.pdf",
+    "filename": "ACTA_453V2.pdf",
+    "sha256": "5501f260c02a2263ad1a3ac5b45594e162582ab7b64b71a9618efb15d6fde0f2",
+    "size_bytes": 286249,
+    "downloaded_at": "2026-11-27 23:09:00"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/03/449_2V2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/03/449_2V2.pdf",
+    "link_text": "ACTA 449",
+    "local_path": "pdfs\\449_2V2.pdf",
+    "filename": "449_2V2.pdf",
+    "sha256": "9f1d4fd148ae1e695c17f3476010712505df388eeabbdf2d3f593b282b1ecf7b",
+    "size_bytes": 533832,
+    "downloaded_at": "2026-11-27 23:09:01"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_454.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_454.pdf",
+    "link_text": "ACTA 454",
+    "local_path": "pdfs\\ACTA_454.pdf",
+    "filename": "ACTA_454.pdf",
+    "sha256": "ba3176f9e5ad05df65000726252d7cf3cceda11ff37e20e5ef4c24835809f4ce",
+    "size_bytes": 473116,
+    "downloaded_at": "2026-11-27 23:09:02"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_450.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_450.pdf",
+    "link_text": "ACTAS 450",
+    "local_path": "pdfs\\ACTA_450.pdf",
+    "filename": "ACTA_450.pdf",
+    "sha256": "08540d0a50c39b3f74259fdfa6ce93562715092c432c839547ee90efe87374b9",
+    "size_bytes": 117271,
+    "downloaded_at": "2026-11-27 23:09:03"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_455.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/03/ACTA_455.pdf",
+    "link_text": "ACTA 455",
+    "local_path": "pdfs\\ACTA_455.pdf",
+    "filename": "ACTA_455.pdf",
+    "sha256": "62f926fd9156559bd44ae9476d38d52070eacb81ace433ebbf0ed64ae7c45199",
+    "size_bytes": 335848,
+    "downloaded_at": "2026-11-27 23:09:04"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/08/ACUERDO_001-INSTALACION.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/08/ACUERDO_001-INSTALACION.pdf",
+    "link_text": "SESIÓN 001",
+    "local_path": "pdfs\\ACUERDO_001-INSTALACION.pdf",
+    "filename": "ACUERDO_001-INSTALACION.pdf",
+    "sha256": "6174aa67cee75b97e0b5625706366d24d88ecb516f409294928c117a2a442a52",
+    "size_bytes": 296579,
+    "downloaded_at": "2026-11-27 23:09:10"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/09/Acuerdos-de-sesion-006-Ordinaria-CFII-05-sept-2023-TEAMS.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/09/Acuerdos-de-sesion-006-Ordinaria-CFII-05-sept-2023-TEAMS.pdf",
+    "link_text": "SESIÓN 006",
+    "local_path": "pdfs\\Acuerdos-de-sesion-006-Ordinaria-CFII-05-sept-2023-TEAMS.pdf",
+    "filename": "Acuerdos-de-sesion-006-Ordinaria-CFII-05-sept-2023-TEAMS.pdf",
+    "sha256": "8015889d2a38a52496af084fc65011337db81746432722c3044767431980afa8",
+    "size_bytes": 840336,
+    "downloaded_at": "2026-11-27 23:09:11"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/01/ACTA_011_24_11_23.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/01/ACTA_011_24_11_23.pdf",
+    "link_text": "SESIÓN 011",
+    "local_path": "pdfs\\ACTA_011_24_11_23.pdf",
+    "filename": "ACTA_011_24_11_23.pdf",
+    "sha256": "8ca5bfba38196f25160ca7a0b9998de9dfc49328ece7947de7b0acb2b2788138",
+    "size_bytes": 5904194,
+    "downloaded_at": "2026-11-27 23:09:12"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/09/Acuerdos-de-sesion-002-Ordinaria-CFII-20-junio-2023-Presencial-b.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/09/Acuerdos-de-sesion-002-Ordinaria-CFII-20-junio-2023-Presencial-b.pdf",
+    "link_text": "SESIÓN 002",
+    "local_path": "pdfs\\Acuerdos-de-sesion-002-Ordinaria-CFII-20-junio-2023-Presencial-b.pdf",
+    "filename": "Acuerdos-de-sesion-002-Ordinaria-CFII-20-junio-2023-Presencial-b.pdf",
+    "sha256": "d5b3542782cb2c89575561fa497c3ff29c205e8da8d46c46c30717976271a69e",
+    "size_bytes": 204600,
+    "downloaded_at": "2026-11-27 23:09:13"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/09/Acuerdos-de-sesion-007.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/09/Acuerdos-de-sesion-007.pdf",
+    "link_text": "SESIÓN 007",
+    "local_path": "pdfs\\Acuerdos-de-sesion-007.pdf",
+    "filename": "Acuerdos-de-sesion-007.pdf",
+    "sha256": "37810bd24f340ce0d5d6a593045caac0959221cb6cc227893c4994f6f667a080",
+    "size_bytes": 661322,
+    "downloaded_at": "2026-11-27 23:09:14"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/01/ACUERDO012_15-12-23.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/01/ACUERDO012_15-12-23.pdf",
+    "link_text": "SESIÓN 012",
+    "local_path": "pdfs\\ACUERDO012_15-12-23.pdf",
+    "filename": "ACUERDO012_15-12-23.pdf",
+    "sha256": "1a143fe600327c3ffd7bdb40221b6452a0427245fe6f827b3fa4422b951e9c3d",
+    "size_bytes": 5061079,
+    "downloaded_at": "2026-11-27 23:09:16"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/09/Acuerdos-de-sesion-003-Extraordinaria-CFII-28-junio-2023-TEAMS-b.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/09/Acuerdos-de-sesion-003-Extraordinaria-CFII-28-junio-2023-TEAMS-b.pdf",
+    "link_text": "SESIÓN 003",
+    "local_path": "pdfs\\Acuerdos-de-sesion-003-Extraordinaria-CFII-28-junio-2023-TEAMS-b.pdf",
+    "filename": "Acuerdos-de-sesion-003-Extraordinaria-CFII-28-junio-2023-TEAMS-b.pdf",
+    "sha256": "ad09027c197de86c89a3f85237d42aae7f71efdb6ef233531a146817487e6419",
+    "size_bytes": 701770,
+    "downloaded_at": "2026-11-27 23:09:17"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/01/ACTA_008_11_10_23.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/01/ACTA_008_11_10_23.pdf",
+    "link_text": "SESIÓN 008",
+    "local_path": "pdfs\\ACTA_008_11_10_23.pdf",
+    "filename": "ACTA_008_11_10_23.pdf",
+    "sha256": "1f3a4421989e8b8a55982fe7b515a26633ea97f8623a8906da7af7bfb1185d77",
+    "size_bytes": 2151439,
+    "downloaded_at": "2026-11-27 23:09:18"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/09/Acuerdos-Acta-de-sesion-004-Ordinaria-CFII-9-ago-2023-TEAMS.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/09/Acuerdos-Acta-de-sesion-004-Ordinaria-CFII-9-ago-2023-TEAMS.pdf",
+    "link_text": "SESIÓN 004",
+    "local_path": "pdfs\\Acuerdos-Acta-de-sesion-004-Ordinaria-CFII-9-ago-2023-TEAMS.pdf",
+    "filename": "Acuerdos-Acta-de-sesion-004-Ordinaria-CFII-9-ago-2023-TEAMS.pdf",
+    "sha256": "181b3c1534baff96a03055607e8494e4e5865977bf2fd7d53ac7a7ee7494fdbf",
+    "size_bytes": 289681,
+    "downloaded_at": "2026-11-27 23:09:19"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/09/ACUERDOS-de-sesion-005-Extraordinaria-CFII-22-ago-2023-TEAMS.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/09/ACUERDOS-de-sesion-005-Extraordinaria-CFII-22-ago-2023-TEAMS.pdf",
+    "link_text": "SESIÓN 005",
+    "local_path": "pdfs\\ACUERDOS-de-sesion-005-Extraordinaria-CFII-22-ago-2023-TEAMS.pdf",
+    "filename": "ACUERDOS-de-sesion-005-Extraordinaria-CFII-22-ago-2023-TEAMS.pdf",
+    "sha256": "d8e8619d293109a3f16ea05d505194627ab7c795aa8ce4297552458c370cb5a9",
+    "size_bytes": 1029776,
+    "downloaded_at": "2026-11-27 23:09:20"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/04/ACTA-013.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/04/ACTA-013.pdf",
+    "link_text": "SESIÓN 013",
+    "local_path": "pdfs\\ACTA-013.pdf",
+    "filename": "ACTA-013.pdf",
+    "sha256": "c860d2d4ac992bfe3db4d17e9202e7468d7299c844efa43c681eae18eedca242",
+    "size_bytes": 10154692,
+    "downloaded_at": "2026-11-27 23:09:25"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/08/ACTA-018-09_08_2024.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/08/ACTA-018-09_08_2024.pdf",
+    "link_text": "SESIÓN 018",
+    "local_path": "pdfs\\ACTA-018-09_08_2024.pdf",
+    "filename": "ACTA-018-09_08_2024.pdf",
+    "sha256": "e5f9ebdc78704cfab66256bc119486c7e54f5eddb5ab4abd35bbdac945074029",
+    "size_bytes": 6707362,
+    "downloaded_at": "2026-11-27 23:09:26"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/11/ACTA-023_11_NOV_2024.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/11/ACTA-023_11_NOV_2024.pdf",
+    "link_text": "SESIÓN 023",
+    "local_path": "pdfs\\ACTA-023_11_NOV_2024.pdf",
+    "filename": "ACTA-023_11_NOV_2024.pdf",
+    "sha256": "db32628d9aad9da5f78ba55fdfd70becc45a30a51b0373d0a4df8d661e9cf9f7",
+    "size_bytes": 331507,
+    "downloaded_at": "2026-11-27 23:09:27"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/04/ACTA-014.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/04/ACTA-014.pdf",
+    "link_text": "SESIÓN 014",
+    "local_path": "pdfs\\ACTA-014.pdf",
+    "filename": "ACTA-014.pdf",
+    "sha256": "43c99cd3cbfa5ad14be3b8ad08679a6de3f690687f8f44f49324aed364308795",
+    "size_bytes": 11971450,
+    "downloaded_at": "2026-11-27 23:09:30"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/09/ACTA-019_23_AGOSTO_2024.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/09/ACTA-019_23_AGOSTO_2024.pdf",
+    "link_text": "SESIÓN 019",
+    "local_path": "pdfs\\ACTA-019_23_AGOSTO_2024.pdf",
+    "filename": "ACTA-019_23_AGOSTO_2024.pdf",
+    "sha256": "8b36b1920defe6693ec774202b8fce2851ad68cdc6341f52a76960d17eed5b67",
+    "size_bytes": 2379866,
+    "downloaded_at": "2026-11-27 23:09:31"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/12/ACTA_024-25_NOV_2024.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/12/ACTA_024-25_NOV_2024.pdf",
+    "link_text": "SESIÓN 024",
+    "local_path": "pdfs\\ACTA_024-25_NOV_2024.pdf",
+    "filename": "ACTA_024-25_NOV_2024.pdf",
+    "sha256": "201f1d2c7edfc4831b7382fa92208959d1000928d05db6c213f850c080ff0888",
+    "size_bytes": 4164133,
+    "downloaded_at": "2026-11-27 23:09:32"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/05/ACTA-015-08_MAR_2024.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/05/ACTA-015-08_MAR_2024.pdf",
+    "link_text": "SESIÓN 015",
+    "local_path": "pdfs\\ACTA-015-08_MAR_2024.pdf",
+    "filename": "ACTA-015-08_MAR_2024.pdf",
+    "sha256": "af8816ba11895c93704e975e86d3de90bb2e586e5426c77366352c86c3138359",
+    "size_bytes": 3681218,
+    "downloaded_at": "2026-11-27 23:09:34"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/10/ACTA-020-06_SEPT_2024.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/10/ACTA-020-06_SEPT_2024.pdf",
+    "link_text": "SESIÓN 020",
+    "local_path": "pdfs\\ACTA-020-06_SEPT_2024.pdf",
+    "filename": "ACTA-020-06_SEPT_2024.pdf",
+    "sha256": "64767f567257506c6ad0622b1747ba60fea1d1e40f8e5059a0d7ff460f4b9bde",
+    "size_bytes": 1613021,
+    "downloaded_at": "2026-11-27 23:09:35"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/01/ACTA-025-04.DIC_.2024.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/01/ACTA-025-04.DIC_.2024.pdf",
+    "link_text": "SESIÓN 025",
+    "local_path": "pdfs\\ACTA-025-04.DIC_.2024.pdf",
+    "filename": "ACTA-025-04.DIC_.2024.pdf",
+    "sha256": "dba17f73598bb6764da070cb9ede2f4e92ab02cd42ac4ed535b09bc742ae9d86",
+    "size_bytes": 2763532,
+    "downloaded_at": "2026-11-27 23:09:36"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/06/ACTA-016-19_ABR_2024.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/06/ACTA-016-19_ABR_2024.pdf",
+    "link_text": "SESIÓN 016",
+    "local_path": "pdfs\\ACTA-016-19_ABR_2024.pdf",
+    "filename": "ACTA-016-19_ABR_2024.pdf",
+    "sha256": "b72edc063f14b7fd0cc63c8318444e14f69dbcc68c2b9516e78095188fc4624f",
+    "size_bytes": 2223664,
+    "downloaded_at": "2026-11-27 23:09:37"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/11/ACTA-021_04_10_24_APROBADA.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/11/ACTA-021_04_10_24_APROBADA.pdf",
+    "link_text": "SESIÓN 021",
+    "local_path": "pdfs\\ACTA-021_04_10_24_APROBADA.pdf",
+    "filename": "ACTA-021_04_10_24_APROBADA.pdf",
+    "sha256": "93124876510ee5162f0a3ed1b63451f82e76943aede5cbe6a22a205d38be589a",
+    "size_bytes": 6714186,
+    "downloaded_at": "2026-11-27 23:09:39"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/08/ACTA_017-ORD_14_JUNIO_2024.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/08/ACTA_017-ORD_14_JUNIO_2024.pdf",
+    "link_text": "SESIÓN 017",
+    "local_path": "pdfs\\ACTA_017-ORD_14_JUNIO_2024.pdf",
+    "filename": "ACTA_017-ORD_14_JUNIO_2024.pdf",
+    "sha256": "a12b297875797607953d00f034871a4900b78639285e842386be3c0ca23449f0",
+    "size_bytes": 3483680,
+    "downloaded_at": "2026-11-27 23:09:41"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2024/11/ACTA-022_25_OCT_2024.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2024/11/ACTA-022_25_OCT_2024.pdf",
+    "link_text": "SESIÓN 022",
+    "local_path": "pdfs\\ACTA-022_25_OCT_2024.pdf",
+    "filename": "ACTA-022_25_OCT_2024.pdf",
+    "sha256": "fbf55744864a76f55d7d564d6ad0e937b6917c757fbf8f3b200dcfcc6cb679ca",
+    "size_bytes": 1987560,
+    "downloaded_at": "2026-11-27 23:09:42"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/02/ACTA-026.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/02/ACTA-026.pdf",
+    "link_text": "SESIÓN 026",
+    "local_path": "pdfs\\ACTA-026.pdf",
+    "filename": "ACTA-026.pdf",
+    "sha256": "8329978de11d1971a02e87d8541789e552698fff5b1314de249df9f12919a4de",
+    "size_bytes": 9121499,
+    "downloaded_at": "2026-11-27 23:09:46"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/04/ACTA_030_07_MARZO_025.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/04/ACTA_030_07_MARZO_025.pdf",
+    "link_text": "ACTA 030",
+    "local_path": "pdfs\\ACTA_030_07_MARZO_025.pdf",
+    "filename": "ACTA_030_07_MARZO_025.pdf",
+    "sha256": "fe6a3b91774bb2a54f9d107e46b0ed1ea6eb061dcddd4b23977bfe4bb6f93462",
+    "size_bytes": 4153381,
+    "downloaded_at": "2026-11-27 23:09:47"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-034.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-034.pdf",
+    "link_text": "ACTA 034",
+    "local_path": "pdfs\\ACTA-034.pdf",
+    "filename": "ACTA-034.pdf",
+    "sha256": "aacd03bae84695a1ff9a37edc6573b93bad26755aed5a02136838a0e123737d9",
+    "size_bytes": 2073495,
+    "downloaded_at": "2026-11-27 23:09:48"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-038-20-AGOSTO-2025-EXTRAORDINARIA.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-038-20-AGOSTO-2025-EXTRAORDINARIA.pdf",
+    "link_text": "ACTA 038",
+    "local_path": "pdfs\\ACTA-038-20-AGOSTO-2025-EXTRAORDINARIA.pdf",
+    "filename": "ACTA-038-20-AGOSTO-2025-EXTRAORDINARIA.pdf",
+    "sha256": "555271178be6d57e8da94eeb1d3566db7645b65350eef60963d7361ebabbffec",
+    "size_bytes": 727968,
+    "downloaded_at": "2026-11-27 23:09:50"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-042.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-042.pdf",
+    "link_text": "ACTA 042",
+    "local_path": "pdfs\\ACTA-042.pdf",
+    "filename": "ACTA-042.pdf",
+    "sha256": "0ff1a1a48b0e3dcb588a6356cdf0ff503feb5bc1a9460b1c345535653298309a",
+    "size_bytes": 5432550,
+    "downloaded_at": "2026-11-27 23:09:51"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/01/ACTA-046.19.DICIEMBRE.2025-EXT..pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/01/ACTA-046.19.DICIEMBRE.2025-EXT..pdf",
+    "link_text": "ACTA 046",
+    "local_path": "pdfs\\ACTA-046.19.DICIEMBRE.2025-EXT..pdf",
+    "filename": "ACTA-046.19.DICIEMBRE.2025-EXT..pdf",
+    "sha256": "eb9d89bdc71d380e7331c20723afeba14d83ec2cd0ca0aa48cd323ff2bd0a564",
+    "size_bytes": 303244,
+    "downloaded_at": "2026-11-27 23:09:52"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/02/ACTA-027.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/02/ACTA-027.pdf",
+    "link_text": "SESIÓN 027",
+    "local_path": "pdfs\\ACTA-027.pdf",
+    "filename": "ACTA-027.pdf",
+    "sha256": "000385e6149778e85440defb3ee9e0c40f04ef1cfe420c5a1a2c4f81b9b9d1f8",
+    "size_bytes": 4701834,
+    "downloaded_at": "2026-11-27 23:09:54"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/05/ACTA-031.28.MARZO_.2025.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/05/ACTA-031.28.MARZO_.2025.pdf",
+    "link_text": "ACTA 031",
+    "local_path": "pdfs\\ACTA-031.28.MARZO_.2025.pdf",
+    "filename": "ACTA-031.28.MARZO_.2025.pdf",
+    "sha256": "389fa9cfc44674b6d79e70d70744431befd1b0ba6ea730d0746178f33256d2b5",
+    "size_bytes": 1781359,
+    "downloaded_at": "2026-11-27 23:09:55"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-035.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-035.pdf",
+    "link_text": "ACTA 035",
+    "local_path": "pdfs\\ACTA-035.pdf",
+    "filename": "ACTA-035.pdf",
+    "sha256": "d4c2401a35c1dab638fcdbc09fd5196e57f9e35499cd792e8aa52ac43b21b2f6",
+    "size_bytes": 390592,
+    "downloaded_at": "2026-11-27 23:09:56"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-039-12-SEPTIEMBRE-2025.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-039-12-SEPTIEMBRE-2025.pdf",
+    "link_text": "ACTA 039",
+    "local_path": "pdfs\\ACTA-039-12-SEPTIEMBRE-2025.pdf",
+    "filename": "ACTA-039-12-SEPTIEMBRE-2025.pdf",
+    "sha256": "c48e2f65777191f59586cd5ecb7910d530fa3e2543581f2fa032a8cb17ba83a4",
+    "size_bytes": 3842206,
+    "downloaded_at": "2026-11-27 23:09:57"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/12/ACTA-043_21_NOVIEMBRE_2025.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/12/ACTA-043_21_NOVIEMBRE_2025.pdf",
+    "link_text": "ACTA 043",
+    "local_path": "pdfs\\ACTA-043_21_NOVIEMBRE_2025.pdf",
+    "filename": "ACTA-043_21_NOVIEMBRE_2025.pdf",
+    "sha256": "e1f96a3c7e14c44df8d0410d24ac076a667488ad6b63ff9b8a11c385dbf584b3",
+    "size_bytes": 2281920,
+    "downloaded_at": "2026-11-27 23:09:59"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/02/ACTA-028.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/02/ACTA-028.pdf",
+    "link_text": "SESIÓN 028",
+    "local_path": "pdfs\\ACTA-028.pdf",
+    "filename": "ACTA-028.pdf",
+    "sha256": "8dfdd51d4ce8a31552aba4879c3bc09cccd3dcdd2f8ab29f62412832ae3d2658",
+    "size_bytes": 1170946,
+    "downloaded_at": "2026-11-27 23:10:00"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/05/ACTA-032.02.MAYO_.2025.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/05/ACTA-032.02.MAYO_.2025.pdf",
+    "link_text": "ACTA 032",
+    "local_path": "pdfs\\ACTA-032.02.MAYO_.2025.pdf",
+    "filename": "ACTA-032.02.MAYO_.2025.pdf",
+    "sha256": "7bf9bd209c6f0d3dc493b655debe42628fa98c0762acd30b6125f6278ddff4d7",
+    "size_bytes": 3424815,
+    "downloaded_at": "2026-11-27 23:10:01"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-036-27-JUNIO-2025.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-036-27-JUNIO-2025.pdf",
+    "link_text": "ACTA 036",
+    "local_path": "pdfs\\ACTA-036-27-JUNIO-2025.pdf",
+    "filename": "ACTA-036-27-JUNIO-2025.pdf",
+    "sha256": "462aa6c9be997fda33599be16debb2010c648d39d0f28f2ac193e33c70ba97d2",
+    "size_bytes": 2229604,
+    "downloaded_at": "2026-11-27 23:10:02"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-040.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-040.pdf",
+    "link_text": "ACTA 040",
+    "local_path": "pdfs\\ACTA-040.pdf",
+    "filename": "ACTA-040.pdf",
+    "sha256": "ce7b26b5f0655a983d7e4eb3a7e3f702b8df948f34f53c65d4d409233e6ea079",
+    "size_bytes": 6238175,
+    "downloaded_at": "2026-11-27 23:10:04"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/12/ACTA-044_01_DICIEMBRE_2025_EXTRAORDINARIA.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/12/ACTA-044_01_DICIEMBRE_2025_EXTRAORDINARIA.pdf",
+    "link_text": "ACTA 044",
+    "local_path": "pdfs\\ACTA-044_01_DICIEMBRE_2025_EXTRAORDINARIA.pdf",
+    "filename": "ACTA-044_01_DICIEMBRE_2025_EXTRAORDINARIA.pdf",
+    "sha256": "bb4557a5fcfd7cf4009cdb0eca6fca0569142f936d5f58c07092ae5deb4b3985",
+    "size_bytes": 365312,
+    "downloaded_at": "2026-11-27 23:10:05"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/03/ACTA_029.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/03/ACTA_029.pdf",
+    "link_text": "SESIÓN 029",
+    "local_path": "pdfs\\ACTA_029.pdf",
+    "filename": "ACTA_029.pdf",
+    "sha256": "afbd97573238c2c0e505a516df868f72fc8492800e9c7eea9b8dd7ac0769b248",
+    "size_bytes": 5709591,
+    "downloaded_at": "2026-11-27 23:10:07"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/06/ACTA_033.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/06/ACTA_033.pdf",
+    "link_text": "ACTA 033",
+    "local_path": "pdfs\\ACTA_033.pdf",
+    "filename": "ACTA_033.pdf",
+    "sha256": "488b58221a661c271000cfb27b8a9fdee0da45fbde1d909465019b25da086fab",
+    "size_bytes": 1208062,
+    "downloaded_at": "2026-11-27 23:10:08"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-037-15-AGOSTO-2025.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-037-15-AGOSTO-2025.pdf",
+    "link_text": "ACTA 037",
+    "local_path": "pdfs\\ACTA-037-15-AGOSTO-2025.pdf",
+    "filename": "ACTA-037-15-AGOSTO-2025.pdf",
+    "sha256": "0a25c55152b413b2d12d653f1cc9d4999f0adafa5e2f674df6fc19fd963d2670",
+    "size_bytes": 1056541,
+    "downloaded_at": "2026-11-27 23:10:09"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-041.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2025/10/ACTA-041.pdf",
+    "link_text": "ACTA 041",
+    "local_path": "pdfs\\ACTA-041.pdf",
+    "filename": "ACTA-041.pdf",
+    "sha256": "2fbe747073d2ecd014a70820ac43ec22aacf1951af72468fa98a662381e7c474",
+    "size_bytes": 619930,
+    "downloaded_at": "2026-11-27 23:10:10"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/01/ACTA-045.15.DICIEMBRE.2025.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/01/ACTA-045.15.DICIEMBRE.2025.pdf",
+    "link_text": "ACTA 045",
+    "local_path": "pdfs\\ACTA-045.15.DICIEMBRE.2025.pdf",
+    "filename": "ACTA-045.15.DICIEMBRE.2025.pdf",
+    "sha256": "8386f88983a5e2d17b8bb20390361f52cbad467b33787127519c3fe649e64d2c",
+    "size_bytes": 2209496,
+    "downloaded_at": "2026-11-27 23:10:11"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/02/ACTA-047-16-ENERO-2026.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/02/ACTA-047-16-ENERO-2026.pdf",
+    "link_text": "SESIÓN 047",
+    "local_path": "pdfs\\ACTA-047-16-ENERO-2026.pdf",
+    "filename": "ACTA-047-16-ENERO-2026.pdf",
+    "sha256": "7ee437e3fb601b06462c681a5f4b4545e22bf585983b2a8c67a72e451ccbcb16",
+    "size_bytes": 1380244,
+    "downloaded_at": "2026-11-27 23:10:14"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/06/ACTA-053_07_MAYO_2026.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/06/ACTA-053_07_MAYO_2026.pdf",
+    "link_text": "SESIÓN 053",
+    "local_path": "pdfs\\ACTA-053_07_MAYO_2026.pdf",
+    "filename": "ACTA-053_07_MAYO_2026.pdf",
+    "sha256": "2cd36b91a6f81b7415415a924d9573b28a5786d4c60ab8e281a4a2ead7183899",
+    "size_bytes": 1062683,
+    "downloaded_at": "2026-11-27 23:10:16"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/03/ACTA-048_20_FEBRERO_2026.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/03/ACTA-048_20_FEBRERO_2026.pdf",
+    "link_text": "SESIÓN 048",
+    "local_path": "pdfs\\ACTA-048_20_FEBRERO_2026.pdf",
+    "filename": "ACTA-048_20_FEBRERO_2026.pdf",
+    "sha256": "63a9b7350ddc3e0eb01746fb63eb315a48042213feb05ce852f238dd90d1804d",
+    "size_bytes": 870558,
+    "downloaded_at": "2026-11-27 23:10:17"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/08/ACTA-054.24.MAYO_.2026.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/08/ACTA-054.24.MAYO_.2026.pdf",
+    "link_text": "SESIÓN 054",
+    "local_path": "pdfs\\ACTA-054.24.MAYO_.2026.pdf",
+    "filename": "ACTA-054.24.MAYO_.2026.pdf",
+    "sha256": "5eca5b8b70fee6e3a85771a981685b00904824917a2fbea08396b220e100d309",
+    "size_bytes": 1147824,
+    "downloaded_at": "2026-11-27 23:10:18"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/03/ACTA-049_02_MARZO_2026-EXT.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/03/ACTA-049_02_MARZO_2026-EXT.pdf",
+    "link_text": "SESIÓN 049",
+    "local_path": "pdfs\\ACTA-049_02_MARZO_2026-EXT.pdf",
+    "filename": "ACTA-049_02_MARZO_2026-EXT.pdf",
+    "sha256": "1c2f42ef65a248c2939cabce8edea7d41965fa41d3ccd9adbea628c0e37fc833",
+    "size_bytes": 861097,
+    "downloaded_at": "2026-11-27 23:10:19"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/08/ACTA-055.26.JUNIO_.2026-EXT.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/08/ACTA-055.26.JUNIO_.2026-EXT.pdf",
+    "link_text": "SESIÓN 055",
+    "local_path": "pdfs\\ACTA-055.26.JUNIO_.2026-EXT.pdf",
+    "filename": "ACTA-055.26.JUNIO_.2026-EXT.pdf",
+    "sha256": "c4f8010ebf4a162d3d788e6f59de93c28eef13026291b2d5c661f648241a4feb",
+    "size_bytes": 218222,
+    "downloaded_at": "2026-11-27 23:10:20"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/03/ACTA-050_06_MARZO_2026.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/03/ACTA-050_06_MARZO_2026.pdf",
+    "link_text": "SESIÓN 050",
+    "local_path": "pdfs\\ACTA-050_06_MARZO_2026.pdf",
+    "filename": "ACTA-050_06_MARZO_2026.pdf",
+    "sha256": "e67d70bd934b3a9a5204d70c139ed2f3df8557afcb37dd509bba012a5ecddf4d",
+    "size_bytes": 1527331,
+    "downloaded_at": "2026-11-27 23:10:21"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/09/ACTA-056.19.AGOSTO.2026.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/09/ACTA-056.19.AGOSTO.2026.pdf",
+    "link_text": "SESIÓN 056",
+    "local_path": "pdfs\\ACTA-056.19.AGOSTO.2026.pdf",
+    "filename": "ACTA-056.19.AGOSTO.2026.pdf",
+    "sha256": "a05a5257f3734e119a87af70353100da26c07ce8fc5f42b2fc777776ba7355a5",
+    "size_bytes": 1460907,
+    "downloaded_at": "2026-11-27 23:10:22"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/04/ACTA-051.13.MARZO_.2026.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/04/ACTA-051.13.MARZO_.2026.pdf",
+    "link_text": "SESIÓN 051",
+    "local_path": "pdfs\\ACTA-051.13.MARZO_.2026.pdf",
+    "filename": "ACTA-051.13.MARZO_.2026.pdf",
+    "sha256": "7ab392f36787c2f418f85ac3b3be6adc3e1c4062c1b5b7a17533f0a2b5cb91b8",
+    "size_bytes": 276372,
+    "downloaded_at": "2026-11-27 23:10:23"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/09/ACTA-057.28.AGOSTO.2026-EXT-APROB.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/09/ACTA-057.28.AGOSTO.2026-EXT-APROB.pdf",
+    "link_text": "SESIÓN 057",
+    "local_path": "pdfs\\ACTA-057.28.AGOSTO.2026-EXT-APROB.pdf",
+    "filename": "ACTA-057.28.AGOSTO.2026-EXT-APROB.pdf",
+    "sha256": "cf6391eccfc2b90289210bfefaaa3bb9a969b7e333d93f72be7f5cb3a502dd63",
+    "size_bytes": 607943,
+    "downloaded_at": "2026-11-27 23:10:24"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/05/ACTA-052_15_ABRIL_2026.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/05/ACTA-052_15_ABRIL_2026.pdf",
+    "link_text": "SESIÓN 052",
+    "local_path": "pdfs\\ACTA-052_15_ABRIL_2026.pdf",
+    "filename": "ACTA-052_15_ABRIL_2026.pdf",
+    "sha256": "46f06380072f669517d36167e49db918fda80bdcb47e669c7fd7634b3be91a86",
+    "size_bytes": 296943,
+    "downloaded_at": "2026-11-27 23:10:25"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2026/10/ACTA-058.11.SEPTIEMBRE.2026.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2026/10/ACTA-058.11.SEPTIEMBRE.2026.pdf",
+    "link_text": "SESIÓN 058",
+    "local_path": "pdfs\\ACTA-058.11.SEPTIEMBRE.2026.pdf",
+    "filename": "ACTA-058.11.SEPTIEMBRE.2026.pdf",
+    "sha256": "1c60786c5799fde2e8b8945d48247cbea87f4b02e80de92d88c275393ee7b006",
+    "size_bytes": 894891,
+    "downloaded_at": "2026-11-27 23:10:26"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/06/Acta-Final.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/06/Acta-Final.pdf",
+    "link_text": "ACTA DE RESULTADOS DE LA CONSULTA UNIVERSITARIA",
+    "local_path": "pdfs\\Acta-Final.pdf",
+    "filename": "Acta-Final.pdf",
+    "sha256": "afdfb924a40efcbc590490316cd61c6e9631894f85aa16561ab5e422c7fe5146",
+    "size_bytes": 1206393,
+    "downloaded_at": "2026-11-27 23:10:32"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/06/Acta_01_CE-ING_14ago23.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/06/Acta_01_CE-ING_14ago23.pdf",
+    "link_text": "Acta_01_CE-ING_14ago23",
+    "local_path": "pdfs\\Acta_01_CE-ING_14ago23.pdf",
+    "filename": "Acta_01_CE-ING_14ago23.pdf",
+    "sha256": "b866fba98d6eca61cc7cc7d60e4a5563ee905ec2505534bf042470cb101328f0",
+    "size_bytes": 1492444,
+    "downloaded_at": "2026-11-27 23:10:33"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/06/Acta_02_CE-ING_15ago23.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/06/Acta_02_CE-ING_15ago23.pdf",
+    "link_text": "Acta_02_CE-ING_15ago23",
+    "local_path": "pdfs\\Acta_02_CE-ING_15ago23.pdf",
+    "filename": "Acta_02_CE-ING_15ago23.pdf",
+    "sha256": "eaedb00294b5c8144bd337481e97ad447e216e887c254b7d0aa95eadc861e314",
+    "size_bytes": 728260,
+    "downloaded_at": "2026-11-27 23:10:34"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2023/09/ACTA.003.COM_.ELECT_.FII_.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2023/09/ACTA.003.COM_.ELECT_.FII_.pdf",
+    "link_text": "ACTA.003.COM.ELECT.FII",
+    "local_path": "pdfs\\ACTA.003.COM_.ELECT_.FII_.pdf",
+    "filename": "ACTA.003.COM_.ELECT_.FII_.pdf",
+    "sha256": "c965f201a86c1e0e16ca1f5093c3fce41bde50511f45659cbebe42dda977852d",
+    "size_bytes": 1344930,
+    "downloaded_at": "2026-11-27 23:10:35"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_318.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_318.pdf",
+    "link_text": "ACTA 318",
+    "local_path": "pdfs\\ACTA_318.pdf",
+    "filename": "ACTA_318.pdf",
+    "sha256": "4d1ab1c721f9f5e1c17125723731749c88258a3b8506b472b80f875016ae906d",
+    "size_bytes": 913013,
+    "downloaded_at": "2026-11-27 23:10:43"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_324.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_324.pdf",
+    "link_text": "ACTA 324",
+    "local_path": "pdfs\\ACTA_324.pdf",
+    "filename": "ACTA_324.pdf",
+    "sha256": "c3b37c987af560ba9965615c1ff6a03f38968540f1d9674bfb05f19db28f12f3",
+    "size_bytes": 629368,
+    "downloaded_at": "2026-11-27 23:10:44"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_330.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_330.pdf",
+    "link_text": "ACTA 330",
+    "local_path": "pdfs\\ACTA_330.pdf",
+    "filename": "ACTA_330.pdf",
+    "sha256": "9bca5f13dfd4c21af31f4da958c49ef9cd6f4ac79284db14bdd36b57f416dea3",
+    "size_bytes": 908122,
+    "downloaded_at": "2026-11-27 23:10:45"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_336v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_336v2.pdf",
+    "link_text": "ACTA 336",
+    "local_path": "pdfs\\ACTA_336v2.pdf",
+    "filename": "ACTA_336v2.pdf",
+    "sha256": "5e878a724c4118dff081872ab6af5cc6378f38fb6ae67836f42c4a8d9656a2ec",
+    "size_bytes": 1030507,
+    "downloaded_at": "2026-11-27 23:10:47"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_342v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_342v2.pdf",
+    "link_text": "ACTA 342",
+    "local_path": "pdfs\\ACTA_342v2.pdf",
+    "filename": "ACTA_342v2.pdf",
+    "sha256": "246f570b3cf05b79a71b0b73f308b5bd2a3b1d65c872989bb21b956dfa8d8da1",
+    "size_bytes": 751221,
+    "downloaded_at": "2026-11-27 23:10:48"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_319_EXT.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_319_EXT.pdf",
+    "link_text": "ACTA 319",
+    "local_path": "pdfs\\ACTA_319_EXT.pdf",
+    "filename": "ACTA_319_EXT.pdf",
+    "sha256": "db85ebc67ff360652cd725874fcdfecb30fc4b15bf249ff7651ba4c163c1a60a",
+    "size_bytes": 573187,
+    "downloaded_at": "2026-11-27 23:10:49"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_325.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_325.pdf",
+    "link_text": "ACTA 325",
+    "local_path": "pdfs\\ACTA_325.pdf",
+    "filename": "ACTA_325.pdf",
+    "sha256": "c3138c9a7ffa8cc4323398058cbbc8372b4802e30bb160fcf3f89c0da1c0e125",
+    "size_bytes": 824030,
+    "downloaded_at": "2026-11-27 23:10:50"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_331.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_331.pdf",
+    "link_text": "ACTA 331",
+    "local_path": "pdfs\\ACTA_331.pdf",
+    "filename": "ACTA_331.pdf",
+    "sha256": "a50cde270c23c034ae4a79f565dffb32422ed2e52f2fcfcdaf6739bad6fa69c6",
+    "size_bytes": 712095,
+    "downloaded_at": "2026-11-27 23:10:51"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_337v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_337v2.pdf",
+    "link_text": "ACTA 337",
+    "local_path": "pdfs\\ACTA_337v2.pdf",
+    "filename": "ACTA_337v2.pdf",
+    "sha256": "eafff9fbb824a108169af0269a26e1ffec0d1e46f41851832676725e9aa2a914",
+    "size_bytes": 484958,
+    "downloaded_at": "2026-11-27 23:10:52"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_320.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_320.pdf",
+    "link_text": "ACTA 320",
+    "local_path": "pdfs\\ACTA_320.pdf",
+    "filename": "ACTA_320.pdf",
+    "sha256": "e3a0c0d362b53efd452e486d517c2d092d836b2d34b38562e38d9ebec0b06176",
+    "size_bytes": 1195909,
+    "downloaded_at": "2026-11-27 23:10:53"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_326.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_326.pdf",
+    "link_text": "ACTA 326",
+    "local_path": "pdfs\\ACTA_326.pdf",
+    "filename": "ACTA_326.pdf",
+    "sha256": "799055fa6143117c2d9d94913e9a68429aa37e650b60e218320b0f91c58224aa",
+    "size_bytes": 867625,
+    "downloaded_at": "2026-11-27 23:10:54"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_332v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_332v2.pdf",
+    "link_text": "ACTA 332",
+    "local_path": "pdfs\\ACTA_332v2.pdf",
+    "filename": "ACTA_332v2.pdf",
+    "sha256": "33e29a67df2a83bf873286a6eb5fb157b837abf86303e1909ddc195bb1d87561",
+    "size_bytes": 1052875,
+    "downloaded_at": "2026-11-27 23:10:55"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_338v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_338v2.pdf",
+    "link_text": "ACTA 338",
+    "local_path": "pdfs\\ACTA_338v2.pdf",
+    "filename": "ACTA_338v2.pdf",
+    "sha256": "ec18c9aca0d42a5cc69f8431c43a550ae297d33d891a982ad338cebd5497c181",
+    "size_bytes": 1022662,
+    "downloaded_at": "2026-11-27 23:10:56"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_321_EXT.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_321_EXT.pdf",
+    "link_text": "ACTA 321",
+    "local_path": "pdfs\\ACTA_321_EXT.pdf",
+    "filename": "ACTA_321_EXT.pdf",
+    "sha256": "0d04c9e8bb83f8b7f6e07099784ab6a751037791196f634fd5e21d4c8596ffe8",
+    "size_bytes": 376093,
+    "downloaded_at": "2026-11-27 23:10:58"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_327.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_327.pdf",
+    "link_text": "ACTA 327",
+    "local_path": "pdfs\\ACTA_327.pdf",
+    "filename": "ACTA_327.pdf",
+    "sha256": "de1aacbb07270c09b665a247b055940b18bfae6bed03e32bc6c0e6ea7be8e00f",
+    "size_bytes": 794294,
+    "downloaded_at": "2026-11-27 23:10:59"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_333v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_333v2.pdf",
+    "link_text": "ACTA 333",
+    "local_path": "pdfs\\ACTA_333v2.pdf",
+    "filename": "ACTA_333v2.pdf",
+    "sha256": "8b4f0a9f6fafc21ce1d7397e369cfca2245f0df7f72cdbe6c915c133a092cc3f",
+    "size_bytes": 764183,
+    "downloaded_at": "2026-11-27 23:11:00"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_339v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_339v2.pdf",
+    "link_text": "ACTA 339",
+    "local_path": "pdfs\\ACTA_339v2.pdf",
+    "filename": "ACTA_339v2.pdf",
+    "sha256": "7ee34467cc936ee00d97a3e0fbf5846a99ddbc888e5a7f850cc13e092a4b1751",
+    "size_bytes": 1080335,
+    "downloaded_at": "2026-11-27 23:11:01"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_322.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_322.pdf",
+    "link_text": "ACTA 322",
+    "local_path": "pdfs\\ACTA_322.pdf",
+    "filename": "ACTA_322.pdf",
+    "sha256": "a46c6f8fd4371af3d59d7767fd06a6c2fbf64e2619199315e80a24a18e80fb7f",
+    "size_bytes": 1102759,
+    "downloaded_at": "2026-11-27 23:11:02"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_328.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_328.pdf",
+    "link_text": "ACTA 328",
+    "local_path": "pdfs\\ACTA_328.pdf",
+    "filename": "ACTA_328.pdf",
+    "sha256": "c30d3981a07d321aeaa66bc735e337455ba5682947beac225b3f216a3a7a50c2",
+    "size_bytes": 1242638,
+    "downloaded_at": "2026-11-27 23:11:03"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_334v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_334v2.pdf",
+    "link_text": "ACTA 334",
+    "local_path": "pdfs\\ACTA_334v2.pdf",
+    "filename": "ACTA_334v2.pdf",
+    "sha256": "0c4a8853c0e43dc4f82a181ab4c2a20da73c2bf2b25ac6a21602b160d9d24add",
+    "size_bytes": 387919,
+    "downloaded_at": "2026-11-27 23:11:04"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_340v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_340v2.pdf",
+    "link_text": "ACTA 340",
+    "local_path": "pdfs\\ACTA_340v2.pdf",
+    "filename": "ACTA_340v2.pdf",
+    "sha256": "b5679292bacd787e9e9e6d3a1c76104f789e08623ce5aa44a7b3150369c5646f",
+    "size_bytes": 990965,
+    "downloaded_at": "2026-11-27 23:11:05"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_323.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_323.pdf",
+    "link_text": "ACTA 323",
+    "local_path": "pdfs\\ACTA_323.pdf",
+    "filename": "ACTA_323.pdf",
+    "sha256": "ca14256057a2b4d2cf8b63d77515649805418d281e1eec9668b1c80d24bc2527",
+    "size_bytes": 803142,
+    "downloaded_at": "2026-11-27 23:11:07"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_329.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_329.pdf",
+    "link_text": "ACTA 329",
+    "local_path": "pdfs\\ACTA_329.pdf",
+    "filename": "ACTA_329.pdf",
+    "sha256": "04dd85f6a2a8bb7f989300c5cbeee3ad315be4de49d3b01ec8c512491d2df664",
+    "size_bytes": 510612,
+    "downloaded_at": "2026-11-27 23:11:08"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_335v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_335v2.pdf",
+    "link_text": "ACTA 335",
+    "local_path": "pdfs\\ACTA_335v2.pdf",
+    "filename": "ACTA_335v2.pdf",
+    "sha256": "2e24ce7db7fe4e8c057d4c637f5dae99d627716f7f7bc9bd305f797e65f8f1ab",
+    "size_bytes": 913474,
+    "downloaded_at": "2026-11-27 23:11:09"
+  },
+  "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_341v2.pdf": {
+    "url": "https://fi-ing.unison.mx/wp-content/uploads/2019/06/ACTA_341v2.pdf",
+    "link_text": "ACTA 341",
+    "local_path": "pdfs\\ACTA_341v2.pdf",
+    "filename": "ACTA_341v2.pdf",
+    "sha256": "76e13efb6ca35c33a637a42e057f9953a92889ee4fbbb3349b775649f8f8d7b9",
+    "size_bytes": 742224,
+    "downloaded_at": "2026-11-27 23:11:10"
+  }
+}

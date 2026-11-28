@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/pdfs/*.pdf
+data/index.db
+data/last_scrape.json
+.DS_Store
