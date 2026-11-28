@@ -9,7 +9,7 @@ from flask import Flask, redirect, render_template, request, url_for
 
 import indexer
 import scraper
-from config import DB_FILE
+from config import DB_FILE, MAX_RESULTS
 from search_engine import search
 from text_utils import normalize
 
@@ -36,26 +36,42 @@ def index():
     return render_template("index.html", stats=stats, urls=urls,
                            total_pdfs=len(registry),
                            query=request.args.get("q", ""),
-                           results=None, message=None)
+                           results=None, message=None,
+                           total=0, limit=MAX_RESULTS)
+
+
+def _limite():
+    # El limite viene del menu de la pagina, si no, es el de config.
+    # 0 es "Todos".
+    try:
+        limit = int(request.args.get("limit", MAX_RESULTS))
+    except ValueError:
+        return MAX_RESULTS
+    if limit not in (20, 50, 100, 200, 500, 0):
+        return MAX_RESULTS
+    return limit
 
 
 @app.route("/buscar")
 def buscar():
     query = request.args.get("q", "").strip()
+    limit = _limite()
     stats = indexer.stats()
     urls = scraper.load_urls()
     registry = scraper.load_registry()
     if not query:
         return render_template("index.html", stats=stats, urls=urls,
                                total_pdfs=len(registry), query=query,
-                               results=[], message="Escribe una consulta para buscar.")
+                               results=[], message="Escribe una consulta para buscar.",
+                               total=0, limit=limit)
     if not DB_FILE.exists() or stats["fragmentos"] == 0:
         return render_template("index.html", stats=stats, urls=urls,
                                total_pdfs=len(registry), query=query,
                                results=[],
                                message="Aún no hay documentos indexados. "
-                                       "Primero presiona «Recopilar e indexar».")
-    results = search(query)
+                                       "Primero presiona «Recopilar e indexar».",
+                               total=0, limit=limit)
+    results, total = search(query, limit=limit)
     for r in results:
         r["snippet_html"] = _highlight(r["snippet"], query)
     message = None if results else (
@@ -63,7 +79,8 @@ def buscar():
         "o con otra forma de escribir el término.")
     return render_template("index.html", stats=stats, urls=urls,
                            total_pdfs=len(registry), query=query,
-                           results=results, message=message)
+                           results=results, message=message,
+                           total=total, limit=limit)
 
 
 @app.route("/agregar-url", methods=["POST"])

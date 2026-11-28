@@ -37,11 +37,13 @@ def _best_snippet(text, query_tokens, window=320):
 
 def search(query, limit=MAX_RESULTS):
     # Busca sobre el indice SQLite, nunca hace scraping.
+    # Devuelve los resultados y el total, para avisar si hay mas
+    # de los que se muestran.
     from indexer import all_chunks  # import aqui para evitar el ciclo
     q_norm = normalize(query)
     q_tokens = tokens(query)
     if not q_tokens:
-        return []
+        return [], 0
     results = []
     for doc_id, title, url, page, text, text_norm in all_chunks():
         words = text_norm.split()
@@ -68,4 +70,7 @@ def search(query, limit=MAX_RESULTS):
             "document_id": doc_id,
         })
     results.sort(key=lambda r: (-r["score"], -r["matched_words"]))
-    return results[:limit]
+    if limit == 0:
+        # 0 es "Todos": se muestran todos los que pasaron el umbral.
+        return results, len(results)
+    return results[:limit], len(results)

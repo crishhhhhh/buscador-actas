@@ -24,4 +24,4 @@ CHUNK_OVERLAP = 100
 
 # Busqueda: puntuacion de 0 a 100, por debajo del umbral se descarta
 SIMILARITY_THRESHOLD = 60.0
-MAX_RESULTS = 20
+MAX_RESULTS = 100

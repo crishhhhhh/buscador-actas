@@ -127,6 +127,17 @@ puntuación. Si no hay coincidencias o la consulta está vacía, la
 página lo dice. Las búsquedas solo usan el índice guardado, no
 vuelven a hacer scraping.
 
+El límite de resultados se cambia en la página, en el menú que
+está junto al botón de buscar (20, 50, 100, 200, 500 o Todos).
+Por defecto son 100. Si hay más resultados que el límite, la
+página avisa cuántos son en total y que hay que subir el límite
+para verlos. El límite también se puede cambiar en `config.py`, en
+`MAX_RESULTS`, pero hay que reiniciar la aplicación para que
+se aplique. La opción "Todos" muestra todos los que pasaron el
+umbral, pero con palabras muy comunes como "sesion" son miles
+de fragmentos y la página tarda en cargar, por eso conviene
+buscar con 2 o 3 palabras.
+
 ## Límites del recorrido
 
 La página de actas no tiene los PDFs directos, hay que pasar por

@@ -5,7 +5,6 @@
 # Si un documento ya se indexo con el mismo hash no se vuelve a
 # procesar. Los PDFs sin texto se reportan en "sin_texto".
 import sqlite3
-from pathlib import Path
 
 from pypdf import PdfReader
 
