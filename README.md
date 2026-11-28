@@ -21,23 +21,29 @@ urls.json -> descarga de PDFs -> indexación -> búsqueda en Flask
 
 ## Instalación y ejecución
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python app.py
-```
+Todo esto se hace en PowerShell, en Windows. No funciona igual en
+cmd: en cmd no se puede activar el entorno ni usar los comandos
+de abajo tal cual.
 
-En Windows el segundo comando es `.venv\Scripts\activate`.
+```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe app.py
+```
 
 Después se abre http://127.0.0.1:5000 en el navegador.
 
-Por línea de comandos también se puede hacer todo:
+Por línea de comandos también se puede hacer todo, siempre en
+PowerShell y con `.venv\Scripts\python.exe` al inicio:
 
-```bash
-python scraper.py
-python indexer.py
+```powershell
+.venv\Scripts\python.exe scraper.py
+.venv\Scripts\python.exe indexer.py
 ```
+
+En Linux o Mac los comandos son los de siempre: `python -m venv
+.venv`, `source .venv/bin/activate`, `pip install -r
+requirements.txt` y `python app.py`.
 
 ## Agregar nuevas URLs
 
