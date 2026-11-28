@@ -11,20 +11,36 @@ import indexer
 import scraper
 from config import DB_FILE, MAX_RESULTS
 from search_engine import search
-from text_utils import normalize
+from text_utils import normalize, patron
 
 app = Flask(__name__)
 
 
-def _highlight(snippet, query):
+def _marcar(match):
+    return "<mark>" + match.group(0) + "</mark>"
+
+
+def _highlight(snippet, query, extra=None):
     # Marca las palabras de la consulta dentro del fragmento.
+    # Se busca con o sin acento, porque en el PDF la palabra
+    # puede venir acentuada y si no, no se resalta.
+    # Tambien se marcan las palabras parecidas que dieron la
+    # puntuacion, como "Session" en ingles, que no es la palabra
+    # exacta pero es la que hizo que el fragmento saliera.
     out = snippet
-    for tok in sorted(set(normalize(query).split()), key=len, reverse=True):
+    todas = []
+    for tok in normalize(query).split():
+        if tok not in todas:
+            todas.append(tok)
+    for tok in (extra or []):
+        if tok not in todas:
+            todas.append(tok)
+    todas.sort(key=len, reverse=True)
+    for tok in todas:
         if len(tok) < 3:
             continue
-        # Resalta la palabra tal como aparece (con o sin acento).
-        out = re.sub(rf"(?i)\b{re.escape(tok)}[a-záéíóúñ]*",
-                     lambda m: f"<mark>{m.group(0)}</mark>", out, count=3)
+        out = re.sub(rf"(?i)\b{patron(tok)}[a-záéíóúñ]*",
+                     _marcar, out, count=3)
     return out
 
 
@@ -73,7 +89,7 @@ def buscar():
                                total=0, limit=limit)
     results, total = search(query, limit=limit)
     for r in results:
-        r["snippet_html"] = _highlight(r["snippet"], query)
+        r["snippet_html"] = _highlight(r["snippet"], query, r.get("palabras"))
     message = None if results else (
         "Sin coincidencias. Prueba con menos palabras, sin acentos "
         "o con otra forma de escribir el término.")
@@ -101,9 +117,8 @@ def eliminar_url():
 
 @app.route("/recopilar", methods=["POST"])
 def recopilar():
-    report = scraper.scrape()
-    index_report = indexer.index_all()
-    app.config["LAST_REPORT"] = {"scrape": report, "index": index_report}
+    scraper.scrape()
+    indexer.index_all()
     return redirect(url_for("index"))
 
 

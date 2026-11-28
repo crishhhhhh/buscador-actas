@@ -104,7 +104,7 @@ sobrescribir el primero.
 
 Uso la distancia de Levenshtein, con la librería
 `python-Levenshtein`. Si no está instalada, el programa usa una
-versión propia en Python puro que da el mismo resultado.
+versión propia en Python puro que hace lo mismo.
 
 Lo que hago es:
 
@@ -113,11 +113,18 @@ Lo que hago es:
 2. Por cada palabra de la consulta busco la palabra más parecida
    dentro del fragmento y saco su similitud Levenshtein (0 a 100).
    La puntuación del fragmento es el promedio de sus palabras.
-3. Si la consulta completa aparece tal cual en el fragmento, le
-   sumo 15 puntos, con máximo 100.
-4. Descarto los fragmentos con menos de 60 puntos, porque son
-   coincidencias muy débiles.
-5. Ordeno los resultados de mayor a menor puntuación, y si hay
+3. Si la consulta completa aparece tal cual en el fragmento,
+   como palabra completa y no dentro de otra, le sumo 15 puntos,
+   con máximo 100. Si no, "hola" sumaría puntos por "holanda".
+4. Descarto los fragmentos con menos de 80 puntos, porque son
+   coincidencias muy débiles: con el umbral en 60 salían
+   fragmentos que ni tenían la palabra, solo una parecida como
+   "revisión" o "lesiones", y con "hola" salían más de 11,000
+   resultados que no tenían nada que ver.
+5. En palabras de 4 letras o menos solo vale la palabra exacta,
+   porque una letra de diferencia ya es otra palabra: "hoa" se
+   parece 85.7% a "hola" y no tiene nada que ver.
+6. Ordeno los resultados de mayor a menor puntuación, y si hay
    empate, primero el que tenga más palabras coincidentes.
 
 Por eso "sesion" encuentra "sesión" y "aprobacion" encuentra

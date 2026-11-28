@@ -47,8 +47,15 @@ def _chunks_of_page(text):
             if cut > start + 200:
                 end = cut + 1
         out.append(text[start:end].strip())
-        start = max(end - CHUNK_OVERLAP, start + 1) if end < len(text) else end
-    return [c for c in out if c]
+        if end < len(text):
+            start = max(end - CHUNK_OVERLAP, start + 1)
+        else:
+            start = end
+    limpios = []
+    for c in out:
+        if c:
+            limpios.append(c)
+    return limpios
 
 
 def index_all():
@@ -72,7 +79,7 @@ def index_all():
             reader = PdfReader(str(path))
             pages_text = [(i + 1, (p.extract_text() or ""))
                           for i, p in enumerate(reader.pages)]
-        except Exception as exc:  # PDF corrupto o ilegible
+        except Exception as exc: # PDF corrupto o ilegible
             report["errores"].append({"url": url, "error": str(exc)})
             continue
         total = sum(len(t) for _, t in pages_text)

@@ -35,9 +35,24 @@
       </form>
 
       <div class="row g-3 mb-3">
-        <div class="col-4"><div class="card text-center p-2"><div class="fs-4 fw-bold">{{ total_pdfs }}</div><div class="text-muted small">PDF descargados</div></div></div>
-        <div class="col-4"><div class="card text-center p-2"><div class="fs-4 fw-bold">{{ stats.documentos }}</div><div class="text-muted small">Documentos indexados</div></div></div>
-        <div class="col-4"><div class="card text-center p-2"><div class="fs-4 fw-bold">{{ stats.fragmentos }}</div><div class="text-muted small">Fragmentos</div></div></div>
+        <div class="col-4">
+          <div class="card text-center p-2">
+            <div class="fs-4 fw-bold">{{ total_pdfs }}</div>
+            <div class="text-muted small">PDF descargados</div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card text-center p-2">
+            <div class="fs-4 fw-bold">{{ stats.documentos }}</div>
+            <div class="text-muted small">Documentos indexados</div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card text-center p-2">
+            <div class="fs-4 fw-bold">{{ stats.fragmentos }}</div>
+            <div class="text-muted small">Fragmentos</div>
+          </div>
+        </div>
       </div>
 
       {% if message %}
@@ -47,14 +62,15 @@
       {% if results is not none and results %}
       <h2 class="h5 mb-3">{{ total }} resultado(s) para «{{ query }}»</h2>
       {% if total > results|length %}
-      <p class="alert alert-warning">Se muestran {{ results|length }} de {{ total }}. Si quieres ver más, sube el límite en el menú de arriba y vuelve a buscar.</p>
+      <p class="alert alert-warning">Se muestran {{ results|length }} de {{ total }}.
+        Si quieres ver más, sube el límite en el menú de arriba y vuelve a buscar.</p>
       {% endif %}
       {% for r in results %}
       <article class="card shadow-sm mb-3">
         <div class="card-body">
           <div class="d-flex justify-content-between align-items-start gap-2">
             <h3 class="h6 card-title mb-1">{{ r.title }}</h3>
-            <span class="badge bg-success text-nowrap" title="Similitud Levenshtein">{{ r.score }}% similar</span>
+            <span class="badge bg-success text-nowrap">{{ r.score }}% similar</span>
           </div>
           <p class="card-text text-muted small mb-1">Página {{ r.page }} del PDF</p>
           <p class="card-text">{{ r.snippet_html | safe }}</p>
@@ -90,7 +106,10 @@
             </li>
             {% else %}<li class="list-group-item text-muted">Sin URLs registradas.</li>{% endfor %}
           </ul>
-          {% if stats.sin_texto %}<p class="alert alert-warning mt-3 mb-0">{{ stats.sin_texto }} PDF(s) sin texto extraíble (posiblemente escaneados). El OCR es una mejora opcional, ver README.</p>{% endif %}
+          {% if stats.sin_texto %}
+          <p class="alert alert-warning mt-3 mb-0">{{ stats.sin_texto }} PDF(s) sin texto
+            extraíble (posiblemente escaneados). El OCR es una mejora opcional, ver README.</p>
+          {% endif %}
         </div>
       </div>
 

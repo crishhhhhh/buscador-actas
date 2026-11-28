@@ -19,6 +19,13 @@ def tokens(text):
     return normalize(text).split()
 
 
+def patron(palabra):
+    # Patron para buscar la palabra con o sin acento.
+    cambios = {"a": "[aá]", "e": "[eé]", "i": "[ií]",
+               "o": "[oó]", "u": "[uú]"}
+    return "".join(cambios.get(c, re.escape(c)) for c in palabra)
+
+
 def levenshtein(a, b):
     # Distancia de edicion (inserciones, borrados, sustituciones).
     # Version propia en Python puro, por si no esta instalada la libreria.

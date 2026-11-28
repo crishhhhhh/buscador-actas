@@ -27,7 +27,11 @@ def load_urls():
         return []
     try:
         data = json.loads(URLS_FILE.read_text(encoding="utf-8"))
-        return [u.strip() for u in data if isinstance(u, str) and u.strip()]
+        out = []
+        for u in data:
+            if isinstance(u, str) and u.strip():
+                out.append(u.strip())
+        return out
     except (json.JSONDecodeError, OSError):
         return []
 
@@ -226,7 +230,7 @@ def _download_pdf(session, url, link_text, registry, report):
     path.write_bytes(content)
     entry = {
         "url": url,
-        "link_text": link_text or filename,   # nombre original del acta
+        "link_text": link_text or filename, # nombre original del acta
         "local_path": str(path.relative_to(PDF_DIR.parent)),
         "filename": filename,
         "sha256": hashlib.sha256(content).hexdigest(),
