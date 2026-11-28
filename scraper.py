@@ -48,6 +48,17 @@ def add_url(url):
     return True
 
 
+def remove_url(url):
+    # Quita una URL de la lista. False si no estaba.
+    urls = load_urls()
+    url = url.strip()
+    if url not in urls:
+        return False
+    urls.remove(url)
+    save_urls(urls)
+    return True
+
+
 def load_registry():
     if not REGISTRY_FILE.exists():
         return {}

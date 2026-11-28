@@ -74,6 +74,14 @@ def agregar_url():
     return redirect(url_for("index"))
 
 
+@app.route("/eliminar-url", methods=["POST"])
+def eliminar_url():
+    url = request.form.get("url", "").strip()
+    if url:
+        scraper.remove_url(url)
+    return redirect(url_for("index"))
+
+
 @app.route("/recopilar", methods=["POST"])
 def recopilar():
     report = scraper.scrape()

@@ -68,7 +68,7 @@
           </form>
           <h3 class="h6">URLs registradas</h3>
           <ul class="list-group list-group-flush">
-            {% for u in urls %}<li class="list-group-item small text-break">{{ u }}</li>
+            {% for u in urls %}<li class="list-group-item small text-break d-flex justify-content-between align-items-center gap-2"><span>{{ u }}</span><form action="/eliminar-url" method="post" class="m-0"><input type="hidden" name="url" value="{{ u }}"><button class="btn btn-sm btn-outline-danger" type="submit">Eliminar</button></form></li>
             {% else %}<li class="list-group-item text-muted">Sin URLs registradas.</li>{% endfor %}
           </ul>
           {% if stats.sin_texto %}<p class="alert alert-warning mt-3 mb-0">{{ stats.sin_texto }} PDF(s) sin texto extraíble (posiblemente escaneados). El OCR es una mejora opcional, ver README.</p>{% endif %}

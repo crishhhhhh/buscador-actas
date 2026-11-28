@@ -21,9 +21,8 @@ urls.json -> descarga de PDFs -> indexación -> búsqueda en Flask
 
 ## Instalación y ejecución
 
-Todo esto se hace en PowerShell, en Windows. No funciona igual en
-cmd: en cmd no se puede activar el entorno ni usar los comandos
-de abajo tal cual.
+Todo esto se hace en PowerShell, en Windows. En cmd los comandos
+no son los mismos, por eso aquí uso PowerShell.
 
 ```powershell
 python -m venv .venv
@@ -50,18 +49,26 @@ requirements.txt` y `python app.py`.
 No hay que modificar el código. Hay tres formas:
 
 1. En la página web, en "Agregar una nueva URL para escanear".
-2. Con `python scraper.py add-url https://ejemplo.com/actas/`
+2. Con `.venv\Scripts\python.exe scraper.py add-url https://ejemplo.com/actas/`
 3. Editando el archivo `urls.json`, que es una lista de direcciones
    y se guarda entre ejecuciones.
 
 Después hay que presionar "Recopilar e indexar" para que se
 descarguen e indexen los documentos nuevos.
 
+Para quitar una URL de la lista, en la página web cada URL
+registrada tiene su botón "Eliminar", incluida la URL inicial
+(https://fi-ing.unison.mx/actas/). También se puede borrar
+a mano editando `urls.json`. Quitar la URL solo evita que se
+vuelva a escanear esa página: los PDFs que ya se bajaron de
+ahí no se borran solos, y si borras la inicial se puede volver
+a agregar con el formulario de arriba.
+
 ## Descargar, indexar, actualizar y buscar
 
-- Descargar: botón "Recopilar e indexar" o `python scraper.py`.
+- Descargar: botón "Recopilar e indexar" o `.venv\Scripts\python.exe scraper.py`.
 - Indexar: se hace junto con la recopilación, o con
-  `python indexer.py`.
+  `.venv\Scripts\python.exe indexer.py`.
 - Actualizar: volver a recopilar, solo baja lo que no se tenía.
 - Buscar: escribir en el campo de búsqueda de la página web.
 
@@ -200,4 +207,5 @@ Si ya se descargaron PDFs que no son actas, hay que limpiar
 antes de volver a correr el programa corregido: borrar todos
 los archivos de `data/pdfs/`, y borrar `data/registry.json`,
 `data/index.db` y `data/last_scrape.json`. Después se corre
-`python scraper.py` y luego `python indexer.py` desde cero.
+`.venv\Scripts\python.exe scraper.py` y luego
+`.venv\Scripts\python.exe indexer.py` desde cero.
